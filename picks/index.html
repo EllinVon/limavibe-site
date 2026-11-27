@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sky &amp; Mocha Picks — Dog and Cat Favorites</title>
+  <meta name="description" content="Sky &amp; Mocha Picks: a curated list of dog and cat finds on Amazon, plus a free gift guide. As an Amazon Associate I earn from qualifying purchases.">
+  <link rel="canonical" href="https://limavibe.com/picks/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#2c4a3e">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:title" content="Sky &amp; Mocha Picks — Dog and Cat Favorites">
+  <meta property="og:description" content="Sky &amp; Mocha Picks: a curated list of dog and cat finds on Amazon, plus a free gift guide. As an Amazon Associate I earn from qualifying purchases.">
+  <meta property="og:url" content="https://limavibe.com/picks/">
+  <meta property="og:image" content="https://limavibe.com/picks/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sky &amp; Mocha Picks — Dog and Cat Favorites">
+  <meta name="twitter:description" content="Sky &amp; Mocha Picks: a curated list of dog and cat finds on Amazon, plus a free gift guide. As an Amazon Associate I earn from qualifying purchases.">
+  <meta name="twitter:image" content="https://limavibe.com/picks/img/og.svg">
+  <style>
+    :root {
+      --paper: #f6f1e8;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --card: #fffdf8;
+      --line: #e4d8c8;
+      --accent: #8b3d24;
+      --accent-hover: #6f2f1b;
+      --forest: #2c4a3e;
+      --disclose: #efe6d6;
+      --focus: #2c4a3e;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+    }
+    a { color: var(--forest); }
+    a:hover { color: var(--accent); }
+    a:focus-visible, .btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #fff;
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 10; }
+    .wrap {
+      width: min(42rem, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+    .kicker {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 .5rem;
+    }
+    header h1 {
+      font-size: clamp(2rem, 8vw, 3rem);
+      line-height: 1.15;
+      font-weight: 700;
+      margin: 0 0 .75rem;
+    }
+    .lede {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      font-size: 1.125rem;
+    }
+    .disclose {
+      background: var(--disclose);
+      border-left: 4px solid var(--forest);
+      padding: .85rem 1rem;
+      margin: 0 0 1.25rem;
+    }
+    .disclose p { margin: 0; }
+    .disclose .main { font-weight: 650; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+    nav.toc {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .95rem;
+      margin: 0 0 1.75rem;
+    }
+    .more {
+      display: grid;
+      gap: .6rem;
+      margin: 0 0 2rem;
+    }
+    .more a {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: .85rem 1rem;
+    }
+    .more a:hover { border-color: var(--forest); }
+    .more strong { display: block; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .more span { color: var(--muted); font-size: .95rem; }
+    h2 {
+      font-size: 1.5rem;
+      margin: 0 0 1rem;
+      padding-top: .25rem;
+    }
+    .group { margin: 0 0 2.25rem; }
+    .grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #e8dfd2;
+    }
+    .card-body { padding: 1rem 1.05rem 1.15rem; }
+    .card-body h3 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      margin: 0 0 .5rem;
+    }
+    .benefit {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: .7rem 1.15rem;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 650;
+      font-size: 1rem;
+    }
+    .btn:hover { background: var(--accent-hover); color: #fff; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 1.25rem;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+    footer p { margin: 0 0 .6rem; }
+    @media (min-width: 720px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+      .card { display: flex; flex-direction: column; }
+      .card-body { margin-top: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#picks">Skip to picks</a>
+  <div class="wrap">
+    <header>
+      <p class="kicker">LimaVibe</p>
+      <h1>Sky &amp; Mocha Picks</h1>
+      <p class="lede">A curated list of practical dog and cat finds. Links go to Amazon. This page is updated as new picks are added.</p>
+      <aside class="disclose" role="note">
+        <p class="main">As an Amazon Associate I earn from qualifying purchases.</p>
+        <p class="sub">Product links on this page are affiliate links (#ad). I may earn a commission if you buy through them, at no extra cost to you. Names, features, and descriptions are taken from the product listing and our published pin copy. I do not invent reviews, ratings, or prices.</p>
+      </aside>
+      <nav class="toc" aria-label="On this page"><a href="#dogs">Dogs</a> · <a href="#both">Dogs &amp; cats</a> · <a href="#cats">Cats</a></nav>
+    </header>
+
+    <div class="more">
+      <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">
+        <strong>Free winter &amp; holiday pet guide</strong>
+        <span>The same picks in a free Buy Me a Coffee guide you can save and share.</span>
+      </a>
+      <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">
+        <strong>Pinterest board: For my beloved pets</strong>
+        <span>See the pins for these picks and future favorites.</span>
+      </a>
+    </div>
+
+    <div id="picks">
+    <section class="group" id="dogs" aria-labelledby="h-dogs">
+      <h2 id="h-dogs">For dogs</h2>
+      <div class="grid">
+    <article class="card" id="p-B0BZYG5R7W">
+      <div class="card-media">
+        <img src="img/B0BZYG5R7W.svg" alt="A golden retriever resting on a grey L-shaped orthopedic bolster dog bed in a warm living room with soft holiday lights." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>EHEYCIGA Memory Foam Orthopedic Dog Bed (44&quot;×32&quot; Grey)</h3>
+      <p class="benefit">Double-layer egg-crate memory foam with an L-shaped bolster, a soft flannel surface, and a removable washable cover (up to 100 lbs).</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0BZYG5R7W?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+    <article class="card" id="p-B000F4AVPA">
+      <div class="card-media">
+        <img src="img/B01IOB9XAY.svg" alt="A golden retriever sitting on frosty winter grass beside an orange and a blue textured rubber fetch ball." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Chuckit! Ultra Rubber Dog Ball (Medium 2.5-in, 2-Pack)</h3>
+      <p class="benefit">Thick rubber core with a textured grip for high-bounce fetch on land and floating play in water (best for 20–60 lb dogs).</p>
+        <a class="btn" href="https://www.amazon.com/dp/B000F4AVPA?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+    <article class="card" id="p-B00CPDWT2M">
+      <div class="card-media">
+        <img src="img/B00CPDWT2M.svg" alt="A golden retriever lying on a cozy rug by holiday lights, chewing a curved wishbone-shaped chew toy held between its paws." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Benebone Wishbone Dog Chew Toy (Real Bacon, Medium)</h3>
+      <p class="benefit">A durable chew toy made for super chewers, flavored with real bacon and curved so dogs can grip it with their paws. Made and sourced in the USA.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B00CPDWT2M?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+      </div>
+    </section>
+    <section class="group" id="both" aria-labelledby="h-both">
+      <h2 id="h-both">For dogs &amp; cats</h2>
+      <div class="grid">
+    <article class="card" id="p-B0CLLRBHQL">
+      <div class="card-media">
+        <img src="img/B0CLLRBHQL.svg" alt="A golden retriever and a tabby cat relaxing side by side while a person gently brushes the dog&#x27;s coat with a black slicker brush." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Swihauk Self-Cleaning Slicker Brush</h3>
+      <p class="benefit">Soft protective round-head bristles and a push-button fur release for long- or short-haired dogs and cats.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+      </div>
+    </section>
+    <section class="group" id="cats" aria-labelledby="h-cats">
+      <h2 id="h-cats">For cats</h2>
+      <div class="grid">
+    <article class="card" id="p-B06XF4YD9Y">
+      <div class="card-media">
+        <img src="img/B06XF4YD9Y.svg" alt="A brown cat curled up sleeping on a plush black faux-fur self-warming mat beside a frosted winter window." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>FurHaven ThermaNAP Self-Warming Cat Mat (22&quot;×17&quot; Black)</h3>
+      <p class="benefit">An electricity-free Mylar thermal core reflects your cat&#x27;s own body heat under plush faux fur; lightweight and fully machine washable.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+    <article class="card" id="p-B09WHBG4DV">
+      <div class="card-media">
+        <img src="img/B09WHBG4DV.svg" alt="A tabby cat hugging and kicking colorful green, yellow, and violet plush catnip pillow toys on a wooden floor." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Potaroma Catnip Pillow Toys (3-Pack)</h3>
+      <p class="benefit">Three 8-inch soft plush kicker pillows stuffed with 100% organic catnip and crinkle paper for indoor pouncing and cuddling.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B09WHBG4DV?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+    <article class="card" id="p-B00DT2WL26">
+      <div class="card-media">
+        <img src="img/B00DT2WL26.svg" alt="Illustrated graphic of a tabby cat batting colorful balls in a three-tier circular track toy." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Catstages Tower of Tracks (3 Tiers, 6 Spinning Balls)</h3>
+      <p class="benefit">Three tiers of tracks and six spinning balls for batting, swatting and chasing, with a non-slip base for independent play. Not recommended for kittens under 12 weeks.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+      </div>
+    </section>
+    </div>
+
+    <footer>
+      <p>Updated 27 November 2026 · 7 picks.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. #ad</p>
+      <p>
+        <a href="https://ko-fi.com/ellint" rel="noopener">LimaVibe shop on Ko-fi</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
+      </p>
+      <time datetime="2026-11-27" hidden>2026-11-27</time>
+    </footer>
+  </div>
+</body>
+</html>
