@@ -9,23 +9,32 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-F0KEN3M4F1');
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'en' });
     document.addEventListener('click', function (e) {
       var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
       if (!a) return;
       var href = a.href || '';
       if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
-      gtag('event', 'affiliate_click', { item: m ? m[1] : '' });
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'en' });
     }, true);
   </script>
   <title>Starlight and Soft Blankets — Pet Astrology for 2 December 2026</title>
   <meta name="description" content="Today&#x27;s cosmic vibe is a soft midweek glow: starlight on the windowsill, a restless wish for a game, and an equally strong wish for a nest. Sagittarius season still colors the sky with curiosity, so the day may swing gently between a hallway adventure and a long, contented sprawl. These notes are ju">
   <link rel="canonical" href="https://limavibe.com/astrology/2026-12-02/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/2026-12-02/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/2026-12-02/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/2026-12-02/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/2026-12-02/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/2026-12-02/">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#2c4a3e">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="pl_PL">
   <meta property="og:title" content="Starlight and Soft Blankets — Pet Astrology for 2 December 2026">
   <meta property="og:description" content="Today&#x27;s cosmic vibe is a soft midweek glow: starlight on the windowsill, a restless wish for a game, and an equally strong wish for a nest. Sagittarius season still colors the sky with curiosity, so the day may swing gently between a hallway adventure and a long, contented sprawl. These notes are ju">
   <meta property="og:url" content="https://limavibe.com/astrology/2026-12-02/">
@@ -36,6 +45,41 @@
   <meta name="twitter:title" content="Starlight and Soft Blankets — Pet Astrology for 2 December 2026">
   <meta name="twitter:description" content="Today&#x27;s cosmic vibe is a soft midweek glow: starlight on the windowsill, a restless wish for a game, and an equally strong wish for a nest. Sagittarius season still colors the sky with curiosity, so the day may swing gently between a hallway adventure and a long, contented sprawl. These notes are ju">
   <meta name="twitter:image" content="https://limavibe.com/astrology/img/2026-12-02-og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
   <style>
 
     :root {
@@ -221,6 +265,32 @@
     footer p { margin: 0 0 .6rem; }
     footer .fine { font-size: .9rem; max-width: 46rem; }
     [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .4rem .7rem; border-radius: 999px;
+      border: 1px solid currentColor; line-height: 1.2; display: inline-flex; align-items: center; gap: .35rem;
+    }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .4rem; height: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 30; top: calc(100% + .4rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 10px 30px rgba(28,25,21,.18);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .95rem; padding: .55rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--forest); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 700; color: var(--forest); box-shadow: none; }
+    .lang-bar { background: var(--forest); color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .9rem; padding: .5rem 1rem; text-align: center; }
+    .lang-bar a { color: #fff; font-weight: 700; }
+    .lang-bar button { background: none; border: 0; color: #fff; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
 
 
     .page-head { padding: 1.75rem 0 0; }
@@ -384,9 +454,18 @@
       <div class="nav-links">
         <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Shop</a>
         <a href="../../picks/">Pet Picks</a>
-        <a href="guides/">Guides</a>
+        <a href="../../guides/">Guides</a>
         <a href="../" aria-current="page">Astrology</a>
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free Guide</a>
+        <details class="lang-switch">
+          <summary aria-label="Language: English"><span aria-hidden="true">EN</span></summary>
+      <ul aria-label="Language">
+        <li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li>
+        <li><a href="../../el/astrology/2026-12-02/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="../../ru/astrology/2026-12-02/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="../../pl/astrology/2026-12-02/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
+      </ul>
+        </details>
       </div>
     </nav>
 
@@ -475,7 +554,7 @@
     </div>
 
     <section class="cosmic-picks" aria-labelledby="picks-heading">
-      <h2 id="picks-heading" class="section-heading">Today's cosmic picks</h2>
+      <h2 id="picks-heading" class="section-heading">Today&#x27;s cosmic picks</h2>
       <p class="note">Optional finds that fit the mood of the day. Each link is an affiliate link (#ad). No prices are listed.</p>
       <aside class="disclose" role="note">
         <p class="main">As an Amazon Associate I earn from qualifying purchases.</p>
@@ -527,7 +606,7 @@
         ·
         <a href="../../picks/">Sky &amp; Mocha Picks</a>
         ·
-        <a href="guides/">Pet Guides</a>
+        <a href="../../guides/">Pet Guides</a>
         ·
         <a href="../">Pet Astrology</a>
         ·
