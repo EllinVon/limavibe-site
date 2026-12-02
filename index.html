@@ -4,20 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LimaVibe — Planners, Journals, and Pet Picks</title>
-  <meta name="description" content="LimaVibe is Ellin Tsantidis's shop for digital planners and journals, plus Sky & Mocha Picks — a curated list of dog and cat finds.">
+  <meta name="description" content="LimaVibe is a shop for digital planners and journals, plus Sky &amp; Mocha Picks — a curated list of dog and cat finds. As an Amazon Associate I earn from qualifying purchases.">
   <link rel="canonical" href="https://limavibe.com/">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#2c4a3e">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LimaVibe">
   <meta property="og:title" content="LimaVibe — Planners, Journals, and Pet Picks">
-  <meta property="og:description" content="Digital planners and journals on Ko-fi, plus Sky & Mocha Picks — curated dog and cat finds.">
+  <meta property="og:description" content="LimaVibe is a shop for digital planners and journals, plus Sky &amp; Mocha Picks — a curated list of dog and cat finds. As an Amazon Associate I earn from qualifying purchases.">
   <meta property="og:url" content="https://limavibe.com/">
-  <meta property="og:image" content="https://limavibe.com/picks/img/og.svg">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://limavibe.com/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LimaVibe — Planners, Journals, and Pet Picks">
-  <meta name="twitter:description" content="Digital planners and journals on Ko-fi, plus Sky & Mocha Picks — curated dog and cat finds.">
+  <meta name="twitter:description" content="LimaVibe is a shop for digital planners and journals, plus Sky &amp; Mocha Picks — a curated list of dog and cat finds. As an Amazon Associate I earn from qualifying purchases.">
+  <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
   <style>
+
     :root {
       --paper: #f6f1e8;
       --ink: #1c1915;
@@ -28,8 +32,14 @@
       --accent-hover: #6f2f1b;
       --forest: #2c4a3e;
       --forest-hover: #1f362e;
+      --disclose: #efe6d6;
+      --focus: #2c4a3e;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
     body {
       margin: 0;
       background: var(--paper);
@@ -40,14 +50,21 @@
     }
     a { color: var(--forest); }
     a:hover { color: var(--accent); }
-    a:focus-visible, .btn:focus-visible {
-      outline: 3px solid var(--forest);
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 3px solid var(--focus);
       outline-offset: 3px;
     }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #fff;
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 20; }
     .wrap {
-      width: min(40rem, calc(100% - 2rem));
+      width: min(70rem, calc(100% - 2.5rem));
       margin: 0 auto;
-      padding: 2.25rem 0 3.5rem;
     }
     .kicker {
       font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -57,89 +74,356 @@
       color: var(--muted);
       margin: 0 0 .5rem;
     }
-    h1 {
-      font-size: clamp(2.25rem, 9vw, 3.4rem);
-      line-height: 1.1;
-      margin: 0 0 .85rem;
+    h1, h2, h3 {
+      font-weight: 700;
+      line-height: 1.15;
     }
-    .lede {
-      margin: 0 0 1.75rem;
-      color: var(--muted);
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 1rem 0;
+    }
+    .topnav .mark {
       font-size: 1.15rem;
+      letter-spacing: .02em;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 700;
     }
-    .actions {
+    .nav-links {
       display: flex;
       flex-wrap: wrap;
-      gap: .75rem;
-      margin: 0 0 2.25rem;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 2.85rem;
-      padding: .7rem 1.25rem;
-      border-radius: 999px;
-      text-decoration: none;
+      gap: .15rem .35rem;
       font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      font-weight: 650;
-      font-size: 1rem;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
     }
-    .btn-primary { background: var(--forest); color: #fff; }
-    .btn-primary:hover { background: var(--forest-hover); color: #fff; }
-    .btn-secondary {
-      background: var(--card);
-      color: var(--ink);
-      border: 1px solid var(--line);
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .4rem .7rem;
+      border-radius: 999px;
     }
-    .btn-secondary:hover { border-color: var(--forest); color: var(--forest); }
+    .nav-links a:hover { color: inherit; opacity: .8; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1px 0 currentColor;
+    }
+    .site-header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .85rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--forest); }
+    .site-header .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border-left: 4px solid var(--forest);
+      padding: .85rem 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .disclose p { margin: 0; }
+    .disclose .main { font-weight: 650; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
     .card {
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 16px;
-      padding: 1.15rem 1.2rem 1.25rem;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #e8dfd2;
+    }
+    .card-body {
+      padding: 1rem 1.05rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      margin: 0 0 .5rem;
+    }
+    .benefit, .card-body p.tease {
       margin: 0 0 1rem;
+      color: var(--muted);
     }
-    .card h2 {
-      font-size: 1.3rem;
-      margin: 0 0 .4rem;
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: .7rem 1.15rem;
+      background: var(--forest);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 650;
+      font-size: 1rem;
     }
-    .card p { margin: 0 0 .85rem; color: var(--muted); }
-    .card p:last-child { margin-bottom: 0; }
-    .card a.inline { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 650; text-decoration: none; }
+    .btn:hover { background: var(--forest-hover); color: #fff; }
+    .btn-accent { background: var(--accent); }
+    .btn-accent:hover { background: var(--accent-hover); color: #fff; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem;
+      color: var(--muted);
+    }
     footer {
-      margin-top: 2rem;
-      padding-top: 1.15rem;
       border-top: 1px solid var(--line);
+      padding: 1.5rem 0 2.25rem;
       color: var(--muted);
       font-size: .95rem;
+      margin-top: 2.5rem;
     }
+    footer p { margin: 0 0 .6rem; }
+    footer .fine { font-size: .9rem; max-width: 46rem; }
+    [hidden] { display: none !important; }
+
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      min-height: clamp(28rem, 78vh, 44rem);
+      color: #f8f4ec;
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 72% center;
+      background: #d9cbb8;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(180deg, rgba(28,25,21,.62) 0%, rgba(28,25,21,.22) 16%, rgba(28,25,21,.1) 38%, rgba(28,25,21,.52) 100%),
+        linear-gradient(90deg, rgba(28,25,21,.4) 0%, rgba(28,25,21,.14) 48%, rgba(28,25,21,.08) 100%);
+    }
+    .hero .topnav .mark,
+    .hero .nav-links a {
+      text-shadow: 0 1px 12px rgba(28,25,21,.7);
+    }
+    .hero .wrap {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .hero .topnav { color: #f8f4ec; }
+    .hero .nav-links a:hover { background: rgba(255,255,255,.12); opacity: 1; color: #fff; }
+    .hero-copy {
+      margin-top: auto;
+      max-width: 36rem;
+      padding: 3.25rem 0 3.5rem;
+    }
+    .hero .kicker { color: rgba(248,244,236,.82); }
+    .hero h1 {
+      font-size: clamp(3rem, 10vw, 5.4rem);
+      margin: 0 0 .7rem;
+      letter-spacing: -.02em;
+      text-shadow: 0 1px 18px rgba(28,25,21,.28);
+    }
+    .hero .lede {
+      margin: 0;
+      font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+      line-height: 1.45;
+      color: rgba(248,244,236,.92);
+      max-width: 28rem;
+    }
+    .band {
+      padding: 3rem 0 0;
+    }
+    .band h2 {
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      margin: 0 0 1.25rem;
+      color: var(--ink);
+    }
+    .dest-card {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      padding: 0 0 1.15rem;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+    .dest-card h2 {
+      font-size: 1.65rem;
+      margin: 0 0 .45rem;
+    }
+    .dest-card p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .dest-card .btn { margin-top: auto; align-self: flex-start; }
+    .latest .card-body h3 { font-size: 1.12rem; }
+    .see-all {
+      margin: 1.75rem 0 0;
+    }
+    .note {
+      color: var(--muted);
+      margin: -.4rem 0 1.25rem;
+      font-size: 1rem;
+    }
+    @media (min-width: 960px) {
+      .dest-card {
+        border-bottom: 0;
+        padding: 0 0 .25rem;
+      }
+    }
+    @media (max-width: 700px) {
+      .hero { min-height: 32rem; }
+      .hero-photo { object-position: 80% center; }
+      .hero-scrim {
+        background: linear-gradient(180deg, rgba(28,25,21,.38) 0%, rgba(28,25,21,.2) 40%, rgba(28,25,21,.62) 100%);
+      }
+      .hero-copy { padding: 2rem 0 2.4rem; }
+    }
+
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <p class="kicker">Welcome</p>
-      <h1>LimaVibe</h1>
-      <p class="lede">Digital planners and journals, plus a curated list of practical dog and cat finds.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Visit the Ko-fi shop</a>
-        <a class="btn btn-secondary" href="picks/">Sky &amp; Mocha Picks</a>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="hero">
+    <img class="hero-photo" src="img/hero.svg" alt="A golden retriever and a tabby cat resting together on a woven rug in a cozy living room." width="1280" height="720">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="wrap">
+    <nav class="topnav" aria-label="Primary">
+      <a class="mark" href="./" aria-current="page">LimaVibe</a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Shop</a>
+        <a href="picks/">Pet Picks</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free Guide</a>
       </div>
-    </header>
-    <section class="card">
-      <h2>The shop</h2>
-      <p>LimaVibe planners, journals, and other digital downloads live on Ko-fi. That is the place to browse and buy the templates.</p>
-      <p><a class="inline" href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Go to ko-fi.com/ellint</a></p>
+    </nav>
+
+      <div class="hero-copy">
+        <p class="kicker">Welcome</p>
+        <h1>LimaVibe</h1>
+        <p class="lede">Digital planners and journals, plus a curated list of practical dog and cat finds.</p>
+      </div>
+    </div>
+  </header>
+  <main id="content">
+
+    <section class="band" aria-label="Explore LimaVibe">
+      <div class="wrap">
+        <div class="triple">
+          <article class="dest-card">
+            <h2>The shop</h2>
+            <p>Digital planners and journals. Browse and buy the templates on Ko-fi.</p>
+            <a class="btn" href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Visit the Ko-fi shop</a>
+          </article>
+          <article class="dest-card">
+            <h2>Sky &amp; Mocha Picks</h2>
+            <p>A curated list of practical dog and cat finds, with tagged Amazon links and a clear affiliate disclosure.</p>
+            <a class="btn" href="picks/">Open the picks page</a>
+          </article>
+          <article class="dest-card">
+            <h2>Free guide</h2>
+            <p>The same picks in a free Buy Me a Coffee guide you can save and share.</p>
+            <a class="btn" href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Get the free guide</a>
+          </article>
+        </div>
+      </div>
     </section>
-    <section class="card">
-      <h2>Sky &amp; Mocha Picks</h2>
-      <p>A short, regularly updated list of dog and cat products, with tagged Amazon links and a clear affiliate disclosure.</p>
-      <p><a class="inline" href="picks/">Open the picks page</a></p>
+
+    <section class="band latest" aria-labelledby="latest-heading">
+      <div class="wrap">
+        <h2 id="latest-heading">Latest picks</h2>
+        <p class="note">A few of the most recent finds. Each link is an affiliate link (#ad).</p>
+        <div class="latest-grid">
+    <article class="card" id="p-B07NHL31CC" data-pet="both" data-kind="care">
+      <div class="card-media">
+        <img src="picks/img/B07NHL31CC.svg" alt="A person wiping a happy golden retriever&#x27;s muddy paw with a white pet wipe on a doormat in a rainy-day entryway, with rain boots and a leash nearby." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Earth Rated Dog Wipes for Paws &amp; Butt (Unscented, 100 Count)</h3>
+      <p class="benefit">Thick, textured, unscented wipes that clean, hydrate and deodorize paws, body and bum, with aloe, shea butter and baking soda. Alcohol-free, paraben-free and gentle enough for daily use on dogs and cats.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B07NHL31CC?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+    <article class="card" id="p-B07P6DQMQ4" data-pet="both" data-kind="beds">
+      <div class="card-media">
+        <img src="picks/img/B07P6DQMQ4.svg" alt="Illustrated graphic of a golden retriever asleep in a round taupe shag donut bed with a tabby cat napping beside it in a cozy winter living room." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Best Friends by Sheri Original Calming Donut Bed (Taupe, Medium, 30&quot;)</h3>
+      <p class="benefit">A deep round shape with raised bolsters, high-loft polyfill and soft shag faux fur. The medium size is 30×30 inches with a 23-inch sleep surface for pets up to 45 lbs, plus a water- and dirt-resistant bottom and a machine-washable removable cover.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B07P6DQMQ4?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+    <article class="card" id="p-B00008AJH9" data-pet="both" data-kind="care">
+      <div class="card-media">
+        <img src="picks/img/B00008AJH9.svg" alt="Illustrated graphic of a tabby cat asleep on a round warm heat pad inside a fluffy cream pet bed by a snowy window." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>SnuggleSafe Microwave Heating Pad (8.7-Inch)</h3>
+      <p class="benefit">Heat the disc in the microwave for up to 10 hours of gentle warmth with no cords, plugs or batteries. Its tough, chew-resistant and water-resistant case wipes clean, and it comes with a soft fleece cover; it fits cat beds, dog beds, carriers and crates.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B00008AJH9?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+    </article>
+        </div>
+        <p class="see-all"><a class="btn" href="picks/">See all picks</a></p>
+      </div>
     </section>
-    <footer>
-      <p>LimaVibe · <a href="https://ko-fi.com/ellint" rel="noopener">Ko-fi shop</a> · <a href="picks/">Sky &amp; Mocha Picks</a></p>
-    </footer>
-  </div>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a href="./">LimaVibe</a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Ko-fi shop</a>
+        ·
+        <a href="picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p>As an Amazon Associate I earn from qualifying purchases. #ad</p>
+      <p class="fine">Product links on this page are affiliate links (#ad). I may earn a commission if you buy through them, at no extra cost to you. Names, features, and descriptions are taken from the product listing and our published pin copy. I do not invent reviews, ratings, or prices.</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-02" hidden>2026-12-02</time>
 </body>
 </html>
