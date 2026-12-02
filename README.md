@@ -2,9 +2,9 @@
 
 Public GitHub Pages site for [limavibe.com](https://limavibe.com/).
 
-- Home: a short landing page with a button to the [Ko-fi shop](https://ko-fi.com/ellint) and a link to the picks page.
-- [Sky & Mocha Picks](picks/): curated dog and cat product links (Amazon Associates tag `skyandmocha-20`).
+- Home: a lifestyle landing page with the [Ko-fi shop](https://ko-fi.com/ellint), a free guide, and the latest Sky & Mocha Picks.
+- [Sky & Mocha Picks](picks/): a curated catalog of dog and cat product links (Amazon Associates tag `skyandmocha-20`).
 
-The custom domain is set in `CNAME`. Until DNS is pointed at GitHub Pages, the site is served at `https://ellinvon.github.io/limavibe-site/`.
+The custom domain is set in `CNAME`. The site is also available at `https://ellinvon.github.io/limavibe-site/` if needed.
 
-How the daily routine republishes the picks page is documented in `README-publish.md`.
+How the daily routine rebuilds the homepage and picks page is documented in `README-publish.md`.
