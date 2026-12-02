@@ -29,6 +29,8 @@
   <link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#2c4a3e">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LimaVibe">
   <meta property="og:locale" content="en_US">
@@ -147,12 +149,19 @@
       padding: 1rem 0;
     }
     .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
       font-size: 1.15rem;
       letter-spacing: .02em;
       text-decoration: none;
       color: inherit;
       font-weight: 700;
     }
+    .logo-mark { height: 36px; width: 36px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .4rem; vertical-align: middle; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 30px; width: 30px; } }
     .nav-links {
       display: flex;
       flex-wrap: wrap;
@@ -450,7 +459,7 @@
   <header class="site-header">
     <div class="wrap">
     <nav class="topnav" aria-label="Primary">
-      <a class="mark" href="../">LimaVibe</a>
+      <a class="mark" href="../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span class="wordmark">LimaVibe</span></a>
       <div class="nav-links">
         <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Shop</a>
         <a href="../picks/">Pet Picks</a>
@@ -599,7 +608,7 @@
     <div class="wrap">
       
       <p>
-        <a href="../">LimaVibe</a>
+        <a class="foot-mark" href="../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span>LimaVibe</span></a>
         ·
         <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Ko-fi shop</a>
         ·
