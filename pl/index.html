@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'pl' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'pl' });
+    }, true);
+  </script>
+  <title>LimaVibe — planery, dzienniki i polecane produkty dla zwierząt</title>
+  <meta name="description" content="LimaVibe to sklep z cyfrowymi planerami i dziennikami oraz Sky &amp; Mocha Picks — starannie wybrana lista produktów dla psów i kotów. Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach.">
+  <link rel="canonical" href="https://limavibe.com/pl/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#2c4a3e">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:title" content="LimaVibe — planery, dzienniki i polecane produkty dla zwierząt">
+  <meta property="og:description" content="LimaVibe to sklep z cyfrowymi planerami i dziennikami oraz Sky &amp; Mocha Picks — starannie wybrana lista produktów dla psów i kotów. Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach.">
+  <meta property="og:url" content="https://limavibe.com/pl/">
+  <meta property="og:image" content="https://limavibe.com/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LimaVibe — planery, dzienniki i polecane produkty dla zwierząt">
+  <meta name="twitter:description" content="LimaVibe to sklep z cyfrowymi planerami i dziennikami oraz Sky &amp; Mocha Picks — starannie wybrana lista produktów dla psów i kotów. Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach.">
+  <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #f6f1e8;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --card: #fffdf8;
+      --line: #e4d8c8;
+      --accent: #8b3d24;
+      --accent-hover: #6f2f1b;
+      --forest: #2c4a3e;
+      --forest-hover: #1f362e;
+      --disclose: #efe6d6;
+      --focus: #2c4a3e;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+    }
+    a { color: var(--forest); }
+    a:hover { color: var(--accent); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #fff;
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 20; }
+    .wrap {
+      width: min(70rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 .5rem;
+    }
+    h1, h2, h3 {
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 1rem 0;
+    }
+    .topnav .mark {
+      font-size: 1.15rem;
+      letter-spacing: .02em;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .15rem .35rem;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .4rem .7rem;
+      border-radius: 999px;
+    }
+    .nav-links a:hover { color: inherit; opacity: .8; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1px 0 currentColor;
+    }
+    .site-header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .85rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--forest); }
+    .site-header .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border-left: 4px solid var(--forest);
+      padding: .85rem 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .disclose p { margin: 0; }
+    .disclose .main { font-weight: 650; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #e8dfd2;
+    }
+    .card-body {
+      padding: 1rem 1.05rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      margin: 0 0 .5rem;
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: .7rem 1.15rem;
+      background: var(--forest);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 650;
+      font-size: 1rem;
+    }
+    .btn:hover { background: var(--forest-hover); color: #fff; }
+    .btn-accent { background: var(--accent); }
+    .btn-accent:hover { background: var(--accent-hover); color: #fff; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 0 2.25rem;
+      color: var(--muted);
+      font-size: .95rem;
+      margin-top: 2.5rem;
+    }
+    footer p { margin: 0 0 .6rem; }
+    footer .fine { font-size: .9rem; max-width: 46rem; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .4rem .7rem; border-radius: 999px;
+      border: 1px solid currentColor; line-height: 1.2; display: inline-flex; align-items: center; gap: .35rem;
+    }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .4rem; height: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 30; top: calc(100% + .4rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 10px 30px rgba(28,25,21,.18);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .95rem; padding: .55rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--forest); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 700; color: var(--forest); box-shadow: none; }
+    .lang-bar { background: var(--forest); color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .9rem; padding: .5rem 1rem; text-align: center; }
+    .lang-bar a { color: #fff; font-weight: 700; }
+    .lang-bar button { background: none; border: 0; color: #fff; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      min-height: clamp(28rem, 78vh, 44rem);
+      color: #f8f4ec;
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 72% center;
+      background: #d9cbb8;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(180deg, rgba(28,25,21,.62) 0%, rgba(28,25,21,.22) 16%, rgba(28,25,21,.1) 38%, rgba(28,25,21,.52) 100%),
+        linear-gradient(90deg, rgba(28,25,21,.4) 0%, rgba(28,25,21,.14) 48%, rgba(28,25,21,.08) 100%);
+    }
+    .hero .topnav .mark,
+    .hero .nav-links a {
+      text-shadow: 0 1px 12px rgba(28,25,21,.7);
+    }
+    .hero .wrap {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .hero .topnav { color: #f8f4ec; }
+    .hero .nav-links a:hover { background: rgba(255,255,255,.12); opacity: 1; color: #fff; }
+    .hero-copy {
+      margin-top: auto;
+      max-width: 36rem;
+      padding: 3.25rem 0 3.5rem;
+    }
+    .hero .kicker { color: rgba(248,244,236,.82); }
+    .hero h1 {
+      font-size: clamp(3rem, 10vw, 5.4rem);
+      margin: 0 0 .7rem;
+      letter-spacing: -.02em;
+      text-shadow: 0 1px 18px rgba(28,25,21,.28);
+    }
+    .hero .lede {
+      margin: 0;
+      font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+      line-height: 1.45;
+      color: rgba(248,244,236,.92);
+      max-width: 28rem;
+    }
+    .band {
+      padding: 3rem 0 0;
+    }
+    .band h2 {
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      margin: 0 0 1.25rem;
+      color: var(--ink);
+    }
+    .dest-card {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      padding: 0 0 1.15rem;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+    .dest-card h2 {
+      font-size: 1.65rem;
+      margin: 0 0 .45rem;
+    }
+    .dest-card p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .dest-card .btn { margin-top: auto; align-self: flex-start; }
+    .latest .card-body h3 { font-size: 1.12rem; }
+    .see-all {
+      margin: 1.75rem 0 0;
+    }
+    .note {
+      color: var(--muted);
+      margin: -.4rem 0 1.25rem;
+      font-size: 1rem;
+    }
+    @media (min-width: 960px) {
+      .dest-card {
+        border-bottom: 0;
+        padding: 0 0 .25rem;
+      }
+    }
+    .guide-links { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+    @media (min-width: 760px) { .guide-links { grid-template-columns: 1fr 1fr; } }
+    .guide-link {
+      display: flex; flex-direction: column; text-decoration: none; color: var(--ink);
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+    }
+    .guide-link:hover { border-color: var(--forest); color: var(--ink); }
+    .guide-link img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #e8dfd2; }
+    .guide-link-body { display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem 1.2rem; }
+    .guide-link-body strong { font-size: 1.3rem; line-height: 1.25; }
+    .guide-link-body span:last-child { color: var(--muted); }
+    @media (max-width: 700px) {
+      .hero { min-height: 32rem; }
+      .hero-photo { object-position: 80% center; }
+      .hero-scrim {
+        background: linear-gradient(180deg, rgba(28,25,21,.38) 0%, rgba(28,25,21,.2) 40%, rgba(28,25,21,.62) 100%);
+      }
+      .hero-copy { padding: 2rem 0 2.4rem; }
+    }
+
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Przejdź do treści</a>
+  <header class="hero">
+    <img class="hero-photo" src="../img/hero.svg" alt="Golden retriever i pręgowany kot odpoczywają razem na tkanym dywanie w przytulnym salonie." width="1280" height="720">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja główna">
+      <a class="mark" href="./" aria-current="page">LimaVibe</a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Sklep</a>
+        <a href="picks/">Polecane</a>
+        <a href="guides/">Poradniki</a>
+        <a href="astrology/">Astrologia</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
+        <details class="lang-switch">
+          <summary aria-label="Język: Polski"><span aria-hidden="true">PL</span></summary>
+      <ul aria-label="Język">
+        <li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li>
+        <li><a href="../el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="./" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+      <div class="hero-copy">
+        <p class="kicker">Witaj</p>
+        <h1>LimaVibe</h1>
+        <p class="lede">Cyfrowe planery i dzienniki oraz starannie wybrana lista praktycznych produktów dla psów i kotów.</p>
+      </div>
+    </div>
+  </header>
+  <main id="content">
+
+    <section class="band" aria-label="Poznaj LimaVibe">
+      <div class="wrap">
+        <div class="triple">
+          <article class="dest-card">
+            <h2>Sklep</h2>
+            <p>Cyfrowe planery i dzienniki. Przeglądaj i kupuj szablony na Ko-fi.</p>
+            <a class="btn" href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Odwiedź sklep Ko-fi</a>
+          </article>
+          <article class="dest-card">
+            <h2>Sky &amp; Mocha Picks</h2>
+            <p>Starannie wybrana lista praktycznych produktów dla psów i kotów, z linkami do Amazon z naszym identyfikatorem partnerskim i jasną informacją o afiliacji.</p>
+            <a class="btn" href="picks/">Otwórz stronę z polecanymi</a>
+          </article>
+          <article class="dest-card">
+            <h2>Darmowy przewodnik</h2>
+            <p>Te same propozycje w darmowym przewodniku na Buy Me a Coffee, który możesz zapisać i udostępnić.</p>
+            <a class="btn" href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Pobierz darmowy przewodnik</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band latest" aria-labelledby="latest-heading">
+      <div class="wrap">
+        <h2 id="latest-heading">Najnowsze propozycje</h2>
+        <p class="note">Kilka ostatnich znalezisk. Każdy link jest linkiem afiliacyjnym (#ad).</p>
+        <div class="latest-grid">
+    <article class="card" id="p-B07NHL31CC" data-pet="both" data-kind="care">
+      <div class="card-media">
+        <img src="../picks/img/B07NHL31CC.svg" alt="Człowiek wyciera białą chusteczką dla zwierząt zabłoconą łapę szczęśliwego golden retrievera na wycieraczce w korytarzu w deszczowy dzień; obok stoją kalosze i leży smycz." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Earth Rated Dog Wipes for Paws &amp; Butt (Unscented, 100 Count)</h3>
+      <p class="benefit">Grube, fakturowane chusteczki bez zapachu, które czyszczą, nawilżają i neutralizują zapach łap, ciała i okolic ogona, z aloesem, masłem shea i sodą oczyszczoną. Bez alkoholu i parabenów, wystarczająco delikatne do codziennego stosowania u psów i kotów.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B07NHL31CC?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+        <p class="ad-note">#ad · Link afiliacyjny</p>
+      </div>
+    </article>
+    <article class="card" id="p-B07P6DQMQ4" data-pet="both" data-kind="beds">
+      <div class="card-media">
+        <img src="../picks/img/B07P6DQMQ4.svg" alt="Ilustracja golden retrievera śpiącego w okrągłym legowisku-pączku w kolorze taupe z długim włosiem, obok drzemie pręgowany kot, w przytulnym zimowym salonie." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Best Friends by Sheri Original Calming Donut Bed (Taupe, Medium, 30&quot;)</h3>
+      <p class="benefit">Głęboki okrągły kształt z podwyższonymi bokami, puszyste wypełnienie poliestrowe i miękkie długowłose sztuczne futerko. Rozmiar średni ma 30×30 cali (ok. 76×76 cm) z powierzchnią do spania o średnicy 23 cali (ok. 58 cm), dla zwierząt do 45 funtów (ok. 20 kg), a do tego spód odporny na wodę i brud oraz zdejmowany pokrowiec do prania w pralce.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B07P6DQMQ4?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+        <p class="ad-note">#ad · Link afiliacyjny</p>
+      </div>
+    </article>
+    <article class="card" id="p-B00008AJH9" data-pet="both" data-kind="care">
+      <div class="card-media">
+        <img src="../picks/img/B00008AJH9.svg" alt="Ilustracja pręgowanego kota śpiącego na okrągłej, ciepłej podkładce grzewczej w puszystym kremowym legowisku przy zaśnieżonym oknie." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>SnuggleSafe Microwave Heating Pad (8.7-Inch)</h3>
+      <p class="benefit">Podgrzej dysk w mikrofalówce, aby uzyskać do 10 godzin delikatnego ciepła bez kabli, wtyczek i baterii. Wytrzymała obudowa, odporna na gryzienie i wodę, daje się wytrzeć do czysta, a w zestawie jest miękki polarowy pokrowiec; pasuje do legowisk dla kotów i psów, transporterów i klatek.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B00008AJH9?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+        <p class="ad-note">#ad · Link afiliacyjny</p>
+      </div>
+    </article>
+        </div>
+        <p class="see-all"><a class="btn" href="picks/">Zobacz wszystkie propozycje</a></p>
+      </div>
+    </section>
+
+    <section class="band guides-band" aria-labelledby="guides-heading">
+      <div class="wrap">
+        <h2 id="guides-heading">Poradniki o zwierzakach</h2>
+        <p class="note">Poradniki zakupowe według potrzeb, z linkami do Amazon z identyfikatorem partnerskim (#ad).</p>
+        <div class="guide-links">
+          <a class="guide-link" href="guides/golden-retriever-essentials/">
+            <img src="../guides/golden-retriever-essentials/img/thumb.svg" alt="Szczęśliwy golden retriever leży na słonecznym trawniku w jesiennym ogrodzie obok pomarańczowej gumowej piłki." width="640" height="360" loading="lazy">
+            <span class="guide-link-body">
+              <span class="kicker">Poradnik o rasie</span>
+              <strong>Niezbędnik golden retrievera</strong>
+              <span>Goldeny są duże, przyjazne, puchate i najszczęśliwsze, gdy mają coś do noszenia, gryzienia albo chlapania się. Oto akcesoria dopasowane do tego, jak ta rasa naprawdę żyje, sekcja po sekcji.</span>
+            </span>
+          </a>
+          <a class="guide-link" href="guides/new-kitten-must-haves/">
+            <img src="../guides/new-kitten-must-haves/img/thumb.svg" alt="Mały rudo-biały kociak rzuca się na wędkę z piórkami na kremowym dywanie w jasnym salonie." width="640" height="360" loading="lazy">
+            <span class="guide-link-body">
+              <span class="kicker">Poradnik o typie zwierzaka</span>
+              <strong>Niezbędnik nowego kociaka</strong>
+              <span>Kociak potrzebuje zaskakująco niewiele, by poczuć się jak w domu. Oto spokojna lista zakupów według potrzeb na pierwszy tydzień, z krótkim obchodem domu pod kątem bezpieczeństwa kociaka.</span>
+            </span>
+          </a>
+        </div>
+        <p class="see-all"><a class="btn" href="guides/">Wszystkie poradniki</a></p>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a href="./">LimaVibe</a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Sklep Ko-fi</a>
+        ·
+        <a href="picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="guides/">Poradniki o zwierzakach</a>
+        ·
+        <a href="astrology/">Astrologia zwierzaków</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p>Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach. #ad</p>
+      <p class="fine">Linki do produktów na tej stronie są linkami afiliacyjnymi (#ad). Mogę otrzymać prowizję, jeśli dokonasz zakupu za ich pośrednictwem, bez dodatkowych kosztów dla Ciebie. Nazwy, cechy i opisy pochodzą z ofert produktów oraz z naszych opublikowanych opisów pinów. Nie wymyślam opinii, ocen ani cen. Oryginalne sformułowanie: „As an Amazon Associate I earn from qualifying purchases.” Strony Amazon są w języku angielskim i prowadzą do sklepu w USA (amazon.com).</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-02" hidden>2026-12-02</time>
+</body>
+</html>

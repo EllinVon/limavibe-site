@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'ru' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'ru' });
+    }, true);
+  </script>
+  <title>Гороскоп для питомцев — LimaVibe</title>
+  <meta name="description" content="Звёздный свет и мягкие пледы — Ежедневный гороскоп для собак и кошек: игривое космическое настроение, прогноз для всех 12 знаков и оригинальная картинка. Только для развлечения — не совет по здоровью или поведению питомца.">
+  <link rel="canonical" href="https://limavibe.com/ru/astrology/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#2c4a3e">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:title" content="Гороскоп для питомцев — LimaVibe">
+  <meta property="og:description" content="Звёздный свет и мягкие пледы — Ежедневный гороскоп для собак и кошек: игривое космическое настроение, прогноз для всех 12 знаков и оригинальная картинка. Только для развлечения — не совет по здоровью или поведению питомца.">
+  <meta property="og:url" content="https://limavibe.com/ru/astrology/">
+  <meta property="og:image" content="https://limavibe.com/astrology/img/2026-12-02-og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Гороскоп для питомцев — LimaVibe">
+  <meta name="twitter:description" content="Звёздный свет и мягкие пледы — Ежедневный гороскоп для собак и кошек: игривое космическое настроение, прогноз для всех 12 знаков и оригинальная картинка. Только для развлечения — не совет по здоровью или поведению питомца.">
+  <meta name="twitter:image" content="https://limavibe.com/astrology/img/2026-12-02-og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #f6f1e8;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --card: #fffdf8;
+      --line: #e4d8c8;
+      --accent: #8b3d24;
+      --accent-hover: #6f2f1b;
+      --forest: #2c4a3e;
+      --forest-hover: #1f362e;
+      --disclose: #efe6d6;
+      --focus: #2c4a3e;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+    }
+    a { color: var(--forest); }
+    a:hover { color: var(--accent); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #fff;
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 20; }
+    .wrap {
+      width: min(70rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 .5rem;
+    }
+    h1, h2, h3 {
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 1rem 0;
+    }
+    .topnav .mark {
+      font-size: 1.15rem;
+      letter-spacing: .02em;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .15rem .35rem;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .4rem .7rem;
+      border-radius: 999px;
+    }
+    .nav-links a:hover { color: inherit; opacity: .8; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1px 0 currentColor;
+    }
+    .site-header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .85rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--forest); }
+    .site-header .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border-left: 4px solid var(--forest);
+      padding: .85rem 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .disclose p { margin: 0; }
+    .disclose .main { font-weight: 650; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #e8dfd2;
+    }
+    .card-body {
+      padding: 1rem 1.05rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      margin: 0 0 .5rem;
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: .7rem 1.15rem;
+      background: var(--forest);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 650;
+      font-size: 1rem;
+    }
+    .btn:hover { background: var(--forest-hover); color: #fff; }
+    .btn-accent { background: var(--accent); }
+    .btn-accent:hover { background: var(--accent-hover); color: #fff; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 0 2.25rem;
+      color: var(--muted);
+      font-size: .95rem;
+      margin-top: 2.5rem;
+    }
+    footer p { margin: 0 0 .6rem; }
+    footer .fine { font-size: .9rem; max-width: 46rem; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .4rem .7rem; border-radius: 999px;
+      border: 1px solid currentColor; line-height: 1.2; display: inline-flex; align-items: center; gap: .35rem;
+    }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .4rem; height: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 30; top: calc(100% + .4rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 10px 30px rgba(28,25,21,.18);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .95rem; padding: .55rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--forest); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 700; color: var(--forest); box-shadow: none; }
+    .lang-bar { background: var(--forest); color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .9rem; padding: .5rem 1rem; text-align: center; }
+    .lang-bar a { color: #fff; font-weight: 700; }
+    .lang-bar button { background: none; border: 0; color: #fff; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .page-head { padding: 1.75rem 0 0; }
+    .page-head h1 {
+      font-size: clamp(2rem, 6vw, 3.1rem);
+      margin: 0 0 .6rem;
+    }
+    .page-head .lede {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      font-size: 1.125rem;
+      max-width: 40rem;
+    }
+    .fun-note {
+      background: var(--card);
+      border-left: 4px solid var(--accent);
+      padding: .85rem 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .fun-note p { margin: 0; color: var(--muted); }
+    .today-hero, .day-hero {
+      display: grid;
+      gap: 1.5rem;
+      margin: 0 0 2.25rem;
+      align-items: start;
+    }
+    @media (min-width: 860px) {
+      .today-hero, .day-hero {
+        grid-template-columns: minmax(16rem, 22rem) 1fr;
+      }
+    }
+    .hero-frame {
+      margin: 0;
+    }
+    .hero-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      background: #e8dfd2;
+    }
+    .hero-copy .kicker { color: var(--accent); }
+    .hero-copy h2, .hero-copy .post-title {
+      font-size: clamp(1.7rem, 3.8vw, 2.4rem);
+      margin: 0 0 .75rem;
+    }
+    .hero-copy .intro {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.08rem;
+    }
+    .section-heading {
+      font-size: clamp(1.4rem, 3vw, 1.85rem);
+      margin: 0 0 1rem;
+    }
+    .sign-grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: 1fr;
+      margin: 0 0 2.5rem;
+    }
+    @media (min-width: 700px) {
+      .sign-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .sign-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.05rem 1.15rem 1.15rem;
+    }
+    .sign-card h3 {
+      margin: 0 0 .15rem;
+      font-size: 1.25rem;
+      color: var(--forest);
+    }
+    .sign-card .glyph {
+      color: var(--accent);
+      font-weight: 700;
+      margin-right: .35rem;
+    }
+    .sign-card .dates {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 .65rem;
+    }
+    .sign-card p {
+      margin: 0;
+      color: var(--ink);
+    }
+    .cosmic-picks { margin: 0 0 2.5rem; }
+    .cosmic-picks .note {
+      color: var(--muted);
+      margin: -.25rem 0 1.15rem;
+    }
+    .picks-grid {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 700px) {
+      .picks-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .archive { margin: 0 0 1rem; }
+    .archive ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .archive li {
+      border-top: 1px solid var(--line);
+    }
+    .archive a {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem 1rem;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      padding: .85rem 0;
+    }
+    .archive a:hover .archive-title { color: var(--accent); }
+    .archive-date {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .archive-title { font-weight: 700; }
+    .archive .empty { color: var(--muted); }
+    .back-link {
+      margin: 0 0 1.25rem;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .9rem;
+    }
+    .back-link a { text-decoration: none; }
+    .day-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 0 0 1.5rem;
+      font-size: .95rem;
+    }
+    .day-nav a { text-decoration: none; }
+
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="wrap">
+    <nav class="topnav" aria-label="Основная навигация">
+      <a class="mark" href="../">LimaVibe</a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Магазин</a>
+        <a href="../picks/">Подборки</a>
+        <a href="../guides/">Гиды</a>
+        <a href="./" aria-current="page">Астрология</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Бесплатный гид</a>
+        <details class="lang-switch">
+          <summary aria-label="Язык: Русский"><span aria-hidden="true">RU</span></summary>
+      <ul aria-label="Язык">
+        <li><a href="../../astrology/" hreflang="en" lang="en" data-lang="en">English</a></li>
+        <li><a href="../../el/astrology/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="./" hreflang="ru" lang="ru" data-lang="ru" aria-current="true">Русский</a></li>
+        <li><a href="../../pl/astrology/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <div class="page-head">
+      <p class="kicker">Каждый день для собак и кошек</p>
+      <h1>Гороскоп для питомцев</h1>
+      <p class="lede">Игривый ежедневный прогноз с оригинальной картинкой. Написан для развлечения, а не как совет по уходу.</p>
+      <aside class="fun-note" role="note">
+        <p>Только для развлечения — не совет по здоровью или поведению питомца.</p>
+      </aside>
+    </div>
+    <article class="today-hero" aria-labelledby="today-title">
+      <figure class="hero-frame">
+        <img src="../../astrology/img/2026-12-02.svg" alt="Коричневая дворняга и серо-белая кошка отдыхают вместе на кремовом вязаном пледе у деревянного окна; в сумеречном небе за окном виден полумесяц, звёзды и тонкие золотые линии созвездий." width="864" height="1152">
+      </figure>
+      <div class="hero-copy">
+        <p class="kicker">среда, 2 декабря 2026 · по времени Кипра</p>
+        <h2 id="today-title" class="post-title">Звёздный свет и мягкие пледы</h2>
+        <p class="intro">Сегодняшнее космическое настроение — мягкое сияние середины недели: звёздный свет на подоконнике, беспокойное желание поиграть и столь же сильное желание свить гнёздышко. Сезон Стрельца по-прежнему окрашивает небо любопытством, так что день может плавно качаться между приключением в коридоре и долгим, довольным валянием. Эти заметки — просто для удовольствия: счастливая игрушка или занятие, вероятное настроение и одна маленькая «лапозитивная» идея для каждого знака.</p>
+      </div>
+    </article>
+    <h2 class="section-heading" id="signs">Знаки на сегодня</h2>
+    <div class="sign-grid">
+    <article class="sign-card" id="aries">
+      <h3><span class="glyph" aria-hidden="true">♈︎</span>Овен</h3>
+      <p class="dates">21 марта – 19 апреля</p>
+      <p>Сегодня приступы беготни могут налетать яркими короткими вспышками и так же быстро стихать. Счастливое занятие — прыгучий мяч или короткий забег по коридору, а настроение смелое и игривое. Лапозитивный совет: предложите один бодрый перерыв на игру, а потом пусть питомец сам выберет гордую передышку на любимой подушке.</p>
+    </article>
+    <article class="sign-card" id="taurus">
+      <h3><span class="glyph" aria-hidden="true">♉︎</span>Телец</h3>
+      <p class="dates">20 апреля – 20 мая</p>
+      <p>Главная тема — уют: знакомая плюшевая лежанка или солнечный пятачок на полу покажутся настоящим призом. Настроение неспешное и ласковое, с повышенным интересом к медленным занятиям и желанием оставаться рядом. Лапозитивный совет: пусть подарки времени в этот день будут простыми — объятия, мягкая игрушка, на которую можно облокотиться, и никакой спешки.</p>
+    </article>
+    <article class="sign-card" id="gemini">
+      <h3><span class="glyph" aria-hidden="true">♊︎</span>Близнецы</h3>
+      <p class="dates">21 мая – 20 июня</p>
+      <p>У любопытства сразу два направления: окно и корзина с игрушками. Пара небольших игрушек, между которыми можно переключаться, или несколько минут наблюдения за улицей подойдут общительному, внимательному настроению. Лапозитивный совет: поменяйте игрушку в середине дня, чтобы день оставался интересным без большой постановки.</p>
+    </article>
+    <article class="sign-card" id="cancer">
+      <h3><span class="glyph" aria-hidden="true">♋︎</span>Рак</h3>
+      <p class="dates">21 июня – 22 июля</p>
+      <p>Важнее всего «база» дома, и тихий уголок или гнёздышко в форме пончика может стать сегодняшним штабом. Настроение нежное и преданное, с особым теплом к тому, кто сидит рядом. Лапозитивный совет: оставьте мягкий плед в привычном укрытии и дайте питомцу приходить и уходить, когда он сам захочет.</p>
+    </article>
+    <article class="sign-card" id="leo">
+      <h3><span class="glyph" aria-hidden="true">♌︎</span>Лев</h3>
+      <p class="dates">23 июля – 22 августа</p>
+      <p>Немного внимания публики не помешает. Эффектная игрушка — плавающий мяч для апорта для собак, шуршащая подушка для пинания для кошек — и много восторженного внимания подойдут гордому, солнечному настроению. Лапозитивный совет: отмечайте красивую потяжку или триумфальный прыжок так, будто вся комната — публика.</p>
+    </article>
+    <article class="sign-card" id="virgo">
+      <h3><span class="glyph" aria-hidden="true">♍︎</span>Дева</h3>
+      <p class="dates">23 августа – 22 сентября</p>
+      <p>Аккуратный, приятный распорядок будет в самый раз. Счастливое занятие — короткая знакомая игра на свободном пространстве, а потом игрушки возвращаются в корзину, если питомец любит помогать. Настроение тихо собранное и довольное. Лапозитивный совет: одна удачно выбранная игрушка, предложенная в привычное время, скорее порадует, чем куча новых.</p>
+    </article>
+    <article class="sign-card" id="libra">
+      <h3><span class="glyph" aria-hidden="true">♎︎</span>Весы</h3>
+      <p class="dates">23 сентября – 22 октября</p>
+      <p>Очарование дня — в компании, будь то общий дневной сон или нежная игра, которая нравится вам обоим. Настроение общительное и уравновешенное, с вниманием к гармонии в комнате. Лапозитивный совет: подстраивайтесь под темп питомца — немного игры, немного паузы — вместо того, чтобы выбирать одну крайность.</p>
+    </article>
+    <article class="sign-card" id="scorpio">
+      <h3><span class="glyph" aria-hidden="true">♏︎</span>Скорпион</h3>
+      <p class="dates">23 октября – 21 ноября</p>
+      <p>Концентрация уходит вглубь: одна любимая игрушка может полностью завладеть вниманием. Шуршащая подушка, прочная жевательная игрушка или укромный уголок могут стать счастливым выбором дня, а настроение — интенсивное, но до умиления милое. Лапозитивный совет: подарите питомцу непрерывный промежуток времени с этой любимой вещью, а потом уютное убежище.</p>
+    </article>
+    <article class="sign-card" id="sagittarius">
+      <h3><span class="glyph" aria-hidden="true">♐︎</span>Стрелец</h3>
+      <p class="dates">22 ноября – 21 декабря</p>
+      <p>Знак самого сезона в светлом, исследовательском настроении. Игра в апорт, новый для питомца уголок дома или игрушка, которая путешествует из комнаты в комнату, покажутся счастливыми — лишь бы приключение оставалось дома и в знакомой обстановке. Лапозитивный совет: последуйте за питомцем в короткую экскурсию по дому, а потом встретьте исследователя удобным местом для «посадки».</p>
+    </article>
+    <article class="sign-card" id="capricorn">
+      <h3><span class="glyph" aria-hidden="true">♑︎</span>Козерог</h3>
+      <p class="dates">22 декабря – 19 января</p>
+      <p>Побеждают привычные удобства. Знакомая жевательная игрушка, любимая лежанка или обычное дневное наблюдение из окна подойдут собранному, тихо гордому настроению. Лапозитивный совет: оставайтесь рядом с ритмами, которые питомцу уже нравятся; сегодняшняя радость — в надёжных вещах, сделанных с заботой.</p>
+    </article>
+    <article class="sign-card" id="aquarius">
+      <h3><span class="glyph" aria-hidden="true">♒︎</span>Водолей</h3>
+      <p class="dates">20 января – 18 февраля</p>
+      <p>В воздухе витает изобретательная игра — удочка, меняющая направление, маршрут вокруг мебели или наблюдательный пост с видом на что-то новое за окном. Настроение независимое и весёлое. Лапозитивный совет: выложите необычную (но безопасную и знакомую) игрушку и пусть питомец сам придумает игру.</p>
+    </article>
+    <article class="sign-card" id="pisces">
+      <h3><span class="glyph" aria-hidden="true">♓︎</span>Рыбы</h3>
+      <p class="dates">19 февраля – 20 марта</p>
+      <p>Мечтательный день с мягким фокусом подходит этому знаку: тёплый коврик, медленное моргание с дивана или нежная игрушка, тянущаяся следом. Настроение воображающее и милое. Лапозитивный совет: сегодня вечером слегка приглушите суету в доме и проведите вместе тихие неспешные минуты.</p>
+    </article>
+    </div>
+
+    <section class="cosmic-picks" aria-labelledby="picks-heading">
+      <h2 id="picks-heading" class="section-heading">Космические находки на сегодня</h2>
+      <p class="note">Необязательные находки под настроение дня. Каждая ссылка — партнёрская (#ad). Цены не указываются.</p>
+      <aside class="disclose" role="note">
+        <p class="main">Как участник программы Amazon Associates, я получаю комиссию с соответствующих покупок.</p>
+        <p class="sub">Ссылки на товары на этой странице являются партнёрскими (#ad). Я могу получить комиссию, если вы совершите покупку по ним, — для вас это не повлечёт дополнительных расходов. Названия, характеристики и описания взяты из карточек товаров и наших опубликованных текстов для пинов. Я не придумываю отзывы, рейтинги и цены. Оригинальная формулировка: «As an Amazon Associate I earn from qualifying purchases.» Страницы Amazon открываются на английском языке и ведут в американский магазин (amazon.com).</p>
+      </aside>
+      <div class="picks-grid">
+    <article class="card" id="p-B06XF4YD9Y" data-pet="cats" data-kind="beds">
+      <div class="card-media">
+        <img src="../../picks/img/B06XF4YD9Y.svg" alt="Коричневая кошка спит, свернувшись клубком, на плюшевом чёрном самосогревающемся коврике из искусственного меха у заиндевевшего зимнего окна." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>FurHaven ThermaNAP Self-Warming Cat Mat (22&quot;×17&quot; Black)</h3>
+      <p class="benefit">Плюшевый коврик без электричества для тех, кого манит тёплая дрёма на подоконнике.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
+        <p class="ad-note">#ad · Партнёрская ссылка</p>
+      </div>
+    </article>
+    <article class="card" id="p-B000F4AVPA" data-pet="dogs" data-kind="toys">
+      <div class="card-media">
+        <img src="../../picks/img/B01IOB9XAY.svg" alt="Золотистый ретривер сидит на покрытой инеем зимней траве рядом с оранжевым и синим рельефными резиновыми мячами для апорта." width="800" height="1200" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>Chuckit! Ultra Rubber Dog Ball (Medium 2.5-in, 2-Pack)</h3>
+      <p class="benefit">Мяч для апорта с высоким отскоком для знаков, настроенных на игровой перерыв посреди недели.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B000F4AVPA?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
+        <p class="ad-note">#ad · Партнёрская ссылка</p>
+      </div>
+    </article>
+      </div>
+    </section>
+
+
+    <section class="archive" aria-labelledby="archive-heading">
+      <h2 id="archive-heading" class="section-heading">Прошлые прогнозы</h2>
+      <p class="empty">Это первый ежедневный прогноз. Новые будут появляться здесь каждое утро.</p>
+    </section>
+
+
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a href="../">LimaVibe</a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Магазин Ko-fi</a>
+        ·
+        <a href="../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../guides/">Гиды для владельцев питомцев</a>
+        ·
+        <a href="./">Гороскоп для питомцев</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Бесплатный гид</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p>Как участник программы Amazon Associates, я получаю комиссию с соответствующих покупок. #ad</p>
+      <p class="fine">Ссылки на товары на этой странице являются партнёрскими (#ad). Я могу получить комиссию, если вы совершите покупку по ним, — для вас это не повлечёт дополнительных расходов. Названия, характеристики и описания взяты из карточек товаров и наших опубликованных текстов для пинов. Я не придумываю отзывы, рейтинги и цены. Оригинальная формулировка: «As an Amazon Associate I earn from qualifying purchases.» Страницы Amazon открываются на английском языке и ведут в американский магазин (amazon.com).</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-02" hidden>2026-12-02</time>
+</body>
+</html>
