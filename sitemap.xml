@@ -1,43 +1,309 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://limavibe.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limavibe.com/picks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/picks/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/picks/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/picks/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/picks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/picks/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/picks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/picks/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/picks/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/picks/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/picks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/picks/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/picks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/picks/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/picks/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/picks/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/picks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/picks/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/picks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/picks/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/picks/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/picks/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/picks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/picks/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://limavibe.com/astrology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/astrology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/astrology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/astrology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limavibe.com/astrology/2026-12-02/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/2026-12-02/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/astrology/2026-12-02/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/2026-12-02/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/astrology/2026-12-02/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/2026-12-02/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/astrology/2026-12-02/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/astrology/2026-12-02/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/astrology/2026-12-02/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://limavibe.com/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://limavibe.com/guides/golden-retriever-essentials/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/golden-retriever-essentials/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/guides/golden-retriever-essentials/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/golden-retriever-essentials/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/guides/golden-retriever-essentials/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/golden-retriever-essentials/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/guides/golden-retriever-essentials/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/golden-retriever-essentials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/golden-retriever-essentials/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limavibe.com/guides/new-kitten-must-haves/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/new-kitten-must-haves/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/guides/new-kitten-must-haves/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/new-kitten-must-haves/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/guides/new-kitten-must-haves/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/new-kitten-must-haves/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/guides/new-kitten-must-haves/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/guides/new-kitten-must-haves/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/new-kitten-must-haves/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
