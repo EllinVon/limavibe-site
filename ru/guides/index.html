@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'ru' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'ru' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'ru' });
+    }, true);
   </script>
   <title>Гиды для владельцев питомцев: всё для золотистого ретривера и нового котёнка | LimaVibe</title>
   <meta name="description" content="Гиды LimaVibe: самое необходимое для золотистого ретривера и must-have для нового котёнка — с коротким чек-листом, ответами на частые вопросы и ссылками на Amazon.">
@@ -428,6 +435,8 @@
         ·
         <a href="../astrology/">Гороскоп для питомцев</a>
         ·
+        <a href="../trading-tools/">Торговые инструменты</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Бесплатный гид</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -437,6 +446,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-02" hidden>2026-12-02</time>
+  <time datetime="2026-12-03" hidden>2026-12-03</time>
 </body>
 </html>

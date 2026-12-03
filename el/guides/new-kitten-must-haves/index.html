@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'el' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'el' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
+    }, true);
   </script>
   <title>Τα απαραίτητα για ένα νέο γατάκι: οδηγός αγορών πρώτης εβδομάδας | LimaVibe</title>
   <meta name="description" content="Οδηγός εκκίνησης για γατάκι: λεκάνη και άμμος, μπολ, στύλοι ξυσίματος, παιχνίδια, κρεβάτια και κρυψώνες, μεταφορέας, βούρτσισμα και απλή θωράκιση του σπιτιού, με γρήγορη λίστα και συχνές ερωτήσεις.">
@@ -391,7 +398,7 @@
       <p class="kicker">Οδηγός τύπου κατοικιδίου</p>
       <h1>Τα απαραίτητα για ένα νέο γατάκι</h1>
       <p class="lede">Ένα γατάκι χρειάζεται εκπληκτικά λίγα για να νιώσει σαν στο σπίτι του. Ακολουθεί μια ήρεμη λίστα αγορών ανά ανάγκη για την πρώτη εβδομάδα, με μια σύντομη βόλτα «θωράκισης» του σπιτιού για γατάκια.</p>
-      <p class="byline">Από το LimaVibe · Ενημερώθηκε 2 Δεκεμβρίου 2026 · 7 λεπτά ανάγνωσης</p>
+      <p class="byline">Από το LimaVibe · Ενημερώθηκε 3 Δεκεμβρίου 2026 · 7 λεπτά ανάγνωσης</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/new-kitten-must-haves/img/hero.svg" alt="Ένα μικρό κόκκινο και λευκό γατάκι χιμά πάνω σε ένα παιχνίδι με πούπουλα σε κρεμ χαλί σε ένα φωτεινό σαλόνι." width="1280" height="720" style="object-position: 50% 50%">
@@ -450,7 +457,8 @@
       <h2>Στύλοι ξυσίματος</h2>
       <p>Το ξύσιμο είναι φυσιολογική συμπεριφορά της γάτας, όχι κακοί τρόποι. Το κόλπο είναι να δώσετε στο γατάκι σας κάτι καλύτερο από τον καναπέ σας. Επιλέξτε έναν σταθερό στύλο που δεν κουνιέται όταν το γατάκι τον τραβά, και αρκετά ψηλό για να απλωθεί ολόκληρο.</p>
       <p>Βάλτε τον εκεί όπου το γατάκι σας ήδη του αρέσει να ξύνει ή κοντά στο μέρος που κοιμάται. Το σιζάλ είναι μια δημοφιλής επιφάνεια. Επαινέστε το γατάκι σας όταν τον χρησιμοποιεί.</p>
-    <article class="pick no-thumb" id="p-B07W865K8N">
+    <article class="pick" id="p-B07W865K8N">
+      <img src="../../../picks/img/B07W865K8N.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
         <p>Ένας ψηλός στύλος από υφαντό σιζάλ σε φαρδιά βάση 16 ιντσών (περίπου 41 εκ.), που περιγράφεται ως κατάλληλος για γάτες κάθε μεγέθους.</p>
@@ -627,6 +635,8 @@
         ·
         <a href="../../astrology/">Αστρολογία κατοικιδίων</a>
         ·
+        <a href="../../trading-tools/">Εργαλεία συναλλαγών</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -636,6 +646,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-02" hidden>2026-12-02</time>
+  <time datetime="2026-12-03" hidden>2026-12-03</time>
 </body>
 </html>
