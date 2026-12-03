@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'pl' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'pl' });
+    }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'pl' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'pl' });
+    }, true);
+  </script>
+  <title>Narzędzia handlowe do MetaTrader 5 — LimaVibe</title>
+  <meta name="description" content="Cztery narzędzia do MetaTrader 5 dla osób handlujących złotem i srebrem: GoldSilver Edge, GoldSilver Context, EA Fleet Guard MT5 i R Multiple Trade Manager MT5 w MQL5 Market.">
+  <link rel="canonical" href="https://limavibe.com/pl/trading-tools/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/trading-tools/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/trading-tools/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/trading-tools/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/trading-tools/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/trading-tools/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#2c4a3e">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:title" content="Narzędzia handlowe do MetaTrader 5 — LimaVibe">
+  <meta property="og:description" content="Cztery narzędzia do MetaTrader 5 dla osób handlujących złotem i srebrem: GoldSilver Edge, GoldSilver Context, EA Fleet Guard MT5 i R Multiple Trade Manager MT5 w MQL5 Market.">
+  <meta property="og:url" content="https://limavibe.com/pl/trading-tools/">
+  <meta property="og:image" content="https://limavibe.com/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Narzędzia handlowe do MetaTrader 5 — LimaVibe">
+  <meta name="twitter:description" content="Cztery narzędzia do MetaTrader 5 dla osób handlujących złotem i srebrem: GoldSilver Edge, GoldSilver Context, EA Fleet Guard MT5 i R Multiple Trade Manager MT5 w MQL5 Market.">
+  <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #f6f1e8;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --card: #fffdf8;
+      --line: #e4d8c8;
+      --accent: #8b3d24;
+      --accent-hover: #6f2f1b;
+      --forest: #2c4a3e;
+      --forest-hover: #1f362e;
+      --disclose: #efe6d6;
+      --focus: #2c4a3e;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+    }
+    a { color: var(--forest); }
+    a:hover { color: var(--accent); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #fff;
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 20; }
+    .wrap {
+      width: min(70rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 .5rem;
+    }
+    h1, h2, h3 {
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 1rem 0;
+    }
+    .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      font-size: 1.15rem;
+      letter-spacing: .02em;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 700;
+    }
+    .logo-mark { height: 36px; width: 36px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .4rem; vertical-align: middle; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 30px; width: 30px; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .15rem .35rem;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .4rem .7rem;
+      border-radius: 999px;
+    }
+    .nav-links a:hover { color: inherit; opacity: .8; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1px 0 currentColor;
+    }
+    .site-header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .85rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--forest); }
+    .site-header .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border-left: 4px solid var(--forest);
+      padding: .85rem 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .disclose p { margin: 0; }
+    .disclose .main { font-weight: 650; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #e8dfd2;
+    }
+    .card-body {
+      padding: 1rem 1.05rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      margin: 0 0 .5rem;
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: .7rem 1.15rem;
+      background: var(--forest);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 650;
+      font-size: 1rem;
+    }
+    .btn:hover { background: var(--forest-hover); color: #fff; }
+    .btn-accent { background: var(--accent); }
+    .btn-accent:hover { background: var(--accent-hover); color: #fff; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 0 2.25rem;
+      color: var(--muted);
+      font-size: .95rem;
+      margin-top: 2.5rem;
+    }
+    footer p { margin: 0 0 .6rem; }
+    footer .fine { font-size: .9rem; max-width: 46rem; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .4rem .7rem; border-radius: 999px;
+      border: 1px solid currentColor; line-height: 1.2; display: inline-flex; align-items: center; gap: .35rem;
+    }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .4rem; height: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 30; top: calc(100% + .4rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 10px 30px rgba(28,25,21,.18);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .95rem; padding: .55rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--forest); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 700; color: var(--forest); box-shadow: none; }
+    .lang-bar { background: var(--forest); color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .9rem; padding: .5rem 1rem; text-align: center; }
+    .lang-bar a { color: #fff; font-weight: 700; }
+    .lang-bar button { background: none; border: 0; color: #fff; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .tools-head { padding: 1.75rem 0 0; }
+    .tools-head h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0 0 .6rem; letter-spacing: -.01em; }
+    .tools-head .lede { margin: 0 0 1.25rem; color: var(--muted); font-size: 1.18rem; max-width: 42rem; }
+    .risk-note {
+      background: var(--disclose); border-left: 5px solid var(--accent); border-radius: 10px;
+      padding: .95rem 1.15rem; margin: 0 0 1.75rem; max-width: 46rem;
+    }
+    .risk-note h2 { margin: 0 0 .3rem; font-size: 1.05rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+    .risk-note p { margin: 0; }
+    .tools-grid { display: grid; gap: 1.1rem; grid-template-columns: 1fr; margin: 0 0 1.5rem; }
+    @media (min-width: 760px) { .tools-grid { grid-template-columns: 1fr 1fr; } }
+    .tool-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.15rem 1.2rem 1.25rem; }
+    .tool-top { display: flex; align-items: center; gap: .9rem; margin: 0 0 .7rem; }
+    .tool-icon { flex: 0 0 auto; border-radius: 14px; }
+    .tool-card h2 { font-size: 1.3rem; line-height: 1.25; margin: 0; color: var(--forest); }
+    .tool-type { display: inline-block; margin: 0 0 .15rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 650; }
+    .tool-card p.desc { margin: 0 0 1rem; color: var(--muted); }
+    .tool-card .btn { margin-top: auto; align-self: flex-start; }
+    .tool-card .ext-note { margin: .45rem 0 0; font-size: .85rem; color: var(--muted); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .tools-fine { max-width: 46rem; color: var(--muted); font-size: .95rem; }
+    .tools-fine p { margin: 0 0 .6rem; }
+
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Narzędzia handlowe", "url": "https://limavibe.com/pl/trading-tools/", "inLanguage": "pl", "description": "Cztery narzędzia do MetaTrader 5 dla osób handlujących złotem i srebrem: GoldSilver Edge, GoldSilver Context, EA Fleet Guard MT5 i R Multiple Trade Manager MT5 w MQL5 Market.", "hasPart": [{"@type": "WebPage", "name": "GoldSilver Edge", "url": "https://www.mql5.com/en/market/product/207206"}, {"@type": "WebPage", "name": "GoldSilver Context", "url": "https://www.mql5.com/en/market/product/207745"}, {"@type": "WebPage", "name": "EA Fleet Guard MT5", "url": "https://www.mql5.com/en/market/product/207807"}, {"@type": "WebPage", "name": "R Multiple Trade Manager MT5", "url": "https://www.mql5.com/en/market/product/207947"}]}</script>
+</head>
+<body>
+  <a class="skip" href="#content">Przejdź do narzędzi handlowych</a>
+  <header class="site-header">
+    <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja główna">
+      <a class="mark" href="../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span class="wordmark">LimaVibe</span></a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Sklep</a>
+        <a href="../picks/">Polecane</a>
+        <a href="../guides/">Poradniki</a>
+        <a href="../astrology/">Astrologia</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
+        <details class="lang-switch">
+          <summary aria-label="Język: Polski"><span aria-hidden="true">PL</span></summary>
+      <ul aria-label="Język">
+        <li><a href="../../trading-tools/" hreflang="en" lang="en" data-lang="en">English</a></li>
+        <li><a href="../../el/trading-tools/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="../../ru/trading-tools/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="./" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <div class="tools-head">
+      <p class="kicker">MetaTrader 5 · MQL5 Market</p>
+      <h1>Narzędzia handlowe</h1>
+      <p class="lede">Moje produkty dla MetaTrader 5, z naciskiem na złoto i srebro oraz na kontrolę ryzyka. Każdy jest sprzedawany w MQL5 Market, gdzie przed decyzją możesz przeczytać pełny opis.</p>
+      <aside class="risk-note" role="note" aria-labelledby="risk-h">
+        <h2 id="risk-h">Informacja o ryzyku</h2>
+        <p>Handel wiąże się z ryzykiem i możesz stracić pieniądze. Te narzędzia nie gwarantują zysków i nie są poradą inwestycyjną. Najpierw przetestuj je na koncie demo i nigdy nie ryzykuj pieniędzy, których nie możesz stracić. Wyniki z przeszłości nie gwarantują przyszłych.</p>
+      </aside>
+    </div>
+    <div class="tools-grid">
+        <article class="tool-card">
+          <div class="tool-top">
+            <svg class="tool-icon" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#2c4a3e"/><path d="M10 46 L22 34 L30 40 L40 24 L46 30 L55 17" fill="none" stroke="#f6f1e8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="55" cy="17" r="4" fill="#c9a24a"/><path d="M10 52h44" stroke="#8b3d24" stroke-width="2.4" stroke-dasharray="3 4" stroke-linecap="round"/></svg>
+            <div>
+              <span class="tool-type">Expert Advisor</span>
+              <h2>GoldSilver Edge</h2>
+            </div>
+          </div>
+          <p class="desc">Oparty na jasnych regułach Expert Advisor (trend i korekta) dla złota (XAUUSD) i srebra (XAGUSD). Każda transakcja jest otwierana ze stop lossem i take profitem, bez martingale i bez siatki.</p>
+          <a class="btn" href="https://www.mql5.com/en/market/product/207206" target="_blank" rel="noopener" data-product="207206">Zobacz w MQL5</a>
+          <p class="ext-note">Otwiera się w nowej karcie na mql5.com</p>
+        </article>
+        <article class="tool-card">
+          <div class="tool-top">
+            <svg class="tool-icon" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#2c4a3e"/><circle cx="26" cy="32" r="15" fill="#c9a24a"/><circle cx="40" cy="32" r="15" fill="#c3c7c2" fill-opacity=".92"/><path d="M33 19.4a15 15 0 0 1 0 25.2a15 15 0 0 1 0-25.2z" fill="#f6f1e8" fill-opacity=".55"/></svg>
+            <div>
+              <span class="tool-type">Wskaźnik</span>
+              <h2>GoldSilver Context</h2>
+            </div>
+          </div>
+          <p class="desc">Wskaźnik do MetaTrader 5, który pokazuje kontekst rynku dla złota i srebra na jednym wykresie: trend lub konsolidację, to, jak oba metale poruszają się razem, relację złoto/srebro oraz nietypowo duże spready. Nie składa zleceń i nie rysuje strzałek kupna/sprzedaży.</p>
+          <a class="btn" href="https://www.mql5.com/en/market/product/207745" target="_blank" rel="noopener" data-product="207745">Zobacz w MQL5</a>
+          <p class="ext-note">Otwiera się w nowej karcie na mql5.com</p>
+        </article>
+        <article class="tool-card">
+          <div class="tool-top">
+            <svg class="tool-icon" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#2c4a3e"/><path d="M32 10 L50 17 V31 C50 43 42 51 32 55 C22 51 14 43 14 31 V17 Z" fill="#f6f1e8"/><path d="M23.5 32.5 L30 39 L41 25" fill="none" stroke="#8b3d24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div>
+              <span class="tool-type">Narzędzie</span>
+              <h2>EA Fleet Guard MT5</h2>
+            </div>
+          </div>
+          <p class="desc">Uruchamiasz kilka Expert Advisorów na jednym koncie? To narzędzie sprawdza każdą otwartą pozycję i zlecenie oczekujące względem limitów dla całego konta, które ustawiasz, a każdą decyzję zapisuje w dzienniku CSV. Startuje w trybie Monitor, który tylko raportuje.</p>
+          <a class="btn" href="https://www.mql5.com/en/market/product/207807" target="_blank" rel="noopener" data-product="207807">Zobacz w MQL5</a>
+          <p class="ext-note">Otwiera się w nowej karcie na mql5.com</p>
+        </article>
+        <article class="tool-card">
+          <div class="tool-top">
+            <svg class="tool-icon" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#2c4a3e"/><path d="M12 48h40" stroke="#f6f1e8" stroke-width="3" stroke-linecap="round"/><path d="M16 48V38M26 48V32M36 48V24M46 48V16" stroke="#c9a24a" stroke-width="4" stroke-linecap="round"/><path d="M12 38h8" stroke="#8b3d24" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <div>
+              <span class="tool-type">Narzędzie</span>
+              <h2>R Multiple Trade Manager MT5</h2>
+            </div>
+          </div>
+          <p class="desc">Kalkulator ryzyka i menedżer transakcji. Przeciągnij stop na wykresie, zobacz wielkość pozycji i ryzyko w oknie potwierdzenia, a potem zarządzaj transakcją w wielokrotnościach R: break-even, częściowe zamknięcia i opcjonalny trailing stop. Nie generuje sygnałów.</p>
+          <a class="btn" href="https://www.mql5.com/en/market/product/207947" target="_blank" rel="noopener" data-product="207947">Zobacz w MQL5</a>
+          <p class="ext-note">Otwiera się w nowej karcie na mql5.com</p>
+        </article>
+    </div>
+    <div class="tools-fine">
+      <p>Platforma i zakup: zakupy i pobieranie odbywają się w MQL5 Market, a nie w LimaVibe. Potrzebny jest terminal MetaTrader 5 i rachunek u brokera.</p>
+      <p>MetaTrader i MQL5 to nazwy należące do ich właścicieli. LimaVibe nie jest powiązane z MetaQuotes ani przez nią rekomendowane.</p>
+      <p>Szukasz produktów dla zwierząt? <a href="../picks/">Sky &amp; Mocha Picks</a></p>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a class="foot-mark" href="../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span>LimaVibe</span></a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Sklep Ko-fi</a>
+        ·
+        <a href="../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../guides/">Poradniki o zwierzakach</a>
+        ·
+        <a href="../astrology/">Astrologia zwierzaków</a>
+        ·
+        <a href="../trading-tools/">Narzędzia handlowe</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p>Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach. #ad</p>
+      <p class="fine">Linki do produktów na tej stronie są linkami afiliacyjnymi (#ad). Mogę otrzymać prowizję, jeśli dokonasz zakupu za ich pośrednictwem, bez dodatkowych kosztów dla Ciebie. Nazwy, cechy i opisy pochodzą z ofert produktów oraz z naszych opublikowanych opisów pinów. Nie wymyślam opinii, ocen ani cen. Oryginalne sformułowanie: „As an Amazon Associate I earn from qualifying purchases.” Strony Amazon są w języku angielskim i prowadzą do sklepu w USA (amazon.com).</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-03" hidden>2026-12-03</time>
+</body>
+</html>
