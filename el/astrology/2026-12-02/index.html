@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'el' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'el' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
+    }, true);
   </script>
   <title>Φως αστεριών και απαλές κουβέρτες — Αστρολογία κατοικιδίων για 2 Δεκεμβρίου 2026</title>
   <meta name="description" content="Η σημερινή κοσμική διάθεση είναι μια απαλή μεσοβδόμαδη λάμψη: φως αστεριών στο περβάζι, μια ανήσυχη επιθυμία για παιχνίδι και μια εξίσου δυνατή επιθυμία για φωλιά. Η εποχή του Τοξότη χρωματίζει ακόμη τον ουρανό με περιέργεια, οπότε η μέρα μπορεί να ταλαντεύεται απαλά ανάμεσα σε μια περιπέτεια στον δ">
@@ -620,6 +627,8 @@
         <a href="../../guides/">Οδηγοί για κατοικίδια</a>
         ·
         <a href="../">Αστρολογία κατοικιδίων</a>
+        ·
+        <a href="../../trading-tools/">Εργαλεία συναλλαγών</a>
         ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
         ·

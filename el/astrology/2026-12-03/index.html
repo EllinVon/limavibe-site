@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'el' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'el' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
+    }, true);
   </script>
   <title>Φως φαναριού και χειμωνιάτικα αστέρια — Αστρολογία κατοικιδίων για 3 Δεκεμβρίου 2026</title>
   <meta name="description" content="Η κοσμική διάθεση της ημέρας μοιάζει με ένα φανάρι που μένει αναμμένο σε μια παγωμένη βεράντα: ένα μικρό, ζεστό φως που καλεί όλους να μαζευτούν κοντά καθώς βγαίνουν τα χειμωνιάτικα αστέρια. Ο ουρανός των αρχών Δεκεμβρίου είναι καθαρός και λαμπερός, έτσι η περιέργεια και η θαλπωρή εναλλάσσονται: μια">
@@ -620,6 +627,8 @@
         <a href="../../guides/">Οδηγοί για κατοικίδια</a>
         ·
         <a href="../">Αστρολογία κατοικιδίων</a>
+        ·
+        <a href="../../trading-tools/">Εργαλεία συναλλαγών</a>
         ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
         ·
