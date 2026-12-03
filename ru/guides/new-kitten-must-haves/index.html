@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'ru' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'ru' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'ru' });
+    }, true);
   </script>
   <title>Самое необходимое для нового котёнка: гид по покупкам на первую неделю | LimaVibe</title>
   <meta name="description" content="Стартовый гид для котёнка: лоток и наполнитель, миски, когтеточки, игрушки, лежанки и укрытия, переноска, груминг и простая подготовка дома, с быстрым чек-листом и ответами на частые вопросы.">
@@ -391,7 +398,7 @@
       <p class="kicker">Гид по виду питомца</p>
       <h1>Самое необходимое для нового котёнка</h1>
       <p class="lede">Котёнку нужно на удивление немного, чтобы почувствовать себя дома. Вот спокойный список покупок по потребностям на первую неделю и короткий обход дома с точки зрения безопасности для котёнка.</p>
-      <p class="byline">Автор: LimaVibe · Обновлено 2 декабря 2026 · 6 мин чтения</p>
+      <p class="byline">Автор: LimaVibe · Обновлено 3 декабря 2026 · 6 мин чтения</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/new-kitten-must-haves/img/hero.svg" alt="Маленький рыжий с белым котёнок прыгает на игрушку-удочку с перьями на кремовом ковре в светлой гостиной." width="1280" height="720" style="object-position: 50% 50%">
@@ -450,7 +457,8 @@
       <h2>Когтеточки</h2>
       <p>Царапанье — нормальное поведение кошки, а не дурные манеры. Весь секрет в том, чтобы предложить котёнку что-то лучше вашего дивана. Выбирайте устойчивую когтеточку, которая не шатается, когда котёнок тянет её на себя, и достаточно высокую, чтобы потянуться во весь рост.</p>
       <p>Поставьте её там, где котёнок уже любит царапать, или рядом с местом, где он спит. Сизаль — популярное покрытие. Хвалите котёнка, когда он ею пользуется.</p>
-    <article class="pick no-thumb" id="p-B07W865K8N">
+    <article class="pick" id="p-B07W865K8N">
+      <img src="../../../picks/img/B07W865K8N.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
         <p>Высокая когтеточка из плетёного сизаля на широком основании 16 дюймов (около 41 см), по описанию подходит кошкам любого размера.</p>
@@ -627,6 +635,8 @@
         ·
         <a href="../../astrology/">Гороскоп для питомцев</a>
         ·
+        <a href="../../trading-tools/">Торговые инструменты</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Бесплатный гид</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -636,6 +646,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-02" hidden>2026-12-02</time>
+  <time datetime="2026-12-03" hidden>2026-12-03</time>
 </body>
 </html>

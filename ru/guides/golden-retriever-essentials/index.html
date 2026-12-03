@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'ru' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'ru' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'ru' });
+    }, true);
   </script>
   <title>Золотистый ретривер: гид по снаряжению для линьки, апорта и грязи | LimaVibe</title>
   <meta name="description" content="Практичный гид по снаряжению для золотистого ретривера: уход за шерстью при сильной линьке, лежаки для крупных собак, игрушки для апорта и грызения, очистка грязных лап, клетки, чехлы на сиденья автомобиля и игры в воде.">
@@ -391,7 +398,7 @@
       <p class="kicker">Гид по породе</p>
       <h1>Всё необходимое для золотистого ретривера</h1>
       <p class="lede">Золотистые ретриверы большие, дружелюбные, пушистые и счастливее всего, когда есть что носить, грызть или в чём плескаться. Вот снаряжение, которое подходит реальному образу жизни породы, раздел за разделом.</p>
-      <p class="byline">Автор: LimaVibe · Обновлено 2 декабря 2026 · 6 мин чтения</p>
+      <p class="byline">Автор: LimaVibe · Обновлено 3 декабря 2026 · 6 мин чтения</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/golden-retriever-essentials/img/hero.svg" alt="Счастливый золотистый ретривер лежит на солнечной лужайке в осеннем саду рядом с оранжевым резиновым мячом." width="1280" height="720" style="object-position: 50% 55%">
@@ -525,7 +532,8 @@
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
     </article>
-    <article class="pick no-thumb" id="p-B083C3FKH1">
+    <article class="pick" id="p-B083C3FKH1">
+      <img src="../../../picks/img/B083C3FKH1.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>Active Pets XL Waterproof Hammock Car Seat Cover</h3>
         <p>Четырёхслойный чехол из ткани Oxford 600D, который трансформируется в гамак, чехол на задний диван или накладку в багажник. Сделан для внедорожников, пикапов и больших седанов и стирается в машине.</p>
@@ -616,6 +624,8 @@
         ·
         <a href="../../astrology/">Гороскоп для питомцев</a>
         ·
+        <a href="../../trading-tools/">Торговые инструменты</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Бесплатный гид</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -625,6 +635,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-02" hidden>2026-12-02</time>
+  <time datetime="2026-12-03" hidden>2026-12-03</time>
 </body>
 </html>
