@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'en' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'en' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'en' });
+    }, true);
   </script>
   <title>Pet Astrology — LimaVibe</title>
   <meta name="description" content="Lantern Glow and Winter Stars — Daily pet astrology for dogs and cats: a playful cosmic vibe, a forecast for all 12 signs, and an original picture. For fun and entertainment only — not pet health or behavior advice.">
@@ -619,6 +626,8 @@
         <a href="../guides/">Pet Guides</a>
         ·
         <a href="./">Pet Astrology</a>
+        ·
+        <a href="../trading-tools/">Trading tools</a>
         ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
         ·
