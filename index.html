@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'en' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'en' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'en' });
+    }, true);
   </script>
   <title>LimaVibe — Planners, Journals, and Pet Picks</title>
   <meta name="description" content="LimaVibe is a shop for digital planners and journals, plus Sky &amp; Mocha Picks — a curated list of dog and cat finds. As an Amazon Associate I earn from qualifying purchases.">
@@ -419,6 +426,23 @@
       .hero-copy { padding: 2rem 0 2.4rem; }
     }
 
+    .tools-banner { margin: 3rem 0 0; }
+    .tools-banner-inner {
+      display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+      background: var(--forest); color: var(--paper); border-radius: 18px; padding: 1.4rem 1.6rem;
+    }
+    .tools-banner-art { flex: 0 0 auto; width: 150px; height: auto; }
+    .tools-banner-text { flex: 1 1 18rem; min-width: 0; }
+    .tools-banner .kicker { color: rgba(246,241,232,.75); margin: 0 0 .25rem; }
+    .tools-banner h2 { margin: 0 0 .4rem; font-size: clamp(1.35rem, 3vw, 1.7rem); color: var(--paper); }
+    .tools-banner p { margin: 0; color: rgba(246,241,232,.9); font-size: 1rem; }
+    .tools-banner .btn { background: var(--paper); color: var(--forest); flex: 0 0 auto; }
+    .tools-banner .btn:hover { background: #fff; color: var(--accent); }
+    @media (max-width: 640px) {
+      .tools-banner-inner { padding: 1.15rem 1.15rem 1.3rem; gap: 1rem; }
+      .tools-banner-art { width: 110px; }
+    }
+
   </style>
 </head>
 <body>
@@ -547,6 +571,20 @@
       </div>
     </section>
 
+    <section class="tools-banner" aria-labelledby="tools-banner-h">
+      <div class="wrap">
+        <div class="tools-banner-inner">
+          <svg class="tools-banner-art" viewBox="0 0 220 120" width="220" height="120" aria-hidden="true" focusable="false"><g stroke="#f6f1e8" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"><path d="M24 44v50M54 30v54M84 52v40M114 36v46M144 20v50M174 28v38"/></g><g fill="#f6f1e8" fill-opacity=".85"><rect x="17" y="58" width="14" height="28" rx="2"/><rect x="77" y="62" width="14" height="22" rx="2"/><rect x="137" y="30" width="14" height="30" rx="2"/></g><g fill="#8b3d24"><rect x="47" y="42" width="14" height="30" rx="2"/><rect x="107" y="46" width="14" height="26" rx="2"/><rect x="167" y="38" width="14" height="20" rx="2"/></g><circle cx="196" cy="88" r="18" fill="#c9a24a"/><circle cx="178" cy="98" r="14" fill="#c3c7c2" fill-opacity=".95"/></svg>
+          <div class="tools-banner-text">
+            <p class="kicker">Also from LimaVibe</p>
+            <h2 id="tools-banner-h">Trading tools for MetaTrader 5</h2>
+            <p>An Expert Advisor, an indicator and two risk utilities for gold and silver traders, sold on the MQL5 Market. Trading involves risk.</p>
+          </div>
+          <a class="btn" href="trading-tools/" data-ga-event="tools_banner_click">See the trading tools</a>
+        </div>
+      </div>
+    </section>
+
   </main>
   <footer>
     <div class="wrap">
@@ -561,6 +599,8 @@
         <a href="guides/">Pet Guides</a>
         ·
         <a href="astrology/">Pet Astrology</a>
+        ·
+        <a href="trading-tools/">Trading tools</a>
         ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
         ·
