@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'en' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'en' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'en' });
+    }, true);
   </script>
   <title>Must-Haves for a New Kitten: First-Week Shopping Guide | LimaVibe</title>
   <meta name="description" content="A kitten starter guide: litter setup, bowls, scratchers, toys, beds and hideouts, a carrier, grooming and simple kitten-proofing, with a quick checklist and FAQ.">
@@ -391,7 +398,7 @@
       <p class="kicker">Pet-type guide</p>
       <h1>Must-Haves for a New Kitten</h1>
       <p class="lede">A kitten needs surprisingly little to feel at home. Here is a calm, need-by-need shopping list for the first week, with a short kitten-proofing walk-through.</p>
-      <p class="byline">By LimaVibe · Updated 2 December 2026 · 6 min read</p>
+      <p class="byline">By LimaVibe · Updated 3 December 2026 · 6 min read</p>
     </div>
     <figure class="guide-hero">
       <img src="img/hero.svg" alt="A small ginger and white kitten pouncing on a feather wand toy on a cream rug in a bright living room." width="1280" height="720" style="object-position: 50% 50%">
@@ -450,7 +457,8 @@
       <h2>Scratchers</h2>
       <p>Scratching is normal cat behavior, not bad manners. The trick is giving your kitten something better than your couch. Choose a stable post that does not wobble when your kitten pulls on it, and tall enough for a full stretch.</p>
       <p>Put it where your kitten already likes to scratch or near where they sleep. Sisal is a popular surface. Praise your kitten for using it.</p>
-    <article class="pick no-thumb" id="p-B07W865K8N">
+    <article class="pick" id="p-B07W865K8N">
+      <img src="../../picks/img/B07W865K8N.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
         <p>A tall woven-sisal post on a wide 16-inch base, described as suitable for cats of all sizes.</p>
@@ -627,6 +635,8 @@
         ·
         <a href="../../astrology/">Pet Astrology</a>
         ·
+        <a href="../../trading-tools/">Trading tools</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -636,6 +646,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-02" hidden>2026-12-02</time>
+  <time datetime="2026-12-03" hidden>2026-12-03</time>
 </body>
 </html>
