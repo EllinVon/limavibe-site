@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'ru' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'ru' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'ru' });
+    }, true);
   </script>
   <title>Свет фонаря и зимние звёзды — гороскоп для питомцев на 3 декабря 2026</title>
   <meta name="description" content="Космическое настроение дня похоже на фонарь, оставленный гореть на морозном крыльце: маленький тёплый огонёк, который зовёт всех собраться поближе, пока зажигаются зимние звёзды. Небо начала декабря ясное и яркое, поэтому любопытство и уют сменяют друг друга: вдохнуть свежего воздуха, а потом радост">
@@ -620,6 +627,8 @@
         <a href="../../guides/">Гиды для владельцев питомцев</a>
         ·
         <a href="../">Гороскоп для питомцев</a>
+        ·
+        <a href="../../trading-tools/">Торговые инструменты</a>
         ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Бесплатный гид</a>
         ·

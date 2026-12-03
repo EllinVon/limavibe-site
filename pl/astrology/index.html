@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'pl' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'pl' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'pl' });
+    }, true);
   </script>
   <title>Astrologia zwierzaków — LimaVibe</title>
   <meta name="description" content="Blask latarni i zimowe gwiazdy — Codzienna astrologia dla psów i kotów: figlarny kosmiczny nastrój, prognoza dla wszystkich 12 znaków i oryginalny obrazek. Wyłącznie dla zabawy i rozrywki — to nie jest porada dotycząca zdrowia ani zachowania zwierzaka.">
@@ -619,6 +626,8 @@
         <a href="../guides/">Poradniki o zwierzakach</a>
         ·
         <a href="./">Astrologia zwierzaków</a>
+        ·
+        <a href="../trading-tools/">Narzędzia handlowe</a>
         ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
         ·
