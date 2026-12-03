@@ -352,4 +352,48 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://limavibe.com/trading-tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/trading-tools/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/trading-tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/trading-tools/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/trading-tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/trading-tools/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/trading-tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/trading-tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/trading-tools/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>

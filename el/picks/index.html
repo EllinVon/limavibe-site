@@ -18,6 +18,13 @@
       var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
       gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'el' });
     }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'el' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
+    }, true);
   </script>
   <title>Sky &amp; Mocha Picks — Αγαπημένα για σκύλους και γάτες</title>
   <meta name="description" content="Sky &amp; Mocha Picks: μια επιλεγμένη λίστα με προϊόντα για σκύλους και γάτες στην Amazon, μαζί με έναν δωρεάν οδηγό δώρων. Ως συνεργάτης της Amazon (Amazon Associate) κερδίζω από πωλήσεις που πληρούν τις προϋποθέσεις.">
@@ -580,6 +587,8 @@
         <a href="../guides/">Οδηγοί για κατοικίδια</a>
         ·
         <a href="../astrology/">Αστρολογία κατοικιδίων</a>
+        ·
+        <a href="../trading-tools/">Εργαλεία συναλλαγών</a>
         ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
         ·
