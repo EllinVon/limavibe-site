@@ -23,11 +23,12 @@
       if (!a) return;
       var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
       if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'pl' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'pl' });
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'pl' });
     }, true);
   </script>
   <title>Astrologia zwierzaków — LimaVibe</title>
-  <meta name="description" content="Blask latarni i zimowe gwiazdy — Codzienna astrologia dla psów i kotów: figlarny kosmiczny nastrój, prognoza dla wszystkich 12 znaków i oryginalny obrazek. Wyłącznie dla zabawy i rozrywki — to nie jest porada dotycząca zdrowia ani zachowania zwierzaka.">
+  <meta name="description" content="Śladem starej mapy gwiazd — Codzienna astrologia dla psów i kotów: figlarny kosmiczny nastrój, prognoza dla wszystkich 12 znaków i oryginalny obrazek. Wyłącznie dla zabawy i rozrywki — to nie jest porada dotycząca zdrowia ani zachowania zwierzaka.">
   <link rel="canonical" href="https://limavibe.com/pl/astrology/">
   <link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/">
   <link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/">
@@ -45,15 +46,15 @@
   <meta property="og:locale:alternate" content="el_GR">
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:title" content="Astrologia zwierzaków — LimaVibe">
-  <meta property="og:description" content="Blask latarni i zimowe gwiazdy — Codzienna astrologia dla psów i kotów: figlarny kosmiczny nastrój, prognoza dla wszystkich 12 znaków i oryginalny obrazek. Wyłącznie dla zabawy i rozrywki — to nie jest porada dotycząca zdrowia ani zachowania zwierzaka.">
+  <meta property="og:description" content="Śladem starej mapy gwiazd — Codzienna astrologia dla psów i kotów: figlarny kosmiczny nastrój, prognoza dla wszystkich 12 znaków i oryginalny obrazek. Wyłącznie dla zabawy i rozrywki — to nie jest porada dotycząca zdrowia ani zachowania zwierzaka.">
   <meta property="og:url" content="https://limavibe.com/pl/astrology/">
-  <meta property="og:image" content="https://limavibe.com/astrology/img/2026-12-03-og.svg">
+  <meta property="og:image" content="https://limavibe.com/astrology/img/2026-12-04-og.svg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Astrologia zwierzaków — LimaVibe">
-  <meta name="twitter:description" content="Blask latarni i zimowe gwiazdy — Codzienna astrologia dla psów i kotów: figlarny kosmiczny nastrój, prognoza dla wszystkich 12 znaków i oryginalny obrazek. Wyłącznie dla zabawy i rozrywki — to nie jest porada dotycząca zdrowia ani zachowania zwierzaka.">
-  <meta name="twitter:image" content="https://limavibe.com/astrology/img/2026-12-03-og.svg">
+  <meta name="twitter:description" content="Śladem starej mapy gwiazd — Codzienna astrologia dla psów i kotów: figlarny kosmiczny nastrój, prognoza dla wszystkich 12 znaków i oryginalny obrazek. Wyłącznie dla zabawy i rozrywki — to nie jest porada dotycząca zdrowia ani zachowania zwierzaka.">
+  <meta name="twitter:image" content="https://limavibe.com/astrology/img/2026-12-04-og.svg">
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       var sw = document.querySelector('.lang-switch');
@@ -498,12 +499,12 @@
     </div>
     <article class="today-hero" aria-labelledby="today-title">
       <figure class="hero-frame">
-        <img src="../../astrology/img/2026-12-03.svg" alt="Bajkowy obraz złotego psa leżącego obok pręgowanego kota na zaśnieżonej drewnianej werandzie o zmierzchu, z płonącą latarnią, dzierganym szalikiem na balustradzie, zaśnieżonymi sosnami i gwiazdozbiorem ze złotych linii na rozgwieżdżonym, granatowym niebie." width="864" height="1152">
+        <img src="../../astrology/img/2026-12-04.svg" alt="Ilustracja: złocisty pies śpi zwinięty obok pręgowanego kota na okrągłym plecionym dywaniku, pod dużą zabytkową mapą gwiazd w złotej ramie z rysunkami konstelacji na ścianie w kolorze pergaminu; ciepłe światło lampy i doniczka z bluszczem obok." width="864" height="1152">
       </figure>
       <div class="hero-copy">
-        <p class="kicker">czwartek, 3 grudnia 2026 · czas cypryjski</p>
-        <h2 id="today-title" class="post-title">Blask latarni i zimowe gwiazdy</h2>
-        <p class="intro">Dzisiejszy kosmiczny klimat przypomina latarnię pozostawioną zapaloną na mroźnej werandzie: małe, ciepłe światło, które zaprasza wszystkich, by zebrali się blisko, gdy na niebie pojawiają się zimowe gwiazdy. Niebo na początku grudnia jest rześkie i jasne, więc ciekawość i przytulność zmieniają się na zmianę: odrobina świeżego powietrza, a potem radosny powrót do ciepła. To wszystko tylko dla zabawy: szczęśliwa zabawka lub aktywność, prawdopodobny nastrój i jeden mały łapo-zytywny pomysł dla każdego znaku.</p>
+        <p class="kicker">piątek, 4 grudnia 2026 · czas cypryjski</p>
+        <h2 id="today-title" class="post-title">Śladem starej mapy gwiazd</h2>
+        <p class="intro">Dzisiejszy kosmiczny nastrój to stara mapa gwiazd rozwieszona na ścianie: złote linie łączą maleńkie punkciki światła, a w powietrzu czuć ciekawość, że każda ścieżka prowadzi w jakieś przytulne miejsce. Początek grudnia pasuje zwierzakom, które lubią wędrować i się zastanawiać: najpierw odważna mała przygoda, potem ciepłe lądowanie w domu. To wszystko tylko dla zabawy: szczęśliwe zajęcie, możliwy nastrój i jedna mała łapo-zytywna wskazówka dla każdego znaku.</p>
       </div>
     </article>
     <h2 class="section-heading" id="signs">Dzisiejsze znaki</h2>
@@ -511,62 +512,62 @@
     <article class="sign-card" id="aries">
       <h3><span class="glyph" aria-hidden="true">♈︎</span>Baran</h3>
       <p class="dates">21 marca – 19 kwietnia</p>
-      <p>Iskra odwagi sprawia, że dzień wygląda jak wyprawa. Szybka zabawa w chowanie zabawki między meblami to szczęśliwa aktywność, a nastrój jest śmiały i niecierpliwy. Łapo-zytywna wskazówka: głośno świętuj każde triumfalne znalezisko, jakby właśnie odkryli skarb.</p>
+      <p>Przygoda woła, a ten znak odpowiada pierwszy. Zabawa w „idź za przewodnikiem” po całym domu to szczęśliwe zajęcie, a nastrój jest śmiały i pełen energii. Łapo-zytywna wskazówka: prowadź zabawę wesołym głosem i pozwól im zrobić ostatnie okrążenie jako zwycięzcom.</p>
     </article>
     <article class="sign-card" id="taurus">
       <h3><span class="glyph" aria-hidden="true">♉︎</span>Byk</h3>
       <p class="dates">20 kwietnia – 20 maja</p>
-      <p>Dziś wygrywają powolne, stałe przyjemności. Ulubiona, wysłużona zabawka i długie, delikatne szczotkowanie to czysty luksus, a nastrój jest łagodny i zadowolony. Łapo-zytywna wskazówka: niech popołudnie będzie spokojne i znajome, bez niespodzianek w planie.</p>
+      <p>Gwiazdą dnia są spokojne wygody. Powolny spacer po ogrodzie lub balkonie z obwąchiwaniem wszystkiego dookoła to szczęśliwe zajęcie, a nastrój jest rozluźniony i zadowolony. Łapo-zytywna wskazówka: pozwól im wyznaczać tempo i zatrzymywać się tam, gdzie coś ciekawie pachnie.</p>
     </article>
     <article class="sign-card" id="gemini">
       <h3><span class="glyph" aria-hidden="true">♊︎</span>Bliźnięta</h3>
       <p class="dates">21 maja – 20 czerwca</p>
-      <p>Dwa pomysły naraz? Oczywiście. Zmienianie piszczącej zabawki na szeleszczącą zapewnia temu znakowi rozrywkę, a nastrój jest gadatliwy i bystry. Łapo-zytywna wskazówka: odpowiadaj przyjaźnie na ich dźwięki i spojrzenia, bo dziś prawdziwą zabawą jest rozmowa.</p>
+      <p>Ciekawość pojawia się dziś parami. Figlarna zabawa w chowanego za framugą drzwi to szczęśliwe zajęcie, a nastrój jest gadatliwy i psotny. Łapo-zytywna wskazówka: wyskocz z radosną niespodzianką i odpowiadaj na każdy ich dźwięk.</p>
     </article>
     <article class="sign-card" id="cancer">
       <h3><span class="glyph" aria-hidden="true">♋︎</span>Rak</h3>
       <p class="dates">21 czerwca – 22 lipca</p>
-      <p>Przytulne kąciki świecą dziś pod niebem jeszcze jaśniej. Budowa małego fortu z kocyków obok ulubionego miejsca to szczęśliwa aktywność, a nastrój jest czuły i sentymentalny. Łapo-zytywna wskazówka: usiądź obok z książką i po prostu dziel z nimi ciche towarzystwo.</p>
+      <p>Pod dzisiejszą mapą gwiazd dom wydaje się wyjątkowo ciepły. Wieczorne posiedzenie obok lampy to szczęśliwe zajęcie, a nastrój jest czuły i lojalny. Łapo-zytywna wskazówka: spędź kilka spokojnych minut obok siebie, bez ekranów i bez pośpiechu.</p>
     </article>
     <article class="sign-card" id="leo">
       <h3><span class="glyph" aria-hidden="true">♌︎</span>Lew</h3>
       <p class="dates">23 lipca – 22 sierpnia</p>
-      <p>Światła sceny są włączone i ten znak dobrze o tym wie. Wielkie wejście do pokoju i krótka, efektowna zabawa pasują do promiennego, pewnego siebie nastroju. Łapo-zytywna wskazówka: zrób pochlebne zdjęcie ich najlepszej pozy i powiedz, że trafi na ścianę sławy.</p>
+      <p>Reflektor sam odnajduje ten znak. Wielkie wejście po dywanie niczym po wybiegu to szczęśliwe zajęcie, a nastrój jest dumny i promienny. Łapo-zytywna wskazówka: nagrodź występ brawami, a bis z pewnością nastąpi.</p>
     </article>
     <article class="sign-card" id="virgo">
       <h3><span class="glyph" aria-hidden="true">♍︎</span>Panna</h3>
       <p class="dates">23 sierpnia – 22 września</p>
-      <p>Porządek przynosi dziś spokój. Mała, schludna zabawa-łamigłówka, na przykład szukanie zabawki ukrytej pod złożonym ręcznikiem, to szczęśliwa aktywność, a nastrój jest skupiony i zadowolony. Łapo-zytywna wskazówka: niech zabawy będą krótkie i uporządkowane, z wyraźnym początkiem i radosnym zakończeniem.</p>
+      <p>Uporządkowany plan sprawia, że wszystko wydaje się na swoim miejscu. Odnoszenie ulubionych zabawek do koszyka jedna po drugiej to szczęśliwe zajęcie, a nastrój jest staranny i zadowolony. Łapo-zytywna wskazówka: podziękuj za pomoc, bo dobrze wykonana robota zasługuje na uznanie.</p>
     </article>
     <article class="sign-card" id="libra">
       <h3><span class="glyph" aria-hidden="true">♎︎</span>Waga</h3>
       <p class="dates">23 września – 22 października</p>
-      <p>Tematem jest harmonia, a zrównoważony dzień zabawy i odpoczynku wydaje się idealny. Delikatne przeciąganie lub wspólna pogoń za sznurkiem to szczęśliwy wybór, a nastrój jest słodki i towarzyski. Łapo-zytywna wskazówka: zaproś do zabawy innego członka rodziny, bo dobre towarzystwo wszystko upiększa.</p>
+      <p>Dobre towarzystwo to dziś najjaśniejszy gwiazdozbiór. Spokojny spacer ramię w ramię z przyjaznym czworonożnym kolegą lub ulubioną osobą to szczęśliwe zajęcie, a nastrój jest pełen wdzięku i towarzyski. Łapo-zytywna wskazówka: utrzymaj łagodne tempo, by wszyscy cieszyli się wycieczką.</p>
     </article>
     <article class="sign-card" id="scorpio">
       <h3><span class="glyph" aria-hidden="true">♏︎</span>Skorpion</h3>
       <p class="dates">23 października – 21 listopada</p>
-      <p>W powietrzu unosi się tajemnica, a ten znak uwielbia sekrety. Wywęszenie zabawki ukrytej w kartonowym pudełku to szczęśliwa aktywność, a nastrój jest ciekawski i intensywny. Łapo-zytywna wskazówka: pozwól im rozwiązać zagadkę we własnym tempie, a potem świętujcie wielkie odkrycie.</p>
+      <p>W powietrzu czuć tajemnicę, a ten znak już się za nią zabrał. Podążanie śladem szeleszczącego papieru do ukrytej ulubionej zabawki to szczęśliwe zajęcie, a nastrój jest skupiony i intensywny. Łapo-zytywna wskazówka: gdy zagadka zostanie rozwiązana, uczcij odkrycie cichym wiwatem.</p>
     </article>
     <article class="sign-card" id="sagittarius">
       <h3><span class="glyph" aria-hidden="true">♐︎</span>Strzelec</h3>
       <p class="dates">22 listopada – 21 grudnia</p>
-      <p>Sezon Strzelca podtrzymuje ducha odkrywcy. Zbadanie nowego zakątka domu lub świeżego miejsca przy oknie to szczęśliwa aktywność, a nastrój jest przygodowy i pogodny. Łapo-zytywna wskazówka: przestaw poduszkę lub dwie, żeby było coś nowego do odkrycia.</p>
+      <p>Sezon Strzelca trwa w pełni, a duch odkrywcy jest wysoko. Udawana wyprawa przez wzgórze z poduszek to szczęśliwe zajęcie, a nastrój jest swobodny i radosny. Łapo-zytywna wskazówka: kibicuj odkrywcy i „zatknij flagę”, czyli ulubioną zabawkę, na szczycie.</p>
     </article>
     <article class="sign-card" id="capricorn">
       <h3><span class="glyph" aria-hidden="true">♑︎</span>Koziorożec</h3>
       <p class="dates">22 grudnia – 19 stycznia</p>
-      <p>Dziś rządzi wytrwała ambicja, nawet w najmniejszych zadaniach. Ćwiczenie ulubionej sztuczki, którą już dobrze znają, to szczęśliwa aktywność, a nastrój jest dumny i zdeterminowany. Łapo-zytywna wskazówka: powiedz na głos, że zauważasz ich starania, bo odrobina uznania wiele znaczy.</p>
+      <p>Dziś rządzi cicha determinacja. Cierpliwa zabawa w dotknięcie nosem, w której trącają nosem twoją otwartą dłoń, to szczęśliwe zajęcie, a nastrój jest skupiony i dumny. Łapo-zytywna wskazówka: niech sesja będzie krótka i zakończ ją radosnym „brawo”.</p>
     </article>
     <article class="sign-card" id="aquarius">
       <h3><span class="glyph" aria-hidden="true">♒︎</span>Wodnik</h3>
       <p class="dates">20 stycznia – 18 lutego</p>
-      <p>Nietypowe pomysły skrzą się pod dzisiejszymi zimowymi gwiazdami. Niezwykła zabawka, taka jak tor z kręcącymi się piłeczkami albo tocząca się łamigłówka bez przysmaków, pasuje do pomysłowego, niezależnego nastroju. Łapo-zytywna wskazówka: pozwól im wymyślić własną grę i po prostu obserwuj ich kreatywność.</p>
+      <p>Oryginalne pomysły lśnią pod starą mapą gwiazd. Wymyślenie zabawy z toczącą się tekturową rurką to szczęśliwe zajęcie, a nastrój jest pomysłowy i niezależny. Łapo-zytywna wskazówka: pozwól im ustalić zasady i ciesz się rolą widza.</p>
     </article>
     <article class="sign-card" id="pisces">
       <h3><span class="glyph" aria-hidden="true">♓︎</span>Ryby</h3>
       <p class="dates">19 lutego – 20 marca</p>
-      <p>Marzycielska energia płynie jak blask latarni. Długie marzenie na miękkim pledzie i powolne, ciche przytulanie to szczęśliwe aktywności dnia, a nastrój jest łagodny i pełen wyobraźni. Łapo-zytywna wskazówka: wieczorem lekko przygaś światła i pozwól, by przytulna atmosfera zrobiła resztę.</p>
+      <p>Rozmarzone myśli napływają jak gwiazdozbiory o zmierzchu. Powolne wieczorne posiedzenie przy drzwiach balkonowych, gdy niebo zmienia się ze złotego w głęboki granat, to szczęśliwe zajęcie, a nastrój jest łagodny i pełen wyobraźni. Łapo-zytywna wskazówka: podziel się cichą chwilą i szepnij delikatne „dobranoc” pierwszej gwieździe.</p>
     </article>
     </div>
 
@@ -578,25 +579,25 @@
         <p class="sub">Linki do produktów na tej stronie są linkami afiliacyjnymi (#ad). Mogę otrzymać prowizję, jeśli dokonasz zakupu za ich pośrednictwem, bez dodatkowych kosztów dla Ciebie. Nazwy, cechy i opisy pochodzą z ofert produktów oraz z naszych opublikowanych opisów pinów. Nie wymyślam opinii, ocen ani cen. Oryginalne sformułowanie: „As an Amazon Associate I earn from qualifying purchases.” Strony Amazon są w języku angielskim i prowadzą do sklepu w USA (amazon.com).</p>
       </aside>
       <div class="picks-grid">
-    <article class="card" id="p-B00DT2WL26" data-pet="cats" data-kind="toys">
+    <article class="card" id="p-B0BYDT4H99" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B00DT2WL26.svg" alt="Ilustracja przedstawia pręgowanego kota, który uderza łapą kolorowe kulki w trzypoziomowej okrągłej zabawce z torami." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0BYDT4H99.svg" alt="Ilustracja szarej filcowej jaskini dla kota w kształcie pączka; pręgowany kot drzemie w górnym legowisku, a drugi wygląda z tunelu." width="800" height="1200" loading="lazy">
       </div>
       <div class="card-body">
-        <h3>Catstages Tower of Tracks (3 Tiers, 6 Spinning Balls)</h3>
-      <p class="benefit">Trzypoziomowy tor z sześcioma kręcącymi się piłeczkami dla kotów w nietypowym, ciekawskim nastroju.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+        <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
+      <p class="benefit">Filcowa jaskinia dla kotów z legowiskiem w kształcie pączka na górze i tunelem z okienkiem na dole, dla kotów, które lubią się chować i obserwować.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
     </article>
-    <article class="card" id="p-B00CPDWT2M" data-pet="dogs" data-kind="toys">
+    <article class="card" id="p-B0CLLRBHQL" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B00CPDWT2M.svg" alt="Golden retriever leży na przytulnym dywaniku przy świątecznych lampkach i gryzie wygiętą zabawkę w kształcie wishbone, trzymając ją między łapami." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0CLLRBHQL.svg" alt="Golden retriever i pręgowany kot odpoczywają obok siebie, a człowiek delikatnie szczotkuje sierść psa czarną szczotką slicker." width="800" height="1200" loading="lazy">
       </div>
       <div class="card-body">
-        <h3>Benebone Wishbone Dog Chew Toy (Real Bacon, Medium)</h3>
-      <p class="benefit">Zabawka do gryzienia w kształcie kostki-wideł dla psów, które lubią się na czymś skupić.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B00CPDWT2M?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+        <h3>Swihauk Self-Cleaning Slicker Brush</h3>
+      <p class="benefit">Samoczyszcząca szczotka dla psów i kotów; przycisk chowa włosie i uwalnia zebraną sierść.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
     </article>
@@ -607,6 +608,7 @@
     <section class="archive" aria-labelledby="archive-heading">
       <h2 id="archive-heading" class="section-heading">Wcześniejsze prognozy</h2>
       <ul>
+        <li><a href="./2026-12-03/"><span class="archive-date">czwartek, 3 grudnia 2026 · czas cypryjski</span><span class="archive-title">Blask latarni i zimowe gwiazdy</span></a></li>
         <li><a href="./2026-12-02/"><span class="archive-date">środa, 2 grudnia 2026 · czas cypryjski</span><span class="archive-title">Światło gwiazd i miękkie koce</span></a></li>
       </ul>
     </section>
@@ -638,6 +640,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-03" hidden>2026-12-03</time>
+  <time datetime="2026-12-04" hidden>2026-12-04</time>
 </body>
 </html>
