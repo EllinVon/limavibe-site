@@ -23,11 +23,12 @@
       if (!a) return;
       var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
       if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'en' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'en' });
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'en' });
     }, true);
   </script>
   <title>Pet Astrology — LimaVibe</title>
-  <meta name="description" content="Lantern Glow and Winter Stars — Daily pet astrology for dogs and cats: a playful cosmic vibe, a forecast for all 12 signs, and an original picture. For fun and entertainment only — not pet health or behavior advice.">
+  <meta name="description" content="Follow the Old Star Map — Daily pet astrology for dogs and cats: a playful cosmic vibe, a forecast for all 12 signs, and an original picture. For fun and entertainment only — not pet health or behavior advice.">
   <link rel="canonical" href="https://limavibe.com/astrology/">
   <link rel="alternate" hreflang="en" href="https://limavibe.com/astrology/">
   <link rel="alternate" hreflang="el" href="https://limavibe.com/el/astrology/">
@@ -45,15 +46,15 @@
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:locale:alternate" content="pl_PL">
   <meta property="og:title" content="Pet Astrology — LimaVibe">
-  <meta property="og:description" content="Lantern Glow and Winter Stars — Daily pet astrology for dogs and cats: a playful cosmic vibe, a forecast for all 12 signs, and an original picture. For fun and entertainment only — not pet health or behavior advice.">
+  <meta property="og:description" content="Follow the Old Star Map — Daily pet astrology for dogs and cats: a playful cosmic vibe, a forecast for all 12 signs, and an original picture. For fun and entertainment only — not pet health or behavior advice.">
   <meta property="og:url" content="https://limavibe.com/astrology/">
-  <meta property="og:image" content="https://limavibe.com/astrology/img/2026-12-03-og.svg">
+  <meta property="og:image" content="https://limavibe.com/astrology/img/2026-12-04-og.svg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pet Astrology — LimaVibe">
-  <meta name="twitter:description" content="Lantern Glow and Winter Stars — Daily pet astrology for dogs and cats: a playful cosmic vibe, a forecast for all 12 signs, and an original picture. For fun and entertainment only — not pet health or behavior advice.">
-  <meta name="twitter:image" content="https://limavibe.com/astrology/img/2026-12-03-og.svg">
+  <meta name="twitter:description" content="Follow the Old Star Map — Daily pet astrology for dogs and cats: a playful cosmic vibe, a forecast for all 12 signs, and an original picture. For fun and entertainment only — not pet health or behavior advice.">
+  <meta name="twitter:image" content="https://limavibe.com/astrology/img/2026-12-04-og.svg">
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       var sw = document.querySelector('.lang-switch');
@@ -498,12 +499,12 @@
     </div>
     <article class="today-hero" aria-labelledby="today-title">
       <figure class="hero-frame">
-        <img src="img/2026-12-03.svg" alt="Storybook painting of a golden dog lying beside a tabby cat on a snowy wooden porch at twilight, with a glowing lantern, a knitted scarf on the railing, snowy pine trees and a gold-lined constellation in a starry indigo sky." width="864" height="1152">
+        <img src="img/2026-12-04.svg" alt="Illustration of a golden dog curled up asleep beside a tabby cat on a round braided rug, beneath a large gold-framed vintage star chart with constellation drawings on a parchment wall, warm lamp light and a potted ivy plant nearby." width="864" height="1152">
       </figure>
       <div class="hero-copy">
-        <p class="kicker">Thursday, 3 December 2026 · Cyprus time</p>
-        <h2 id="today-title" class="post-title">Lantern Glow and Winter Stars</h2>
-        <p class="intro">Today&#x27;s cosmic vibe is a lantern left glowing on a frosty porch: a small, warm light that invites everyone to gather close while the winter stars come out. Early December skies feel crisp and bright, so curiosity and coziness take turns, a sniff of the fresh air, then a happy retreat indoors. These notes are just for fun: a lucky toy or activity, a likely mood, and one small paw-sitive idea for every sign.</p>
+        <p class="kicker">Friday, 4 December 2026 · Cyprus time</p>
+        <h2 id="today-title" class="post-title">Follow the Old Star Map</h2>
+        <p class="intro">Today&#x27;s cosmic vibe is an old star map unrolled across the wall: gold lines joining little points of light, and a curious feeling that every path leads somewhere cozy. Early December suits pets who love to wander and wonder, with a bold little adventure first and a warm landing spot at home afterward. These notes are just for fun: a lucky activity, a likely mood, and one small paw-sitive idea for every sign.</p>
       </div>
     </article>
     <h2 class="section-heading" id="signs">Today&#x27;s signs</h2>
@@ -511,62 +512,62 @@
     <article class="sign-card" id="aries">
       <h3><span class="glyph" aria-hidden="true">♈︎</span>Aries</h3>
       <p class="dates">21 March – 19 April</p>
-      <p>A spark of courage makes today feel like a quest. A quick game of hide-the-toy around the furniture is the lucky activity, and the mood is bold and eager. Paw-sitive tip: cheer loudly for every triumphant find, as if they just discovered treasure.</p>
+      <p>Adventure is calling, and this sign answers first. A game of follow-the-leader through the house is the lucky activity, and the mood is bold and bouncy. Paw-sitive tip: lead the way with a cheerful voice and let them take the final lap as the winner.</p>
     </article>
     <article class="sign-card" id="taurus">
       <h3><span class="glyph" aria-hidden="true">♉︎</span>Taurus</h3>
       <p class="dates">20 April – 20 May</p>
-      <p>Slow, steady pleasures win the day. A favorite worn-in toy and a long, gentle brushing session feel like pure luxury, and the mood is mellow and content. Paw-sitive tip: keep the afternoon calm and familiar, with no surprises on the schedule.</p>
+      <p>Steady comforts are the star of the day. A slow, sniff-everything stroll around the garden or balcony is the lucky activity, and the mood is relaxed and content. Paw-sitive tip: let them set the pace and pause wherever something smells interesting.</p>
     </article>
     <article class="sign-card" id="gemini">
       <h3><span class="glyph" aria-hidden="true">♊︎</span>Gemini</h3>
       <p class="dates">21 May – 20 June</p>
-      <p>Two ideas at once? Absolutely. Swapping between a squeaky toy and a crinkly one keeps this sign entertained, and the mood is chatty and quick-witted. Paw-sitive tip: answer their little sounds and looks with a friendly reply, because conversation is the real game today.</p>
+      <p>Curiosity comes in pairs today. A playful peekaboo around a doorway is the lucky activity, and the mood is chatty and mischievous. Paw-sitive tip: pop out with a happy surprise and answer every little sound they make.</p>
     </article>
     <article class="sign-card" id="cancer">
       <h3><span class="glyph" aria-hidden="true">♋︎</span>Cancer</h3>
       <p class="dates">21 June – 22 July</p>
-      <p>Snug corners glow extra bright under today&#x27;s sky. Building a little blanket fort near a favorite spot is the lucky activity, and the mood is soft and sentimental. Paw-sitive tip: sit nearby with a book and simply share the quiet company.</p>
+      <p>Home feels extra warm under today&#x27;s map of stars. An evening sit-together beside a lamp is the lucky activity, and the mood is tender and loyal. Paw-sitive tip: spend a few unhurried minutes side by side, with no screens and nowhere to be.</p>
     </article>
     <article class="sign-card" id="leo">
       <h3><span class="glyph" aria-hidden="true">♌︎</span>Leo</h3>
       <p class="dates">23 July – 22 August</p>
-      <p>The stage lights are on and this sign knows it. A grand entrance into the room followed by a short, showy play session suits the radiant, confident mood. Paw-sitive tip: snap a flattering photo of their best pose and tell them it is going on the wall of fame.</p>
+      <p>The spotlight finds this sign without any help. A grand strut across the rug, as if it were a runway, is the lucky activity, and the mood is proud and glowing. Paw-sitive tip: give a round of applause for the performance and an encore will surely follow.</p>
     </article>
     <article class="sign-card" id="virgo">
       <h3><span class="glyph" aria-hidden="true">♍︎</span>Virgo</h3>
       <p class="dates">23 August – 22 September</p>
-      <p>Order brings comfort today. A neat little puzzle game, such as finding a toy tucked under a folded towel, is the lucky activity, and the mood is focused and satisfied. Paw-sitive tip: keep play sessions short and tidy, with a clear start and a happy finish.</p>
+      <p>A tidy plan makes everything feel right. Carrying favorite toys back to their basket one by one is the lucky activity, and the mood is careful and pleased. Paw-sitive tip: say thank you for the help, because a job well done deserves recognition.</p>
     </article>
     <article class="sign-card" id="libra">
       <h3><span class="glyph" aria-hidden="true">♎︎</span>Libra</h3>
       <p class="dates">23 September – 22 October</p>
-      <p>Harmony is the theme, and a balanced day of play and rest feels just right. A gentle tug or a shared game of chase-the-string is the lucky pick, and the mood is sweet and sociable. Paw-sitive tip: invite another family member to join in, since good company makes everything lovelier.</p>
+      <p>Good company is the brightest constellation today. A calm side-by-side stroll with a friendly pet pal or a favorite person is the lucky activity, and the mood is graceful and sociable. Paw-sitive tip: keep the pace easy so everyone can enjoy the outing.</p>
     </article>
     <article class="sign-card" id="scorpio">
       <h3><span class="glyph" aria-hidden="true">♏︎</span>Scorpio</h3>
       <p class="dates">23 October – 21 November</p>
-      <p>Mystery is in the air, and this sign loves a secret. Sniffing out a toy hidden in a cardboard box is the lucky activity, and the mood is curious and intense. Paw-sitive tip: let them solve it at their own pace, then celebrate the big reveal.</p>
+      <p>Something mysterious is afoot, and this sign is on the case. Following a trail of crinkly paper to a hidden favorite toy is the lucky activity, and the mood is focused and intense. Paw-sitive tip: celebrate the discovery with a gentle cheer once the mystery is solved.</p>
     </article>
     <article class="sign-card" id="sagittarius">
       <h3><span class="glyph" aria-hidden="true">♐︎</span>Sagittarius</h3>
       <p class="dates">22 November – 21 December</p>
-      <p>Sagittarius season keeps the explorer spirit high. Investigating a new corner of the home or a fresh spot by the window is the lucky activity, and the mood is adventurous and upbeat. Paw-sitive tip: rearrange a cushion or two so there is something new to discover.</p>
+      <p>Sagittarius season is in full swing, and the explorer spirit runs high. Setting off on a pretend expedition over a hill of cushions is the lucky activity, and the mood is free-spirited and upbeat. Paw-sitive tip: cheer the explorer on and plant a flag, in the form of a favorite toy, at the summit.</p>
     </article>
     <article class="sign-card" id="capricorn">
       <h3><span class="glyph" aria-hidden="true">♑︎</span>Capricorn</h3>
       <p class="dates">22 December – 19 January</p>
-      <p>Steady ambition rules today, even in the smallest tasks. Practicing a favorite trick they already know well is the lucky activity, and the mood is proud and determined. Paw-sitive tip: notice their effort out loud, because a little recognition goes a long way.</p>
+      <p>Quiet determination rules the day. A patient nose-touch game, where they tap your open hand with their nose, is the lucky activity, and the mood is focused and proud. Paw-sitive tip: keep the session short and end with a happy well done.</p>
     </article>
     <article class="sign-card" id="aquarius">
       <h3><span class="glyph" aria-hidden="true">♒︎</span>Aquarius</h3>
       <p class="dates">20 January – 18 February</p>
-      <p>Quirky ideas sparkle under today&#x27;s winter stars. An unusual toy, like a spinning-ball track or a rolling treat-free puzzle, suits the inventive, independent mood. Paw-sitive tip: let them invent their own game and simply watch the creativity unfold.</p>
+      <p>Original ideas shine under the old star map. Inventing a game with a rolling cardboard tube is the lucky activity, and the mood is inventive and independent. Paw-sitive tip: let them decide the rules and enjoy being the audience.</p>
     </article>
     <article class="sign-card" id="pisces">
       <h3><span class="glyph" aria-hidden="true">♓︎</span>Pisces</h3>
       <p class="dates">19 February – 20 March</p>
-      <p>Dreamy energy drifts in like lantern light. A long daydream on a soft throw and a slow, quiet cuddle are today&#x27;s lucky activities, and the mood is gentle and imaginative. Paw-sitive tip: dim the lights a little in the evening and let the cozy atmosphere do the rest.</p>
+      <p>Dreamy thoughts drift in like constellations at dusk. A slow evening sit by the balcony door, watching the sky turn from gold to deep blue, is the lucky activity, and the mood is gentle and imaginative. Paw-sitive tip: share the quiet moment and whisper a soft goodnight to the first star.</p>
     </article>
     </div>
 
@@ -578,25 +579,25 @@
         <p class="sub">Product links on this page are affiliate links (#ad). I may earn a commission if you buy through them, at no extra cost to you. Names, features, and descriptions are taken from the product listing and our published pin copy. I do not invent reviews, ratings, or prices.</p>
       </aside>
       <div class="picks-grid">
-    <article class="card" id="p-B00DT2WL26" data-pet="cats" data-kind="toys">
+    <article class="card" id="p-B0BYDT4H99" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../picks/img/B00DT2WL26.svg" alt="Illustrated graphic of a tabby cat batting colorful balls in a three-tier circular track toy." width="800" height="1200" loading="lazy">
+        <img src="../picks/img/B0BYDT4H99.svg" alt="Illustrated graphic of a grey felt donut-shaped cat cave with a tabby cat napping in the top bed and another peeking out of the tunnel." width="800" height="1200" loading="lazy">
       </div>
       <div class="card-body">
-        <h3>Catstages Tower of Tracks (3 Tiers, 6 Spinning Balls)</h3>
-      <p class="benefit">A three-tier track with six spinning balls for cats in a quirky, curious mood.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
+      <p class="benefit">A felt cat cave with a donut bed on top and a peekaboo tunnel below, for cats who like to hide and watch.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
     </article>
-    <article class="card" id="p-B00CPDWT2M" data-pet="dogs" data-kind="toys">
+    <article class="card" id="p-B0CLLRBHQL" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../picks/img/B00CPDWT2M.svg" alt="A golden retriever lying on a cozy rug by holiday lights, chewing a curved wishbone-shaped chew toy held between its paws." width="800" height="1200" loading="lazy">
+        <img src="../picks/img/B0CLLRBHQL.svg" alt="A golden retriever and a tabby cat relaxing side by side while a person gently brushes the dog&#x27;s coat with a black slicker brush." width="800" height="1200" loading="lazy">
       </div>
       <div class="card-body">
-        <h3>Benebone Wishbone Dog Chew Toy (Real Bacon, Medium)</h3>
-      <p class="benefit">A wishbone-shaped chew toy for dogs who like something steady to focus on.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B00CPDWT2M?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+        <h3>Swihauk Self-Cleaning Slicker Brush</h3>
+      <p class="benefit">A self-cleaning slicker brush for dogs and cats; a button retracts the bristles to release collected fur.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
     </article>
@@ -607,6 +608,7 @@
     <section class="archive" aria-labelledby="archive-heading">
       <h2 id="archive-heading" class="section-heading">Earlier forecasts</h2>
       <ul>
+        <li><a href="./2026-12-03/"><span class="archive-date">Thursday, 3 December 2026 · Cyprus time</span><span class="archive-title">Lantern Glow and Winter Stars</span></a></li>
         <li><a href="./2026-12-02/"><span class="archive-date">Wednesday, 2 December 2026 · Cyprus time</span><span class="archive-title">Starlight and Soft Blankets</span></a></li>
       </ul>
     </section>
@@ -638,6 +640,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-03" hidden>2026-12-03</time>
+  <time datetime="2026-12-04" hidden>2026-12-04</time>
 </body>
 </html>
