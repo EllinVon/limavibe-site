@@ -23,6 +23,7 @@
       if (!a) return;
       var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
       if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'el' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'el' });
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
     }, true);
   </script>
@@ -392,7 +393,7 @@
         <p class="main">Ως συνεργάτης της Amazon (Amazon Associate) κερδίζω από πωλήσεις που πληρούν τις προϋποθέσεις.</p>
         <p class="sub">Οι σύνδεσμοι προϊόντων σε αυτή τη σελίδα είναι σύνδεσμοι συνεργάτη (affiliate, #ad). Ενδέχεται να κερδίσω προμήθεια αν αγοράσετε μέσω αυτών, χωρίς επιπλέον κόστος για εσάς. Τα ονόματα, τα χαρακτηριστικά και οι περιγραφές προέρχονται από την καταχώριση του προϊόντος και από τα δημοσιευμένα κείμενα των pins μας. Δεν επινοώ κριτικές, βαθμολογίες ή τιμές. Πρωτότυπη διατύπωση της δήλωσης: «As an Amazon Associate I earn from qualifying purchases.» Οι σελίδες της Amazon είναι στα αγγλικά και οδηγούν στο αμερικανικό κατάστημα (amazon.com).</p>
       </aside>
-      <p class="updated">Ενημερώθηκε 3 Δεκεμβρίου 2026 · 15 επιλογές.</p>
+      <p class="updated">Ενημερώθηκε 4 Δεκεμβρίου 2026 · 15 επιλογές.</p>
 
         <div class="filters" role="toolbar" aria-label="Φιλτράρισμα επιλογών">
           <button type="button" data-filter="all" aria-pressed="true">Όλα</button>
@@ -599,7 +600,7 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-03" hidden>2026-12-03</time>
+  <time datetime="2026-12-04" hidden>2026-12-04</time>
   <script>
 
     (function () {
