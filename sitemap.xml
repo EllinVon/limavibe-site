@@ -573,6 +573,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://limavibe.com/guides/renting-a-car-in-cyprus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/renting-a-car-in-cyprus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/renting-a-car-in-cyprus/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://limavibe.com/trading-tools/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/trading-tools/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/trading-tools/"/>
