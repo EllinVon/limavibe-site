@@ -364,6 +364,83 @@
     .guide-cta p.ad-note { margin: .45rem 0 0; }
     .sources { margin: 2rem 0 0; font-size: .95rem; color: var(--muted); }
 
+    /* Side-rail affiliate banners (desktop >= 1240px); inline between sections on smaller screens */
+    .guide-body { position: relative; }
+    .side-rail { margin: 2.2rem 0 0; }
+    .side-banner {
+      position: relative;
+      display: grid;
+      grid-template-columns: 40% 1fr;
+      align-items: stretch;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      text-decoration: none;
+      color: var(--ink);
+      box-shadow: 0 10px 28px rgba(28,25,21,.07);
+      transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+    }
+    .side-banner:hover { border-color: var(--forest); color: var(--ink); box-shadow: 0 14px 32px rgba(28,25,21,.12); }
+    .side-banner:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .side-banner-media { position: relative; display: block; min-height: 100%; background: #e8dfd2; }
+    .side-banner-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .side-banner-ad {
+      position: absolute;
+      top: .5rem;
+      left: .5rem;
+      background: rgba(246,241,232,.94);
+      color: var(--muted);
+      border: 1px solid var(--line);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .66rem;
+      font-weight: 650;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      line-height: 1;
+      padding: .25rem .45rem;
+      border-radius: 999px;
+    }
+    .side-banner-body { display: flex; flex-direction: column; justify-content: center; gap: .7rem; padding: .9rem 1rem 1rem; }
+    .side-banner-kicker {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .68rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 650;
+    }
+    .side-banner-title { display: block; font-size: 1.15rem; line-height: 1.2; font-weight: 700; color: var(--forest); }
+    .side-banner .btn { align-self: flex-start; min-height: 2.35rem; padding: .5rem .95rem; font-size: .92rem; }
+    .side-banner:hover .btn { background: var(--forest-hover); }
+    @media (max-width: 420px) {
+      .side-banner { grid-template-columns: 1fr; }
+      .side-banner-media img { height: auto; aspect-ratio: 2 / 1; }
+    }
+    @media (min-width: 1240px) {
+      .side-rail {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 200px;
+        margin: 0;
+        pointer-events: none;
+      }
+      .side-rail-left { right: calc(100% + 1rem); }
+      .side-rail-right { left: calc(100% + 1rem); }
+      .side-rail .side-banner {
+        pointer-events: auto;
+        position: sticky;
+        top: 1.25rem;
+        display: block;
+      }
+      .side-rail .side-banner-media { display: block; }
+      .side-rail .side-banner-media img { height: auto; aspect-ratio: 3 / 2; }
+      .side-rail .side-banner-body { padding: .8rem .85rem .95rem; gap: .55rem; }
+      .side-rail .side-banner-title { font-size: 1.05rem; }
+      .side-rail .side-banner .btn { width: 100%; align-self: stretch; padding: .5rem .6rem; }
+    }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Renting a Car in Cyprus: What to Know Before You Book (2026)", "description": "Practical tips for renting a car in Cyprus from a Limassol local: age and licence rules, insurance, driving on the left, red plates and crossing to the north.", "image": ["https://limavibe.com/guides/renting-a-car-in-cyprus/img/og.svg"], "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/guides/renting-a-car-in-cyprus/"}, "inLanguage": "en"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://limavibe.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Renting a Car in Cyprus", "item": "https://limavibe.com/guides/renting-a-car-in-cyprus/"}]}</script>
@@ -444,6 +521,19 @@
         <li><strong>Accidents:</strong> call 112 if anyone is hurt, then call your rental company.</li>
       </ul>
     </section>
+    <aside class="side-rail side-rail-left" aria-label="Car rental offer (left)">
+      <a class="side-banner" href="https://www.discovercars.com/?a_aid=ellint" rel="sponsored nofollow noopener" target="_blank" data-partner="discovercars" data-guide="renting-a-car-in-cyprus" data-placement="sidebar-left">
+        <span class="side-banner-media">
+          <img src="img/banner-coastal-road.svg" alt="A red car driving along a sunny coastal road beside turquoise sea and green hills." width="600" height="368" loading="lazy" decoding="async">
+          <span class="side-banner-ad">Ad</span>
+        </span>
+        <span class="side-banner-body">
+          <span class="side-banner-kicker">Cyprus car rental</span>
+          <strong class="side-banner-title">Compare car rental prices in Cyprus</strong>
+          <span class="btn">Search cars</span>
+        </span>
+      </a>
+    </aside>
     <section id="insurance">
       <h2>Insurance: what actually matters</h2>
       <p>Third-party liability is included in rentals by law. What matters for you is cover for damage to the rental car itself:</p>
@@ -457,6 +547,19 @@
       <h2>Can you take a rental car to the north?</h2>
       <p>Usually not, or only with written permission. Many companies, including big international brands, don't allow their cars across the Green Line, and insurance from the Republic generally doesn't cover the north. If your company does allow it, get the permission in writing and buy separate third-party insurance at the crossing (sold at points like Agios Dometios in Nicosia). That third-party cover does not protect the rental car itself.</p>
     </section>
+    <aside class="side-rail side-rail-right" aria-label="Car rental offer (right)">
+      <a class="side-banner" href="https://www.discovercars.com/?a_aid=ellint" rel="sponsored nofollow noopener" target="_blank" data-partner="discovercars" data-guide="renting-a-car-in-cyprus" data-placement="sidebar-right">
+        <span class="side-banner-media">
+          <img src="img/banner-convertible.svg" alt="A red classic convertible with the roof down driving on a scenic road on a sunny day." width="600" height="300" loading="lazy" decoding="async">
+          <span class="side-banner-ad">Ad</span>
+        </span>
+        <span class="side-banner-body">
+          <span class="side-banner-kicker">Cyprus car rental</span>
+          <strong class="side-banner-title">Find a rental car for your Cyprus trip</strong>
+          <span class="btn">Compare deals</span>
+        </span>
+      </a>
+    </aside>
       <section class="checklist" id="checklist">
         <h2>Quick checklist before you book</h2>
         <ul>
