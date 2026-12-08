@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'en' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'en' });
+    }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'en' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'en' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'en' });
+    }, true);
+  </script>
+  <title>Renting a Car in Cyprus: What to Know Before You Book (2026) | LimaVibe</title>
+  <meta name="description" content="Practical tips for renting a car in Cyprus from a Limassol local: age and licence rules, insurance, driving on the left, red plates and crossing to the north.">
+  <link rel="canonical" href="https://limavibe.com/guides/renting-a-car-in-cyprus/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/guides/renting-a-car-in-cyprus/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/renting-a-car-in-cyprus/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#2c4a3e">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Renting a Car in Cyprus: What to Know Before You Book (2026) | LimaVibe">
+  <meta property="og:description" content="Practical tips for renting a car in Cyprus from a Limassol local: age and licence rules, insurance, driving on the left, red plates and crossing to the north.">
+  <meta property="article:published_time" content="2026-12-08">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta property="og:url" content="https://limavibe.com/guides/renting-a-car-in-cyprus/">
+  <meta property="og:image" content="https://limavibe.com/guides/renting-a-car-in-cyprus/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Renting a Car in Cyprus: What to Know Before You Book (2026) | LimaVibe">
+  <meta name="twitter:description" content="Practical tips for renting a car in Cyprus from a Limassol local: age and licence rules, insurance, driving on the left, red plates and crossing to the north.">
+  <meta name="twitter:image" content="https://limavibe.com/guides/renting-a-car-in-cyprus/img/og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #f6f1e8;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --card: #fffdf8;
+      --line: #e4d8c8;
+      --accent: #8b3d24;
+      --accent-hover: #6f2f1b;
+      --forest: #2c4a3e;
+      --forest-hover: #1f362e;
+      --disclose: #efe6d6;
+      --focus: #2c4a3e;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+    }
+    a { color: var(--forest); }
+    a:hover { color: var(--accent); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #fff;
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 20; }
+    .wrap {
+      width: min(70rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 .5rem;
+    }
+    h1, h2, h3 {
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 1rem 0;
+    }
+    .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      font-size: 1.15rem;
+      letter-spacing: .02em;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 700;
+    }
+    .logo-mark { height: 36px; width: 36px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .4rem; vertical-align: middle; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 30px; width: 30px; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .15rem .35rem;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .4rem .7rem;
+      border-radius: 999px;
+    }
+    .nav-links a:hover { color: inherit; opacity: .8; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1px 0 currentColor;
+    }
+    .site-header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .85rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--forest); }
+    .site-header .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border-left: 4px solid var(--forest);
+      padding: .85rem 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .disclose p { margin: 0; }
+    .disclose .main { font-weight: 650; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #e8dfd2;
+    }
+    .card-body {
+      padding: 1rem 1.05rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      margin: 0 0 .5rem;
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: .7rem 1.15rem;
+      background: var(--forest);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 650;
+      font-size: 1rem;
+    }
+    .btn:hover { background: var(--forest-hover); color: #fff; }
+    .btn-accent { background: var(--accent); }
+    .btn-accent:hover { background: var(--accent-hover); color: #fff; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 0 2.25rem;
+      color: var(--muted);
+      font-size: .95rem;
+      margin-top: 2.5rem;
+    }
+    footer p { margin: 0 0 .6rem; }
+    footer .fine { font-size: .9rem; max-width: 46rem; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .4rem .7rem; border-radius: 999px;
+      border: 1px solid currentColor; line-height: 1.2; display: inline-flex; align-items: center; gap: .35rem;
+    }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .4rem; height: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 30; top: calc(100% + .4rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 10px 30px rgba(28,25,21,.18);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .95rem; padding: .55rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--forest); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 700; color: var(--forest); box-shadow: none; }
+    .lang-bar { background: var(--forest); color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .9rem; padding: .5rem 1rem; text-align: center; }
+    .lang-bar a { color: #fff; font-weight: 700; }
+    .lang-bar button { background: none; border: 0; color: #fff; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .guide-head { padding: 1.75rem 0 0; }
+    .guide-head h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0 0 .6rem; letter-spacing: -.01em; }
+    .guide-head .lede { margin: 0 0 1rem; color: var(--muted); font-size: 1.18rem; max-width: 42rem; }
+    .byline { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .85rem; color: var(--muted); margin: 0 0 1.1rem; }
+    .guide-hero { margin: 0 0 1.75rem; }
+    .guide-hero img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; background: #e8dfd2; }
+    .guide-body { max-width: 46rem; margin: 0 auto; }
+    .guide-body p { margin: 0 0 1.05rem; }
+    .toc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.25rem; margin: 1.75rem 0 2rem; }
+    .guide-body .toc h2 { font-size: 1.05rem; margin: 0 0 .5rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .toc ol { margin: 0; padding-left: 1.25rem; columns: 1; }
+    @media (min-width: 640px) { .toc ol { columns: 2; column-gap: 2rem; } }
+    .toc li { margin: .25rem 0; break-inside: avoid; }
+    .guide-body section { margin: 2.6rem 0 0; scroll-margin-top: 1rem; }
+    .guide-body h2 { font-size: clamp(1.5rem, 3.6vw, 1.95rem); margin: 0 0 .8rem; color: var(--forest); }
+    .pick { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: .9rem; margin: 0 0 .9rem; align-items: start; }
+    .pick.no-thumb { grid-template-columns: 1fr; }
+    .pick img { display: block; width: 5.5rem; height: 8.25rem; object-fit: cover; border-radius: 10px; background: #e8dfd2; }
+    .pick h3 { font-size: 1.12rem; line-height: 1.3; margin: 0 0 .35rem; }
+    .pick p { margin: 0 0 .55rem; color: var(--muted); font-size: 1rem; }
+    .pick p.pick-note { font-size: .95rem; color: var(--ink); }
+    .pick .btn { min-height: 2.5rem; padding: .55rem 1.05rem; font-size: .95rem; }
+    .pick .ad-note { margin-top: .4rem; }
+    .section-note { font-size: .95rem; color: var(--muted); }
+    .checklist { background: var(--disclose); border-radius: 14px; padding: 1.15rem 1.35rem 1.2rem; margin: 2.6rem 0 0; }
+    .checklist h2 { font-size: 1.4rem; margin: 0 0 .6rem; }
+    .checklist ul { list-style: none; margin: 0; padding: 0; }
+    .checklist li { position: relative; padding: .28rem 0 .28rem 1.7rem; }
+    .checklist li::before { content: "\2713"; position: absolute; left: 0; top: .2rem; color: var(--accent); font-weight: 700; font-family: ui-sans-serif, system-ui, sans-serif; }
+    .faq { margin: 2.6rem 0 0; }
+    .faq details { border-bottom: 1px solid var(--line); padding: .85rem 0; }
+    .faq summary { cursor: pointer; font-weight: 650; list-style-position: outside; }
+    .faq summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .faq details p { margin: .6rem 0 0; color: var(--muted); }
+    .related { display: grid; gap: 1rem; grid-template-columns: 1fr; margin: 2.6rem 0 0; }
+    @media (min-width: 640px) { .related { grid-template-columns: 1fr 1fr 1fr; } }
+    .related a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.1rem; text-decoration: none; }
+    .related a:hover { border-color: var(--forest); }
+    .related strong { display: block; color: var(--forest); font-size: 1.1rem; margin-bottom: .2rem; }
+    .related span { color: var(--muted); font-size: .98rem; }
+    .guide-body .disclose { margin: 0 0 1.5rem; }
+    .guide-index-grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; margin: 1.5rem 0 1rem; }
+    @media (min-width: 760px) { .guide-index-grid { grid-template-columns: 1fr 1fr; } }
+    .guide-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--ink); }
+    .guide-card:hover { border-color: var(--forest); color: var(--ink); }
+    .guide-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #e8dfd2; }
+    .guide-card .body { padding: 1rem 1.15rem 1.25rem; }
+    .guide-card h2 { font-size: 1.45rem; margin: .1rem 0 .4rem; color: var(--forest); }
+    .guide-card p { margin: 0; color: var(--muted); }
+    .guide-card .more { display: inline-block; margin-top: .8rem; font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 650; color: var(--accent); }
+
+    .guide-body ul.tips { margin: 0 0 1.05rem; padding-left: 1.3rem; }
+    .guide-body ul.tips li { margin: .45rem 0; }
+    .guide-cta { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.2rem 1.1rem; margin: 0 0 1.5rem; }
+    .guide-cta p { margin: 0 0 .7rem; }
+    .guide-cta p.ad-note { margin: .45rem 0 0; }
+    .sources { margin: 2rem 0 0; font-size: .95rem; color: var(--muted); }
+
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Renting a Car in Cyprus: What to Know Before You Book (2026)", "description": "Practical tips for renting a car in Cyprus from a Limassol local: age and licence rules, insurance, driving on the left, red plates and crossing to the north.", "image": ["https://limavibe.com/guides/renting-a-car-in-cyprus/img/og.svg"], "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/guides/renting-a-car-in-cyprus/"}, "inLanguage": "en"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://limavibe.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Renting a Car in Cyprus", "item": "https://limavibe.com/guides/renting-a-car-in-cyprus/"}]}</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to guide</a>
+  <header class="site-header">
+    <div class="wrap">
+    <nav class="topnav" aria-label="Primary">
+      <a class="mark" href="../../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span class="wordmark">LimaVibe</span></a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Shop</a>
+        <a href="../../picks/">Pet Picks</a>
+        <a href="../" aria-current="page">Guides</a>
+        <a href="../../astrology/">Astrology</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free Guide</a>
+        <details class="lang-switch">
+          <summary aria-label="Language: English"><span aria-hidden="true">EN</span></summary>
+      <ul aria-label="Language">
+        <li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li>
+        <li><a href="../../el/guides/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="../../ru/guides/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="../../pl/guides/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <div class="guide-head">
+      <p class="kicker">Cyprus travel guide</p>
+      <h1>Renting a Car in Cyprus: What to Know Before You Book</h1>
+      <p class="lede">Age and licence rules, insurance, driving on the left, red rental plates and crossing to the north, from someone who lives in Limassol.</p>
+      <p class="byline">By LimaVibe · Updated 8 December 2026 · 4 min read</p>
+    </div>
+    <figure class="guide-hero">
+      <img src="img/hero.svg" alt="Illustration of a small red car driving along a coastal road beside the blue sea, with hills and a warm sun." width="1280" height="720">
+    </figure>
+    <article class="guide-body">
+      <aside class="disclose" role="note">
+        <p class="main">Affiliate disclosure</p>
+        <p class="sub">This guide contains affiliate links. If you book through them, LimaVibe may earn a commission at no extra cost to you.</p>
+      </aside>
+      <p>I live in Limassol, and the honest answer to "do I need a car in Cyprus?" is usually yes. Buses connect the main towns, but the best beaches, mountain villages in the Troodos and day trips along the coast are far easier with your own wheels.</p>
+      <div class="guide-cta">
+        <p><strong>Compare rental prices across companies:</strong></p>
+        <a class="btn" href="https://www.discovercars.com/?a_aid=ellint" rel="sponsored nofollow noopener" target="_blank" data-partner="discovercars" data-guide="renting-a-car-in-cyprus" data-placement="top">Search cars on DiscoverCars</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+      <nav class="toc" aria-label="Table of contents">
+        <h2>In this guide</h2>
+        <ol>
+          <li><a href="#who-can-rent">Who can rent a car</a></li>
+          <li><a href="#driving-basics">Driving in Cyprus: the basics</a></li>
+          <li><a href="#insurance">Insurance: what actually matters</a></li>
+          <li><a href="#north">Can you take a rental car to the north?</a></li>
+          <li><a href="#checklist">Quick checklist before you book</a></li>
+        </ol>
+      </nav>
+    <section id="who-can-rent">
+      <h2>Who can rent a car</h2>
+      <ul class="tips">
+        <li><strong>Age.</strong> The minimum age is set by each rental company, not by law. Many companies rent from 21 with a young-driver fee, some require 25, and premium car classes usually need 25+.</li>
+        <li><strong>Licence history.</strong> Many companies ask that you've held your licence for at least 3 years.</li>
+        <li><strong>Licence type.</strong> An EU licence is valid as it is. Licences in a non-Roman alphabet usually need an International Driving Permit. Check your rental company's terms if you're unsure.</li>
+        <li><strong>Deposit.</strong> Some companies require a credit card for the deposit, so check before you book if you only carry a debit card.</li>
+      </ul>
+    </section>
+    <section id="driving-basics">
+      <h2>Driving in Cyprus: the basics</h2>
+      <ul class="tips">
+        <li><strong>Cyprus drives on the left.</strong> Cars are right-hand drive and roundabouts go clockwise. If you drive on the right at home, give yourself an easy first day.</li>
+        <li><strong>Rental cars have red number plates</strong>, so other drivers can spot visitors.</li>
+        <li><strong>Speed limits:</strong> 50 km/h in towns, 80 km/h outside towns and 100 km/h on motorways (minimum 65 km/h).</li>
+        <li><strong>Seat belts</strong> are compulsory front and back, and using a phone while driving is prohibited.</li>
+        <li><strong>Accidents:</strong> call 112 if anyone is hurt, then call your rental company.</li>
+      </ul>
+    </section>
+    <section id="insurance">
+      <h2>Insurance: what actually matters</h2>
+      <p>Third-party liability is included in rentals by law. What matters for you is cover for damage to the rental car itself:</p>
+      <ul class="tips">
+        <li><strong>Collision Damage Waiver (CDW)</strong> limits what you pay if the car is damaged, down to a fixed excess.</li>
+        <li><strong>Excess cover</strong> reduces that excess further. Rental desks sell it per day; separate excess insurance bought in advance is often cheaper, and some premium credit cards include it.</li>
+        <li><strong>Check the exclusions</strong>, often tyres, glass and the underside of the car, and whether dirt roads are allowed if you plan to explore areas like Akamas.</li>
+      </ul>
+    </section>
+    <section id="north">
+      <h2>Can you take a rental car to the north?</h2>
+      <p>Usually not, or only with written permission. Many companies, including big international brands, don't allow their cars across the Green Line, and insurance from the Republic generally doesn't cover the north. If your company does allow it, get the permission in writing and buy separate third-party insurance at the crossing (sold at points like Agios Dometios in Nicosia). That third-party cover does not protect the rental car itself.</p>
+    </section>
+      <section class="checklist" id="checklist">
+        <h2>Quick checklist before you book</h2>
+        <ul>
+        <li>Compare total price including young-driver fees and excess</li>
+        <li>Check the deposit and whether a credit card is required</li>
+        <li>Read the fuel policy and mileage terms</li>
+        <li>Confirm where you'll pick up (Larnaca and Paphos airports are the usual arrival points)</li>
+        <li>Decide on excess cover before you reach the desk</li>
+        </ul>
+      </section>
+      <div class="guide-cta" style="margin-top:2.2rem">
+        <a class="btn" href="https://www.discovercars.com/?a_aid=ellint" rel="sponsored nofollow noopener" target="_blank" data-partner="discovercars" data-guide="renting-a-car-in-cyprus" data-placement="bottom">Compare Cyprus car rental prices on DiscoverCars</a>
+        <p class="ad-note">#ad · Affiliate link</p>
+      </div>
+      <p class="sources"><em>Sources checked 4 December 2026: Cyprus driving guidance from <a href="https://cysigns.online/en/guides/driving-in-cyprus-foreign-licence" rel="noopener" target="_blank">CYSIGNS</a>, <a href="https://www.rac.co.uk/drive/travel/country/cyprus/" rel="noopener" target="_blank">RAC Drive</a> and <a href="https://www.sixt.ie/car-rental/cyprus/" rel="noopener" target="_blank">SIXT Cyprus rental terms</a>. Rules change, so always confirm with your rental company.</em></p>
+    <nav class="related" aria-label="Keep reading">
+      <a href="../"><strong>All guides</strong><span>Every LimaVibe guide, from pet essentials to travel tips for Cyprus.</span></a>
+      <a href="../../picks/"><strong>Pet Picks</strong><span>Every pick we have shared, filterable by dogs, cats, beds, toys and care.</span></a>
+      <a href="../../astrology/"><strong>Pet Astrology</strong><span>A just-for-fun daily horoscope for dogs and cats.</span></a>
+    </nav>
+      <div style="margin-top:2.2rem">
+      <aside class="disclose" role="note">
+        <p class="main">Affiliate disclosure</p>
+        <p class="sub">This guide contains affiliate links. If you book through them, LimaVibe may earn a commission at no extra cost to you.</p>
+      </aside>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a class="foot-mark" href="../../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span>LimaVibe</span></a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Ko-fi shop</a>
+        ·
+        <a href="../../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../">Pet Guides</a>
+        ·
+        <a href="../../astrology/">Pet Astrology</a>
+        ·
+        <a href="../../trading-tools/">Trading tools</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p>As an Amazon Associate I earn from qualifying purchases. #ad</p>
+      <p class="fine">Product links on this page are affiliate links (#ad). I may earn a commission if you buy through them, at no extra cost to you. Names, features, and descriptions are taken from the product listing and our published pin copy. I do not invent reviews, ratings, or prices.</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-08" hidden>2026-12-08</time>
+</body>
+</html>
