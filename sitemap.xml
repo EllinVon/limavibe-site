@@ -625,6 +625,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://limavibe.com/guides/car-rental-larnaca-paphos-airport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/guides/car-rental-larnaca-paphos-airport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/guides/car-rental-larnaca-paphos-airport/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://limavibe.com/trading-tools/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/trading-tools/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/trading-tools/"/>
