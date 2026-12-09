@@ -63,8 +63,8 @@
     <path d="M158 14 L212 14 C222 14 228 18 234 26 L250 46 L158 46 Z" fill="#cfe3ea"/>
     <rect x="300" y="66" width="26" height="12" rx="4" fill="#f3d98b"/>
     <rect x="14" y="66" width="18" height="12" rx="4" fill="#d9614a"/>
-    <circle cx="84" cy="112" r="30" fill="#1c1915"/><g class="wheel"><circle cx="84" cy="112" r="14" fill="#c3c7c2"/><path d="M73 112 h22 M84 101 v22" stroke="#8d918c" stroke-width="3" stroke-linecap="round"/></g>
-    <circle cx="256" cy="112" r="30" fill="#1c1915"/><g class="wheel"><circle cx="256" cy="112" r="14" fill="#c3c7c2"/><path d="M245 112 h22 M256 101 v22" stroke="#8d918c" stroke-width="3" stroke-linecap="round"/></g>
+    <circle cx="84" cy="112" r="30" fill="#1c1915"/><g class="wheel"><circle cx="84" cy="112" r="14" fill="#c3c7c2"/><path d="M73 112 h22 M84 101 v22" stroke="#8d918c" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="103" r="2.6" fill="#5a5650"/></g>
+    <circle cx="256" cy="112" r="30" fill="#1c1915"/><g class="wheel"><circle cx="256" cy="112" r="14" fill="#c3c7c2"/><path d="M245 112 h22 M256 101 v22" stroke="#8d918c" stroke-width="3" stroke-linecap="round"/><circle cx="256" cy="103" r="2.6" fill="#5a5650"/></g>
   </g>
   </g></g>
 </svg>
