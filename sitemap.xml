@@ -984,4 +984,56 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://limavibe.com/travel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/travel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/travel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/travel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/travel/limassol-cyprus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/limassol-cyprus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/limassol-cyprus/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
