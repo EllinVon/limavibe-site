@@ -23,6 +23,7 @@
       if (!a) return;
       var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
       if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'el' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'el' });
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
     }, true);
   </script>
@@ -378,6 +379,7 @@
         <a href="../../picks/">Επιλογές</a>
         <a href="../" aria-current="page">Οδηγοί</a>
         <a href="../../astrology/">Αστρολογία</a>
+        <a href="../../travel/">Ταξίδια</a>
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
         <details class="lang-switch">
           <summary aria-label="Γλώσσα: Ελληνικά"><span aria-hidden="true">EL</span></summary>
@@ -398,7 +400,7 @@
       <p class="kicker">Οδηγός τύπου κατοικιδίου</p>
       <h1>Τα απαραίτητα για ένα νέο γατάκι</h1>
       <p class="lede">Ένα γατάκι χρειάζεται εκπληκτικά λίγα για να νιώσει σαν στο σπίτι του. Ακολουθεί μια ήρεμη λίστα αγορών ανά ανάγκη για την πρώτη εβδομάδα, με μια σύντομη βόλτα «θωράκισης» του σπιτιού για γατάκια.</p>
-      <p class="byline">Από το LimaVibe · Ενημερώθηκε 3 Δεκεμβρίου 2026 · 7 λεπτά ανάγνωσης</p>
+      <p class="byline">Από το LimaVibe · Ενημερώθηκε 16 Δεκεμβρίου 2026 · 7 λεπτά ανάγνωσης</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/new-kitten-must-haves/img/hero.svg" alt="Ένα μικρό κόκκινο και λευκό γατάκι χιμά πάνω σε ένα παιχνίδι με πούπουλα σε κρεμ χαλί σε ένα φωτεινό σαλόνι." width="1280" height="720" style="object-position: 50% 50%">
@@ -471,7 +473,8 @@
       <h2>Παιχνίδια και παιχνίδι</h2>
       <p>Τα γατάκια μαθαίνουν χιμώντας, κυνηγώντας και δαγκώνοντας, γι&#x27; αυτό δώστε τους παιχνίδια που αντικαθιστούν τα χέρια και τα πόδια σας. Ένα παιχνίδι με καλάμι σας δίνει έναν ασφαλή τρόπο να παίζετε μαζί, ενώ οι μπάλες και τα τούνελ τα απασχολούν όταν είναι μόνα. Εναλλάσσετε τα παιχνίδια κάθε λίγες μέρες ώστε να παραμένουν ενδιαφέροντα.</p>
       <p>Μαζέψτε τα καλάμια και οτιδήποτε έχει κορδόνι μετά το παιχνίδι. Ελέγχετε τα παιχνίδια για χαλαρά κομμάτια και πετάξτε όσα αρχίζουν να διαλύονται.</p>
-    <article class="pick no-thumb" id="p-B077B9PHKD">
+    <article class="pick" id="p-B077B9PHKD">
+      <img src="../../../picks/img/B077B9PHKD.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>Youngever 24-Piece Kitten Toy Assortment</h3>
         <p>Ένα πτυσσόμενο τούνελ διπλής διόδου, ένα καλάμι-δόλωμα, ένα παιχνίδι με πούπουλα, ένα χνουδωτό ποντίκι, μπάλες που θροΐζουν και ελατήρια σε ένα σετ.</p>
@@ -480,7 +483,8 @@
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
     </article>
-    <article class="pick no-thumb" id="p-B00DOZJZD6">
+    <article class="pick" id="p-B00DOZJZD6">
+      <img src="../../../picks/img/B00DOZJZD6.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
         <p>Ένα καλάμι 36 ιντσών (περίπου 91 εκ.) δύο τμημάτων με περιστρεφόμενο δόλωμα από πούπουλα που κινείται σαν πουλί εν πτήσει, για διαδραστικό παιχνίδι.</p>
@@ -637,6 +641,8 @@
         ·
         <a href="../../trading-tools/">Εργαλεία συναλλαγών</a>
         ·
+        <a href="../../travel/">Ταξίδια</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -646,6 +652,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-03" hidden>2026-12-03</time>
+  <time datetime="2026-12-16" hidden>2026-12-16</time>
 </body>
 </html>
