@@ -23,6 +23,7 @@
       if (!a) return;
       var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
       if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'pl' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'pl' });
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'pl' });
     }, true);
   </script>
@@ -378,6 +379,7 @@
         <a href="../../picks/">Polecane</a>
         <a href="../" aria-current="page">Poradniki</a>
         <a href="../../astrology/">Astrologia</a>
+        <a href="../../travel/">Podróże</a>
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
         <details class="lang-switch">
           <summary aria-label="Język: Polski"><span aria-hidden="true">PL</span></summary>
@@ -398,7 +400,7 @@
       <p class="kicker">Poradnik o rasie</p>
       <h1>Niezbędnik golden retrievera</h1>
       <p class="lede">Goldeny są duże, przyjazne, puchate i najszczęśliwsze, gdy mają coś do noszenia, gryzienia albo chlapania się. Oto akcesoria dopasowane do tego, jak ta rasa naprawdę żyje, sekcja po sekcji.</p>
-      <p class="byline">Autor: LimaVibe · Zaktualizowano 3 grudnia 2026 · 6 min czytania</p>
+      <p class="byline">Autor: LimaVibe · Zaktualizowano 16 grudnia 2026 · 6 min czytania</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/golden-retriever-essentials/img/hero.svg" alt="Szczęśliwy golden retriever leży na słonecznym trawniku w jesiennym ogrodzie obok pomarańczowej gumowej piłki." width="1280" height="720" style="object-position: 50% 55%">
@@ -429,7 +431,8 @@
       <h2>Linienie i pielęgnacja sierści</h2>
       <p>Goldeny mają podwójną sierść: dłuższą warstwę wierzchnią nad miękkim podszerstkiem. Linieją przez cały rok, a intensywniej przy zmianie pór roku. Nie da się tego powstrzymać, ale regularne szczotkowanie sprawia, że luźna sierść ląduje w szczotce, a nie na kanapie.</p>
       <p>Dwa narzędzia robią różne rzeczy. Narzędzie do podszerstka dociera do luźnej, puszystej warstwy pod spodem. Szczotka slicker radzi sobie z „frędzlami” na łapach, piersi i ogonie i rozczesuje kołtuny. Szczotkuj delikatnie, w krótkich sesjach, a na koniec daj smakołyk, by było przyjemnie. W sprawach dotyczących skóry, kondycji sierści lub nagłego wypadania włosów zapytaj weterynarza.</p>
-    <article class="pick no-thumb" id="p-B07MZDTG76">
+    <article class="pick" id="p-B07MZDTG76">
+      <img src="../../../picks/img/B07MZDTG76.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>FURminator Undercoat deShedding Tool for Large Dogs with Long Hair</h3>
         <p>Stworzone dla psów o wadze powyżej 50 funtów (ok. 23 kg). Ostrze ze stali nierdzewnej przechodzi przez włos okrywowy i usuwa luźny podszerstek przy użyciu zgodnym z instrukcją, a przycisk FURejector zrzuca sierść.</p>
@@ -488,7 +491,8 @@
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
     </article>
-    <article class="pick no-thumb" id="p-B0002AR0I8">
+    <article class="pick" id="p-B0002AR0I8">
+      <img src="../../../picks/img/B0002AR0I8.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>KONG Classic Stuffable Dog Toy (Large)</h3>
         <p>Pusta w środku zabawka z naturalnej gumy, którą można wypełnić, o nieprzewidywalnym odbiciu do aportowania. Podana dla psów gryzących z przeciętną siłą.</p>
@@ -511,7 +515,8 @@
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
     </article>
-    <article class="pick no-thumb" id="p-B0BXM42F9S">
+    <article class="pick" id="p-B0BXM42F9S">
+      <img src="../../../picks/img/B0BXM42F9S.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>Comotech 7-in-1 Portable Dog Paw Cleaner (Large)</h3>
         <p>Silikonowy kubek do mycia łap o szerokości 2,5–3,5 cala (ok. 6–9 cm), w zestawie ze szczotką do kąpieli, dwiema szczoteczkami do zębów i trzema chłonnymi ręcznikami.</p>
@@ -524,7 +529,8 @@
       <h2>Samochód i klatka</h2>
       <p>Klatka może dać goldenowi spokojną norkę i ułatwić podróże oraz wizyty u weterynarza. Wybierz taką, w której pies może stanąć, obrócić się i położyć, a czas spędzany w klatce wydłużaj powoli, ze smakołykami i krótkimi sesjami.</p>
       <p>W samochodzie pokrowiec na siedzenie chroni tapicerkę przed sierścią i błotem. Nie zastępuje on prawidłowego zabezpieczenia psa, więc przed wyjazdem sprawdź wskazówki producenta dotyczące zabezpieczania psa w Twoim pojeździe.</p>
-    <article class="pick no-thumb" id="p-B00C3OLSJI">
+    <article class="pick" id="p-B00C3OLSJI">
+      <img src="../../../picks/img/B00C3OLSJI.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>MidWest iCrate 42-Inch Double Door Folding Crate</h3>
         <p>Dla psów o wadze 71–90 funtów (ok. 32–41 kg); w ofercie wprost wymieniono golden retrievery. W zestawie przegroda, szczelna taca, gumowe nóżki i uchwyt do noszenia; składa się na płasko bez narzędzi.</p>
@@ -626,6 +632,8 @@
         ·
         <a href="../../trading-tools/">Narzędzia handlowe</a>
         ·
+        <a href="../../travel/">Podróże</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -635,6 +643,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-03" hidden>2026-12-03</time>
+  <time datetime="2026-12-16" hidden>2026-12-16</time>
 </body>
 </html>

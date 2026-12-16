@@ -23,6 +23,7 @@
       if (!a) return;
       var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
       if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'pl' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'pl' });
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'pl' });
     }, true);
   </script>
@@ -374,6 +375,7 @@
         <a href="../picks/">Polecane</a>
         <a href="./" aria-current="page">Poradniki</a>
         <a href="../astrology/">Astrologia</a>
+        <a href="../travel/">Podróże</a>
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
         <details class="lang-switch">
           <summary aria-label="Język: Polski"><span aria-hidden="true">PL</span></summary>
@@ -437,6 +439,8 @@
         ·
         <a href="../trading-tools/">Narzędzia handlowe</a>
         ·
+        <a href="../travel/">Podróże</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -446,6 +450,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-03" hidden>2026-12-03</time>
+  <time datetime="2026-12-16" hidden>2026-12-16</time>
 </body>
 </html>
