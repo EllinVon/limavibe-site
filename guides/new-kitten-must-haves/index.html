@@ -23,6 +23,7 @@
       if (!a) return;
       var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
       if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'en' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'en' });
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'en' });
     }, true);
   </script>
@@ -378,6 +379,7 @@
         <a href="../../picks/">Pet Picks</a>
         <a href="../" aria-current="page">Guides</a>
         <a href="../../astrology/">Astrology</a>
+        <a href="../../travel/">Travel</a>
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free Guide</a>
         <details class="lang-switch">
           <summary aria-label="Language: English"><span aria-hidden="true">EN</span></summary>
@@ -398,7 +400,7 @@
       <p class="kicker">Pet-type guide</p>
       <h1>Must-Haves for a New Kitten</h1>
       <p class="lede">A kitten needs surprisingly little to feel at home. Here is a calm, need-by-need shopping list for the first week, with a short kitten-proofing walk-through.</p>
-      <p class="byline">By LimaVibe · Updated 3 December 2026 · 6 min read</p>
+      <p class="byline">By LimaVibe · Updated 16 December 2026 · 6 min read</p>
     </div>
     <figure class="guide-hero">
       <img src="img/hero.svg" alt="A small ginger and white kitten pouncing on a feather wand toy on a cream rug in a bright living room." width="1280" height="720" style="object-position: 50% 50%">
@@ -471,7 +473,8 @@
       <h2>Toys and play</h2>
       <p>Kittens learn by pouncing, chasing and biting, so give them toys that stand in for your hands and feet. A wand toy gives you a safe way to play together, while balls and tunnels keep them busy alone. Rotate toys every few days so they stay interesting.</p>
       <p>Put wands and anything with string away after playtime. Check toys for loose parts, and toss any that start to fall apart.</p>
-    <article class="pick no-thumb" id="p-B077B9PHKD">
+    <article class="pick" id="p-B077B9PHKD">
+      <img src="../../picks/img/B077B9PHKD.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>Youngever 24-Piece Kitten Toy Assortment</h3>
         <p>A collapsible two-way tunnel, teaser wand, feather toy, fluffy mouse, crinkle balls and springs in one set.</p>
@@ -480,7 +483,8 @@
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
     </article>
-    <article class="pick no-thumb" id="p-B00DOZJZD6">
+    <article class="pick" id="p-B00DOZJZD6">
+      <img src="../../picks/img/B00DOZJZD6.svg" alt="" width="88" height="132" loading="lazy">
       <div>
         <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
         <p>A 36-inch two-piece wand with a swivel-mounted feather lure that moves like a bird in flight, for interactive play.</p>
@@ -637,6 +641,8 @@
         ·
         <a href="../../trading-tools/">Trading tools</a>
         ·
+        <a href="../../travel/">Travel</a>
+        ·
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
@@ -646,6 +652,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-03" hidden>2026-12-03</time>
+  <time datetime="2026-12-16" hidden>2026-12-16</time>
 </body>
 </html>
