@@ -1124,4 +1124,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://limavibe.com/travel/athens-greece/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/athens-greece/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/athens-greece/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/travel/london-uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/london-uk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/london-uk/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/travel/new-york-city-usa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/new-york-city-usa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/new-york-city-usa/"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
