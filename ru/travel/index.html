@@ -337,6 +337,8 @@
     @media (max-width: 640px) { .tr-banner-hub { aspect-ratio: 2.4 / 1; } }
     .tr-disclose .main { font-weight: 500; }
     .tr-banner-hub .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-banner-hub .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-hub-credit { margin: -.9rem 0 1rem; }
     .tr-draft { background: #fbeadd; border: 2px dashed var(--accent); color: var(--accent); border-radius: 12px; padding: .8rem 1rem; margin: 0 0 1.5rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 650; font-size: .95rem; max-width: 46rem; }
     .tr-body { max-width: 46rem; margin: 0 auto; }
     .tr-body p { margin: 0 0 1.05rem; }
@@ -415,17 +417,8 @@
       <p class="kicker">Путешествия</p>
       <h1>Путешествия</h1>
       <p class="lede">Путеводители по направлениям, статьи о путешествиях и ссылки для бронирования жилья, аренды авто и экскурсий, чтобы спланировать поездку.</p>
-      <div class="tr-banner-hub"><svg class="tr-art tr-art-hub" viewBox="0 0 800 450" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
-  <rect width="800" height="450" fill="#2c4a3e"/>
-  <g fill="none" stroke="#f6f1e8" stroke-opacity=".14" stroke-width="2"><path d="M0 120 C160 70 260 170 420 110 S700 60 800 110"/><path d="M0 220 C160 170 260 270 420 210 S700 160 800 210"/><path d="M0 320 C160 270 260 370 420 310 S700 260 800 310"/></g>
-  <g fill="none" stroke="#f6f1e8" stroke-opacity=".2" stroke-width="2" stroke-dasharray="4 10" stroke-linecap="round"><path d="M70 380 C190 320 250 300 330 250 S470 160 590 130 S700 90 740 60"/></g>
-  <circle cx="740" cy="60" r="9" fill="#8b3d24"/>
-  <g transform="translate(560 235)">
-    <circle r="120" fill="none" stroke="#f6f1e8" stroke-opacity=".6" stroke-width="3"/><circle r="104" fill="none" stroke="#f6f1e8" stroke-opacity=".25" stroke-width="2"/>
-    <path d="M0 -112 L16 0 L0 112 L-16 0Z" fill="#f6f1e8" fill-opacity=".9"/><path d="M-112 0 L0 -16 L112 0 L0 16Z" fill="#f6f1e8" fill-opacity=".5"/>
-    <path d="M0 -112 L16 0 L-16 0Z" fill="#8b3d24"/><circle r="9" fill="#2c4a3e" stroke="#f6f1e8" stroke-width="3"/>
-  </g>
-</svg></div>
+      <div class="tr-banner-hub"><img class="tr-photo" src="../../travel/img/hub-banner.svg" alt="Limassol beachfront, Cyprus: seafront hotels, a pier and sun loungers along the Mediterranean" width="1600" height="221" fetchpriority="high" decoding="async"></div>
+      <p class="tr-photo-credit tr-hub-credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Limassol_Beach_-_panoramio.jpg" target="_blank" rel="noopener">altgiperon</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a></p>
       <aside class="disclose tr-disclose" role="note" aria-labelledby="tr-disc-h">
         <h2 id="tr-disc-h">Партнёрская ссылка</h2>
         <p class="main">Некоторые ссылки партнёрские: я могу получить комиссию без дополнительных затрат для вас. Ссылки на аренду авто ведут на DiscoverCars и являются партнёрскими. Пока наши партнёрские идентификаторы не настроены, ссылки на Booking.com и GetYourGuide обычные. Цены я не указываю, потому что они меняются; актуальные смотрите на сайте бронирования. (Some links are affiliate links; I may earn a commission at no extra cost to you.)</p>
@@ -497,7 +490,7 @@
       <h2 id="tr-blog-h">Из блога о путешествиях</h2>
       <div class="tr-grid">
         <article class="tr-card">
-          <div class="tr-card-art"><img src="../../guides/renting-a-car-in-cyprus/img/thumb.svg" alt="Illustration of a small red car driving along a coastal road beside the blue sea, with hills and a warm sun." width="640" height="360" loading="lazy"></div>
+          <div class="tr-card-art"><img src="../../guides/renting-a-car-in-cyprus/img/thumb.svg" alt="The coastal road along Kourion Beach, Cyprus, with the sea and white cliffs." width="640" height="360" loading="lazy"></div>
           <div class="body">
             <p class="kicker">Cyprus travel guide</p>
             <h3>Renting a Car in Cyprus<span class="tr-badge">Только на английском</span></h3>
@@ -506,7 +499,7 @@
           </div>
         </article>
         <article class="tr-card">
-          <div class="tr-card-art"><img src="../../guides/car-rental-larnaca-paphos-airport/img/thumb.svg" alt="Illustration of a small red car driving along a coastal road beside the blue sea, with hills and a warm sun." width="640" height="360" loading="lazy"></div>
+          <div class="tr-card-art"><img src="../../guides/car-rental-larnaca-paphos-airport/img/thumb.svg" alt="Aerial view of Larnaca International Airport, Cyprus, with aircraft at the terminal." width="640" height="360" loading="lazy"></div>
           <div class="body">
             <p class="kicker">Cyprus travel guide</p>
             <h3>Car Rental at Larnaca and Paphos Airport<span class="tr-badge">Только на английском</span></h3>
