@@ -312,6 +312,9 @@
     .tr-disclose h2 { margin: 0 0 .25rem; font-size: .8rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--forest); }
     .tr-hero { margin: 0 0 1.75rem; border-radius: 18px; overflow: hidden; aspect-ratio: 2.2 / 1; background: #e8dfd2; }
     .tr-hero .tr-art, .tr-card-art .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-hero .tr-photo, .tr-card-art .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-photo-credit { margin: -1.35rem 0 1.5rem; font-size: .78rem; color: #7a7168; text-align: right; }
+    .tr-photo-credit a { color: inherit; }
     .tr-grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; margin: 1.25rem 0 1.5rem; }
     @media (min-width: 760px) { .tr-grid { grid-template-columns: 1fr 1fr; } }
     .tr-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; color: var(--ink); }
@@ -396,36 +399,11 @@
       <p class="kicker">Cyprus · Travel guide</p>
       <h1>Limassol, Cyprus</h1>
       <p class="lede">Limassol (Lemesos) is a seaside city on the south coast of Cyprus, with a seafront promenade, an old town with a medieval castle, a marina and easy day trips to ancient sites and the hills.</p>
-      <p class="byline">By LimaVibe · Updated 16 December 2026</p>
+      <p class="byline">By LimaVibe · Updated 18 December 2026</p>
       <aside class="disclose tr-disclose" role="note"><p class="main">Some links are affiliate links; I may earn a commission at no extra cost to you. Car rental links go to DiscoverCars and are affiliate links. Until our affiliate IDs are set up, links to Booking.com and GetYourGuide are ordinary links. I leave prices off because they change; check the booking site for current ones.</p></aside>
     </div>
-    <div class="tr-hero"><svg class="tr-art" viewBox="0 0 800 450" role="img" aria-label="" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
-  <defs>
-    <linearGradient id="g-limassol-cyprus-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f1e8"/><stop offset=".55" stop-color="#f1d9b8"/><stop offset="1" stop-color="#e9b98f"/></linearGradient>
-    <linearGradient id="g-limassol-cyprus-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d7d6e"/><stop offset="1" stop-color="#2c4a3e"/></linearGradient>
-  </defs>
-  <rect width="800" height="450" fill="url(#g-limassol-cyprus-sky)"/>
-  <circle cx="590" cy="150" r="84" fill="#8b3d24" fill-opacity=".14"/><circle cx="590" cy="150" r="54" fill="#8b3d24" fill-opacity=".9"/>
-  <path d="M0 262 C80 220 150 236 230 214 C320 190 380 226 470 208 C560 192 650 226 800 200 V300 H0Z" fill="#7f9c88" fill-opacity=".55"/>
-  <path d="M0 282 C100 252 190 270 290 250 C400 228 500 268 620 246 C700 232 760 246 800 238 V310 H0Z" fill="#4d7d6e" fill-opacity=".75"/>
-  <g fill="#2c4a3e" fill-opacity=".92">
-    <rect x="40" y="246" width="34" height="48"/><rect x="40" y="238" width="6" height="8"/><rect x="50" y="238" width="6" height="8"/><rect x="60" y="238" width="6" height="8"/><rect x="68" y="238" width="6" height="8"/>
-    <rect x="86" y="262" width="26" height="32"/><path d="M86 262 L99 250 L112 262Z"/>
-    <rect x="122" y="254" width="22" height="40"/><rect x="152" y="268" width="30" height="26"/><path d="M152 268 L167 256 L182 268Z"/>
-    <rect x="190" y="258" width="18" height="36"/><circle cx="199" cy="256" r="9"/>
-  </g>
-  <rect x="0" y="292" width="800" height="158" fill="url(#g-limassol-cyprus-sea)"/>
-  <g fill="none" stroke="#f6f1e8" stroke-opacity=".5" stroke-width="3" stroke-linecap="round">
-    <path d="M60 330 q18 -10 36 0 t36 0 t36 0"/><path d="M330 318 q18 -10 36 0 t36 0 t36 0"/><path d="M560 346 q18 -10 36 0 t36 0 t36 0"/>
-    <path d="M150 384 q18 -10 36 0 t36 0 t36 0 t36 0"/><path d="M470 402 q18 -10 36 0 t36 0 t36 0"/><path d="M680 380 q18 -10 36 0 t36 0"/>
-  </g>
-  <g transform="translate(420 238)">
-    <path d="M60 4 V-92 L8 -6 Z" fill="#f6f1e8"/><path d="M66 4 V-70 L104 2 Z" fill="#f6f1e8" fill-opacity=".85"/>
-    <rect x="58" y="-96" width="3" height="104" fill="#1c1915" fill-opacity=".7"/>
-    <path d="M-6 6 H116 L98 30 H12 Z" fill="#8b3d24"/><path d="M-6 6 H116" stroke="#f6f1e8" stroke-width="3"/>
-  </g>
-  <path d="M410 292 q70 14 150 0" fill="none" stroke="#f6f1e8" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
-</svg></div>
+    <div class="tr-hero"><img class="tr-photo" src="../img/limassol-cyprus.svg" alt="Limassol Marina, Cyprus, with yachts and the waterfront promenade" width="1000" height="563" fetchpriority="high" decoding="async"></div>
+    <p class="tr-photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lemesos-marina.jpg" target="_blank" rel="noopener">Mboesch</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (cropped)</p>
     <div class="tr-body">
     <nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">In this guide</h2><ol><li><a href="#overview">Limassol at a glance</a></li><li><a href="#where-to-stay">Where to stay</a></li><li><a href="#things-to-do">Things to do</a></li><li><a href="#getting-around">Getting around</a></li><li><a href="#tips">Tips</a></li></ol></nav>
     <section id="overview">
@@ -497,6 +475,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-16" hidden>2026-12-16</time>
+  <time datetime="2026-12-18" hidden>2026-12-18</time>
 </body>
 </html>
