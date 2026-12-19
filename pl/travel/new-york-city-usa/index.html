@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'pl' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'pl' });
+    }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'pl' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'pl' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'pl' });
+    }, true);
+  </script>
+  <title>Nowy Jork, USA — przewodnik turystyczny</title>
+  <meta name="description" content="Ogólne wprowadzenie do Nowego Jorku: gdzie się zatrzymać, co zobaczyć, jak się poruszać i kilka praktycznych wskazówek.">
+  <link rel="canonical" href="https://limavibe.com/pl/travel/new-york-city-usa/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/travel/new-york-city-usa/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/new-york-city-usa/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/new-york-city-usa/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/new-york-city-usa/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/new-york-city-usa/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#2c4a3e">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:title" content="Nowy Jork, USA — przewodnik turystyczny">
+  <meta property="og:description" content="Ogólne wprowadzenie do Nowego Jorku: gdzie się zatrzymać, co zobaczyć, jak się poruszać i kilka praktycznych wskazówek.">
+  <meta property="og:url" content="https://limavibe.com/pl/travel/new-york-city-usa/">
+  <meta property="og:image" content="https://limavibe.com/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nowy Jork, USA — przewodnik turystyczny">
+  <meta name="twitter:description" content="Ogólne wprowadzenie do Nowego Jorku: gdzie się zatrzymać, co zobaczyć, jak się poruszać i kilka praktycznych wskazówek.">
+  <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #f6f1e8;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --card: #fffdf8;
+      --line: #e4d8c8;
+      --accent: #8b3d24;
+      --accent-hover: #6f2f1b;
+      --forest: #2c4a3e;
+      --forest-hover: #1f362e;
+      --disclose: #efe6d6;
+      --focus: #2c4a3e;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+    }
+    a { color: var(--forest); }
+    a:hover { color: var(--accent); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #fff;
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 20; }
+    .wrap {
+      width: min(70rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 .5rem;
+    }
+    h1, h2, h3 {
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: 1rem 0;
+    }
+    .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      font-size: 1.15rem;
+      letter-spacing: .02em;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 700;
+    }
+    .logo-mark { height: 36px; width: 36px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .4rem; vertical-align: middle; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 30px; width: 30px; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .15rem .35rem;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .4rem .7rem;
+      border-radius: 999px;
+    }
+    .nav-links a:hover { color: inherit; opacity: .8; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1px 0 currentColor;
+    }
+    .site-header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .85rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--forest); }
+    .site-header .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border-left: 4px solid var(--forest);
+      padding: .85rem 1rem;
+      margin: 0 0 1.5rem;
+    }
+    .disclose p { margin: 0; }
+    .disclose .main { font-weight: 650; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #e8dfd2;
+    }
+    .card-body {
+      padding: 1rem 1.05rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.2rem;
+      line-height: 1.3;
+      margin: 0 0 .5rem;
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: .7rem 1.15rem;
+      background: var(--forest);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-weight: 650;
+      font-size: 1rem;
+    }
+    .btn:hover { background: var(--forest-hover); color: #fff; }
+    .btn-accent { background: var(--accent); }
+    .btn-accent:hover { background: var(--accent-hover); color: #fff; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 0 2.25rem;
+      color: var(--muted);
+      font-size: .95rem;
+      margin-top: 2.5rem;
+    }
+    footer p { margin: 0 0 .6rem; }
+    footer .fine { font-size: .9rem; max-width: 46rem; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .4rem .7rem; border-radius: 999px;
+      border: 1px solid currentColor; line-height: 1.2; display: inline-flex; align-items: center; gap: .35rem;
+    }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .4rem; height: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 30; top: calc(100% + .4rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 10px 30px rgba(28,25,21,.18);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .95rem; padding: .55rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--forest); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 700; color: var(--forest); box-shadow: none; }
+    .lang-bar { background: var(--forest); color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .9rem; padding: .5rem 1rem; text-align: center; }
+    .lang-bar a { color: #fff; font-weight: 700; }
+    .lang-bar button { background: none; border: 0; color: #fff; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .tr-head { padding: 1.75rem 0 0; }
+    .tr-head h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0 0 .6rem; letter-spacing: -.01em; }
+    .tr-head .lede { margin: 0 0 1.1rem; color: var(--muted); font-size: 1.18rem; max-width: 42rem; }
+    .byline { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .85rem; color: var(--muted); margin: 0 0 1.1rem; }
+    .tr-disclose { max-width: 46rem; margin: 0 0 1.5rem; }
+    .tr-disclose h2 { margin: 0 0 .25rem; font-size: .8rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--forest); }
+    .tr-hero { margin: 0 0 1.75rem; border-radius: 18px; overflow: hidden; aspect-ratio: 2.2 / 1; background: #e8dfd2; }
+    .tr-hero .tr-art, .tr-card-art .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-hero .tr-photo, .tr-card-art .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-photo-credit { margin: -1.35rem 0 1.5rem; font-size: .78rem; color: #7a7168; text-align: right; }
+    .tr-photo-credit a { color: inherit; }
+    .tr-grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; margin: 1.25rem 0 1.5rem; }
+    @media (min-width: 760px) { .tr-grid { grid-template-columns: 1fr 1fr; } }
+    .tr-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; color: var(--ink); }
+    .tr-card-art { aspect-ratio: 16 / 9; background: #e8dfd2; }
+    .tr-card .body { padding: 1rem 1.15rem 1.25rem; display: flex; flex-direction: column; flex: 1; }
+    .tr-card h3 { font-size: 1.45rem; margin: .1rem 0 .4rem; color: var(--forest); }
+    .tr-card p { margin: 0 0 .9rem; color: var(--muted); }
+    .tr-card .btn { margin-top: auto; align-self: flex-start; }
+    .tr-badge { display: inline-block; margin-left: .5rem; padding: .1rem .55rem; border-radius: 999px; background: var(--disclose); color: var(--accent); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; vertical-align: middle; }
+    .tr-empty { background: var(--card); border: 1px dashed var(--line); border-radius: 16px; padding: 1.5rem; margin: 1.25rem 0 1.5rem; }
+    .tr-empty h3 { margin: 0 0 .3rem; color: var(--forest); }
+    .tr-empty p { margin: 0; color: var(--muted); }
+    .tr-banner-hub { position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: 3.6 / 1; margin: 0 0 1.5rem; }
+    @media (max-width: 640px) { .tr-banner-hub { aspect-ratio: 2.4 / 1; } }
+    .tr-disclose .main { font-weight: 500; }
+    .tr-banner-hub .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-banner-hub .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-hub-credit { margin: -.9rem 0 1rem; }
+    .tr-draft { background: #fbeadd; border: 2px dashed var(--accent); color: var(--accent); border-radius: 12px; padding: .8rem 1rem; margin: 0 0 1.5rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 650; font-size: .95rem; max-width: 46rem; }
+    .tr-body { max-width: 46rem; margin: 0 auto; }
+    .tr-body p { margin: 0 0 1.05rem; }
+    .tr-body section { margin: 2.6rem 0 0; scroll-margin-top: 1rem; }
+    .tr-body h2 { font-size: clamp(1.5rem, 3.6vw, 1.95rem); margin: 0 0 .8rem; color: var(--forest); }
+    .tr-body h3 { font-size: 1.15rem; margin: 0 0 .3rem; }
+    .toc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.25rem; margin: 1.75rem 0 0; }
+    .tr-body .toc h2 { font-size: 1.05rem; margin: 0 0 .5rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .toc ol { margin: 0; padding-left: 1.25rem; columns: 1; }
+    @media (min-width: 640px) { .toc ol { columns: 2; column-gap: 2rem; } }
+    .toc li { margin: .25rem 0; break-inside: avoid; }
+    .tr-item { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: .95rem 1.05rem 1rem; margin: 0 0 .9rem; }
+    .tr-item p { margin: 0 0 .6rem; color: var(--muted); }
+    .tr-item p:last-child { margin-bottom: 0; }
+    .tr-item .btn, .tr-cta .btn, .tr-plan .btn { min-height: 2.5rem; padding: .55rem 1.05rem; font-size: .95rem; }
+    .tr-ext { display: block; margin: .4rem 0 0; font-size: .82rem; color: var(--muted); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .tr-cta { margin: 1.1rem 0 0; padding: 1rem 1.1rem 1.05rem; background: var(--disclose); border-radius: 14px; }
+    .tr-cta p { margin: 0 0 .6rem; font-weight: 650; }
+    .tr-plan { margin: 2.6rem 0 0; background: var(--forest); color: var(--paper); border-radius: 16px; padding: 1.3rem 1.4rem 1.4rem; }
+    .tr-plan h2 { color: var(--paper); margin: 0 0 .4rem; }
+    .tr-plan p { margin: 0 0 1rem; color: rgba(246,241,232,.9); }
+    .tr-plan .tr-ext { color: rgba(246,241,232,.75); }
+    .tr-plan-row { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
+    .tr-plan .btn { background: var(--paper); color: var(--forest); }
+    .tr-plan .btn:hover { background: #fff; color: var(--accent); }
+    .tr-verify { background: #fbeadd; border: 2px dashed var(--accent); border-radius: 14px; padding: 1rem 1.25rem; margin: 2.6rem 0 0; }
+    .tr-verify h2 { color: var(--accent); font-size: 1.25rem; margin: 0 0 .5rem; }
+    .tr-verify ul { margin: 0; padding-left: 1.2rem; }
+    .tr-note { font-size: .95rem; color: var(--muted); margin: 2rem 0 0; }
+    .tr-back { display: inline-block; margin: 2rem 0 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 650; }
+
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Nowy Jork, USA", "description": "Ogólne wprowadzenie do Nowego Jorku: gdzie się zatrzymać, co zobaczyć, jak się poruszać i kilka praktycznych wskazówek.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "pl", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/pl/travel/new-york-city-usa/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/pl/"}, {"@type": "ListItem", "position": 2, "name": "Podróże", "item": "https://limavibe.com/pl/travel/"}, {"@type": "ListItem", "position": 3, "name": "Nowy Jork, USA", "item": "https://limavibe.com/pl/travel/new-york-city-usa/"}]}</script>
+</head>
+<body>
+  <a class="skip" href="#content">Przejdź do przewodnika</a>
+  <header class="site-header">
+    <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja główna">
+      <a class="mark" href="../../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span class="wordmark">LimaVibe</span></a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Sklep</a>
+        <a href="../../picks/">Polecane</a>
+        <a href="../../guides/">Poradniki</a>
+        <a href="../../astrology/">Astrologia</a>
+        <a href="../../travel/" aria-current="page">Podróże</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
+        <details class="lang-switch">
+          <summary aria-label="Język: Polski"><span aria-hidden="true">PL</span></summary>
+      <ul aria-label="Język">
+        <li><a href="../../../travel/new-york-city-usa/" hreflang="en" lang="en" data-lang="en">English</a></li>
+        <li><a href="../../../el/travel/new-york-city-usa/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="../../../ru/travel/new-york-city-usa/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="./" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <article>
+    <div class="tr-head">
+      <p class="kicker">USA · Przewodnik turystyczny</p>
+      <h1>Nowy Jork, USA</h1>
+      <p class="lede">Nowy Jork składa się z pięciu dzielnic, z panoramą, parkami i słynnymi zabytkami Manhattanu w samym sercu oraz wieloma ciekawymi okolicami do odkrycia w całym mieście.</p>
+      <p class="byline">LimaVibe · Zaktualizowano 19 grudnia 2026</p>
+      <aside class="disclose tr-disclose" role="note"><p class="main">Niektóre linki są partnerskie; mogę otrzymać prowizję bez dodatkowych kosztów dla Ciebie. Linki do wynajmu aut prowadzą do DiscoverCars i są linkami partnerskimi. Dopóki nasze identyfikatory partnerskie nie zostaną skonfigurowane, linki do Booking.com i GetYourGuide są zwykłymi linkami. Nie podaję cen, bo się zmieniają; aktualne sprawdzisz w serwisie rezerwacyjnym. (Some links are affiliate links; I may earn a commission at no extra cost to you.)</p></aside>
+    </div>
+    <div class="tr-hero"><img class="tr-photo" src="../../../travel/img/new-york-city-usa.svg" alt="Brooklyn Bridge and the Lower Manhattan skyline, New York City" width="1000" height="563" fetchpriority="high" decoding="async"></div>
+    <p class="tr-photo-credit">Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge,_view_from_Brooklyn_Bridge_Park,_New_York_City,_20231002_0909_1574.jpg" target="_blank" rel="noopener">Jakub Hałun</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> (cropped)</p>
+    <div class="tr-body">
+    <nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">W tym przewodniku</h2><ol><li><a href="#overview">Nowy Jork w skrócie</a></li><li><a href="#where-to-stay">Gdzie się zatrzymać</a></li><li><a href="#things-to-do">Co zobaczyć i robić</a></li><li><a href="#getting-around">Jak się poruszać</a></li><li><a href="#tips">Wskazówki</a></li></ol></nav>
+    <section id="overview">
+      <h2>Nowy Jork w skrócie</h2>
+      <p>Nowy Jork tworzą pięć dzielnic (boroughs): Manhattan, Brooklyn, Queens, Bronx i Staten Island. Większość osób odwiedzających miasto po raz pierwszy zaczyna od Manhattanu, gdzie skupia się wiele najsłynniejszych atrakcji.</p>
+      <p>Miasto ma cztery wyraźne pory roku — od gorącego lata po mroźną zimę — więc zawartość walizki zależy od terminu wyjazdu.</p>
+    </section>
+    <section id="where-to-stay">
+      <h2>Gdzie się zatrzymać</h2>
+      <p>Wybierz okolicę w zależności od tego, jaki rytm wyjazdu wolisz. To ogólne rejony, a nie polecenia konkretnych hoteli — porównaj aktualne oferty w serwisie rezerwacyjnym.</p>
+    <div class="tr-item"><h3>Midtown Manhattan</h3><p>Centralna i tętniąca życiem okolica z Times Square, teatrami i świetnymi połączeniami komunikacyjnymi.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Midtown+Manhattan%2C+New+York%2C+USA&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="new-york-city-usa" data-placement="stay-noclegi-w-midtown-manhattan" aria-label="Zarezerwuj nocleg: Noclegi w Midtown Manhattan">Zarezerwuj nocleg</a><span class="tr-ext">Otwiera Booking.com w nowej karcie </span></p></div>
+    <div class="tr-item"><h3>Okolice Central Parku</h3><p>Blisko parku i muzeów wzdłuż jego obrzeży — dla osób, które chcą mieć zieleń w zasięgu spaceru.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Central+Park%2C+New+York%2C+USA&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="new-york-city-usa" data-placement="stay-noclegi-blisko-central-parku" aria-label="Zarezerwuj nocleg: Noclegi blisko Central Parku">Zarezerwuj nocleg</a><span class="tr-ext">Otwiera Booking.com w nowej karcie </span></p></div>
+    <div class="tr-item"><h3>Dolny Manhattan lub Brooklyn</h3><p>Jeśli szukasz innego rytmu, spójrz na Dolny Manhattan przy porcie albo Brooklyn po drugiej stronie East River.</p></div>
+    <div class="tr-cta"><p>Noclegi: Nowy Jork, USA</p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=New+York+City%2C+USA&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="new-york-city-usa" data-placement="stay-general">Zarezerwuj nocleg</a><span class="tr-ext">Otwiera Booking.com w nowej karcie </span></div>
+    </section>
+    <section id="things-to-do">
+      <h2>Co zobaczyć i robić</h2>
+      <p>Połączenie słynnych zabytków, parków i spacerów po dzielnicach. Godziny otwarcia się zmieniają, więc sprawdź je przed wizytą.</p>
+    <div class="tr-item"><h3>Central Park</h3><p>Rozległy park w samym środku Manhattanu, ciągnący się od 59th do 110th Street, pełen alejek, trawników i stawów.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Central+Park+New+York" target="_blank" rel="noopener" data-partner="getyourguide" data-guide="new-york-city-usa" data-placement="tours-wycieczki-po-central-parku" aria-label="Zarezerwuj wycieczki: Wycieczki po Central Parku">Zarezerwuj wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie </span></p></div>
+    <div class="tr-item"><h3>Statua Wolności i Ellis Island</h3><p>Dopływa się tam promem z Battery Park na Dolnym Manhattanie; widoki na port zapewnia również prom Staten Island Ferry.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Statue+of+Liberty" target="_blank" rel="noopener" data-partner="getyourguide" data-guide="new-york-city-usa" data-placement="tours-wycieczki-do-statuy-wolno-ci" aria-label="Zarezerwuj wycieczki: Wycieczki do Statuy Wolności">Zarezerwuj wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie </span></p></div>
+    <div class="tr-item"><h3>Times Square</h3><p>Jasny, tętniący życiem plac w Midtown Manhattan, w samym sercu dzielnicy teatralnej.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Times+Square" target="_blank" rel="noopener" data-partner="getyourguide" data-guide="new-york-city-usa" data-placement="tours-wycieczki-po-times-square" aria-label="Zarezerwuj wycieczki: Wycieczki po Times Square">Zarezerwuj wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie </span></p></div>
+    <div class="tr-item"><h3>Most Brookliński</h3><p>Most łączący Dolny Manhattan z Brooklynem, przez który można przejść pieszo.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Brooklyn+Bridge" target="_blank" rel="noopener" data-partner="getyourguide" data-guide="new-york-city-usa" data-placement="tours-wycieczki-na-most-brookli-ski" aria-label="Zarezerwuj wycieczki: Wycieczki na Most Brookliński">Zarezerwuj wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie </span></p></div>
+    <div class="tr-item"><h3>Dzielnice i muzea</h3><p>Każda z pięciu dzielnic ma własne, różnorodne kwartały — zostaw czas na swobodne spacery i wizytę w jednym lub dwóch muzeach.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=New+York+City" target="_blank" rel="noopener" data-partner="getyourguide" data-guide="new-york-city-usa" data-placement="tours-wycieczki-po-nowym-jorku" aria-label="Zarezerwuj wycieczki: Wycieczki po Nowym Jorku">Zarezerwuj wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie </span></p></div>
+    <div class="tr-cta"><p>Wycieczki i atrakcje: Nowy Jork, USA</p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=New+York+City" target="_blank" rel="noopener" data-partner="getyourguide" data-guide="new-york-city-usa" data-placement="tours-general">Zarezerwuj wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie </span></div>
+    </section>
+    <section id="getting-around">
+      <h2>Jak się poruszać</h2>
+      <p>Miasto obsługują trzy główne lotniska. Z JFK do metra dojeżdża kolejka AirTrain. Lotnisko LaGuardia łączy z metrem autobus LaGuardia Link. Z Newark do miasta kursują pociągi oraz AirTrain.</p>
+      <p>Metro działa całodobowo i razem z autobusami dociera do większości miasta. Sporą część Manhattanu wygodnie zwiedza się także pieszo. Przed podróżą sprawdź aktualne trasy i rozkłady.</p>
+    </section>
+    <section id="tips">
+      <h2>Wskazówki</h2>
+    <div class="tr-item"><h3>Ubierz się odpowiednio do pory roku</h3><p>Lata bywają upalne, a zimy mroźne, więc sprawdź prognozę i spakuj się odpowiednio.</p></div>
+    <div class="tr-item"><h3>Rezerwuj popularne atrakcje z wyprzedzeniem</h3><p>Popularne atrakcje i wycieczki potrafią szybko się wyprzedać, szczególnie w ruchliwych okresach, więc sprawdź dostępność wcześniej.</p></div>
+    <div class="tr-item"><h3>Zaplanuj dojazd z lotniska</h3><p>Sprawdź trasę z lotniska przylotu jeszcze przed wylotem, ponieważ każde z nich ma inne połączenie z miastem.</p></div>
+    <div class="tr-item"><h3>Sprawdzaj oficjalne źródła</h3><p>Zasady wjazdu, godziny otwarcia i rozkłady transportu się zmieniają. Potwierdź je na oficjalnych stronach przed podróżą.</p></div>
+    </section>
+    <aside class="tr-plan"><h2>Zaplanuj podróż</h2><p>Noclegi i wycieczki rezerwujesz u partnerów, więc nie widzę Twoich danych rezerwacyjnych.</p><div class="tr-plan-row"><div><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=New+York+City%2C+USA&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="new-york-city-usa" data-placement="plan-stay">Zarezerwuj nocleg</a><span class="tr-ext">Otwiera Booking.com w nowej karcie </span></div><div><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=New+York+City" target="_blank" rel="noopener" data-partner="getyourguide" data-guide="new-york-city-usa" data-placement="plan-tours">Zarezerwuj wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie </span></div><div><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/?a_aid=ellint" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="new-york-city-usa" data-placement="plan-car">Porównaj wynajem aut</a><span class="tr-ext">Otwiera DiscoverCars w nowej karcie  · Link partnerski</span></div></div></aside>
+    <p class="tr-note">Godziny otwarcia, zasady wjazdu i rozkłady jazdy się zmieniają. Przed podróżą sprawdź oficjalne źródła.</p>
+    <a class="tr-back" href="../">&larr; Wszystkie przewodniki</a>
+    </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a class="foot-mark" href="../../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span>LimaVibe</span></a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Sklep Ko-fi</a>
+        ·
+        <a href="../../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../../guides/">Poradniki o zwierzakach</a>
+        ·
+        <a href="../../astrology/">Astrologia zwierzaków</a>
+        ·
+        <a href="../../trading-tools/">Narzędzia handlowe</a>
+        ·
+        <a href="../../travel/">Podróże</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p>Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach. #ad</p>
+      <p class="fine">Linki do produktów na tej stronie są linkami afiliacyjnymi (#ad). Mogę otrzymać prowizję, jeśli dokonasz zakupu za ich pośrednictwem, bez dodatkowych kosztów dla Ciebie. Nazwy, cechy i opisy pochodzą z ofert produktów oraz z naszych opublikowanych opisów pinów. Nie wymyślam opinii, ocen ani cen. Oryginalne sformułowanie: „As an Amazon Associate I earn from qualifying purchases.” Strony Amazon są w języku angielskim i prowadzą do sklepu w USA (amazon.com).</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-19" hidden>2026-12-19</time>
+</body>
+</html>
