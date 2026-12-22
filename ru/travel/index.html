@@ -27,8 +27,8 @@
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'ru' });
     }, true);
   </script>
-  <title>Путешествия — путеводители, блог и бронирование | LimaVibe</title>
-  <meta name="description" content="Путеводители, статьи блога и ссылки для бронирования жилья, аренды авто и экскурсий. Некоторые ссылки партнёрские: я могу получить комиссию без дополнительных затрат для вас.">
+  <title>Путеводители, Аренда Авто и Экскурсии | LimaVibe</title>
+  <meta name="description" content="Путеводители по Лимассолу, Афинам, Лондону и Нью-Йорку, аренда авто на Кипре и экскурсии. Некоторые ссылки являются партнёрскими.">
   <link rel="canonical" href="https://limavibe.com/ru/travel/">
   <link rel="alternate" hreflang="en" href="https://limavibe.com/travel/">
   <link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/">
@@ -45,15 +45,15 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="el_GR">
   <meta property="og:locale:alternate" content="pl_PL">
-  <meta property="og:title" content="Путешествия — путеводители, блог и бронирование | LimaVibe">
-  <meta property="og:description" content="Путеводители, статьи блога и ссылки для бронирования жилья, аренды авто и экскурсий. Некоторые ссылки партнёрские: я могу получить комиссию без дополнительных затрат для вас.">
+  <meta property="og:title" content="Путеводители, Аренда Авто и Экскурсии | LimaVibe">
+  <meta property="og:description" content="Путеводители по Лимассолу, Афинам, Лондону и Нью-Йорку, аренда авто на Кипре и экскурсии. Некоторые ссылки являются партнёрскими.">
   <meta property="og:url" content="https://limavibe.com/ru/travel/">
   <meta property="og:image" content="https://limavibe.com/img/og.svg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Путешествия — путеводители, блог и бронирование | LimaVibe">
-  <meta name="twitter:description" content="Путеводители, статьи блога и ссылки для бронирования жилья, аренды авто и экскурсий. Некоторые ссылки партнёрские: я могу получить комиссию без дополнительных затрат для вас.">
+  <meta name="twitter:title" content="Путеводители, Аренда Авто и Экскурсии | LimaVibe">
+  <meta name="twitter:description" content="Путеводители по Лимассолу, Афинам, Лондону и Нью-Йорку, аренда авто на Кипре и экскурсии. Некоторые ссылки являются партнёрскими.">
   <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
   <script>
     document.addEventListener('DOMContentLoaded', function () {
@@ -367,6 +367,25 @@
     .tr-verify { background: #fbeadd; border: 2px dashed var(--accent); border-radius: 14px; padding: 1rem 1.25rem; margin: 2.6rem 0 0; }
     .tr-verify h2 { color: var(--accent); font-size: 1.25rem; margin: 0 0 .5rem; }
     .tr-verify ul { margin: 0; padding-left: 1.2rem; }
+    .tr-quick { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--forest); border-radius: 14px; padding: 1.05rem 1.2rem 1.1rem; margin: 0 0 1.4rem; }
+    .tr-quick h2 { font-size: 1.05rem; margin: 0 0 .75rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .04em; text-transform: uppercase; color: var(--forest); }
+    .tr-quick-list { display: grid; gap: .8rem; }
+    .tr-quick-row { display: grid; gap: .4rem .9rem; align-items: center; padding-top: .7rem; border-top: 1px solid var(--line); }
+    .tr-quick-row:first-child { padding-top: 0; border-top: 0; }
+    @media (min-width: 680px) { .tr-quick-row { grid-template-columns: 1fr auto; } }
+    .tr-quick-row strong { display: block; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .92rem; color: var(--ink); margin-bottom: .15rem; }
+    .tr-quick-row p { margin: 0; font-size: .92rem; color: var(--muted); }
+    .tr-quick-act { display: flex; flex-direction: column; align-items: flex-start; }
+    .tr-quick-act .btn { min-height: 2.35rem; padding: .48rem .95rem; font-size: .88rem; white-space: nowrap; }
+    .tr-widget-box { margin: 1.4rem 0 0; }
+    .tr-widget-head { font-size: 1.08rem; margin: 0 0 .65rem; color: var(--forest); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .tr-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1rem 0 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+    .tr-table { width: 100%; border-collapse: collapse; min-width: 540px; font-size: .94rem; }
+    .tr-table th, .tr-table td { text-align: left; padding: .75rem .9rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .tr-table tr:last-child td { border-bottom: 0; }
+    .tr-table th { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .78rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); background: var(--disclose); }
+    .tr-table td:first-child { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 700; white-space: nowrap; color: var(--forest); }
+    .tr-table .btn { min-height: 2.15rem; padding: .42rem .8rem; font-size: .86rem; }
     .tr-note { font-size: .95rem; color: var(--muted); margin: 2rem 0 0; }
     .tr-back { display: inline-block; margin: 2rem 0 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 650; }
 
@@ -383,7 +402,8 @@
     .tr-card-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
   </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Путешествия", "url": "https://limavibe.com/ru/travel/", "inLanguage": "ru", "description": "Путеводители, статьи блога и ссылки для бронирования жилья, аренды авто и экскурсий. Некоторые ссылки партнёрские: я могу получить комиссию без дополнительных затрат для вас."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Путешествия", "url": "https://limavibe.com/ru/travel/", "inLanguage": "ru", "description": "Путеводители по Лимассолу, Афинам, Лондону и Нью-Йорку, аренда авто на Кипре и экскурсии. Некоторые ссылки являются партнёрскими."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Путешествия", "item": "https://limavibe.com/ru/travel/"}]}</script>
   <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="H5QPZH2"></script>
 </head>
 <body>
@@ -540,6 +560,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-21" hidden>2026-12-21</time>
+  <time datetime="2026-12-22" hidden>2026-12-22</time>
 </body>
 </html>
