@@ -401,6 +401,19 @@
     .tr-book-card .btn { margin-top: auto; }
     .tr-card-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
+    .tp-sec { margin: 2.4rem 0 0; }
+    .tp-sec h2 { margin: 0 0 .35rem; }
+    .tp-sub { margin: 0 0 1rem; color: var(--muted); }
+    .tp-grid { display: grid; gap: .85rem; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); }
+    .tp-card { display: flex; flex-direction: column; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 14px; padding: .95rem 1rem 1rem; color: var(--ink); text-decoration: none; }
+    .tp-card:hover, .tp-card:focus-visible { border-color: var(--accent); text-decoration: none; }
+    .tp-tag { font-family: ui-sans-serif, system-ui, sans-serif; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
+    .tp-name { font-size: 1.12rem; font-weight: 700; margin: .2rem 0 .35rem; }
+    .tp-card p { margin: 0 0 .8rem; color: var(--muted); font-size: .95rem; }
+    .tp-cta { margin-top: auto; font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 700; font-size: .92rem; }
+    .tp-ad { font-weight: 400; color: var(--muted); font-size: .78rem; }
+    .tp-disc { margin: .8rem 0 0; font-size: .85rem; color: var(--muted); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Travel", "url": "https://limavibe.com/travel/", "inLanguage": "en", "description": "Destination guides for Limassol, Athens, London & NYC plus Cyprus car rental tips and tour booking links. Some links are affiliate."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/"}, {"@type": "ListItem", "position": 2, "name": "Travel", "item": "https://limavibe.com/travel/"}]}</script>
@@ -474,6 +487,19 @@
           <a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Cyprus&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-travel-hub-hub-tours" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="travel-hub" data-placement="hub-tours">Find excursions</a><span class="tr-ext">Opens GetYourGuide in a new tab  · Affiliate link</span>
         </article>
       </div>
+    </section>
+    <section class="tp-sec" aria-labelledby="tp-h-travel-hub">
+      <h2 id="tp-h-travel-hub">Travel essentials</h2>
+      <p class="tp-sub">Handy services for the parts of a trip around the flight.</p>
+      <div class="tp-grid">
+<a class="tp-card" href="https://airhelp.tpm.lv/677t06tl" target="_blank" rel="sponsored noopener" data-tp-brand="AirHelp" data-placement="travel-hub"><span class="tp-tag">Flight compensation</span><span class="tp-name">AirHelp</span><p>Flight delayed, cancelled or overbooked? Check if you can claim compensation.</p><span class="tp-cta">Check my flight &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://kiwi.tpm.lv/Rkz6hDLq" target="_blank" rel="sponsored noopener" data-tp-brand="Kiwi.com" data-placement="travel-hub"><span class="tp-tag">Flights</span><span class="tp-name">Kiwi.com</span><p>Search and compare flight routes, including combinations across airlines.</p><span class="tp-cta">Search flights &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://tpm.lv/S9NS7wM0" target="_blank" rel="sponsored noopener" data-tp-brand="Welcome Pickups" data-placement="travel-hub"><span class="tp-tag">Airport transfer</span><span class="tp-name">Welcome Pickups</span><p>Pre-book a driver who meets you at arrivals and takes you to your stay.</p><span class="tp-cta">Book a transfer &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://yesim.tpm.lv/41dQ5Ave" target="_blank" rel="sponsored noopener" data-tp-brand="Yesim eSIM" data-placement="travel-hub"><span class="tp-tag">Travel eSIM</span><span class="tp-name">Yesim eSIM</span><p>Mobile data on arrival without hunting for a local SIM card.</p><span class="tp-cta">See Yesim plans &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://airalo.tpm.lv/rDrQleay" target="_blank" rel="sponsored noopener" data-tp-brand="Airalo eSIM" data-placement="travel-hub"><span class="tp-tag">Travel eSIM</span><span class="tp-name">Airalo eSIM</span><p>Install a data eSIM for your destination before you fly.</p><span class="tp-cta">See Airalo eSIMs &rarr; <span class="tp-ad">Ad</span></span></a>
+      </div>
+      <p class="tp-disc" role="note">Affiliate links: if you book through them we may earn a commission, at no extra cost to you. Opens the partner site in a new tab.</p>
+      <script>document.currentScript.parentNode.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-tp-brand]');if(a&&typeof gtag==='function')gtag('event','travelpayouts_click',{brand:a.getAttribute('data-tp-brand'),placement:a.getAttribute('data-placement')||'',page_language:'en'});});</script>
     </section>
     <section class="tr-hub-sec" id="guides" aria-labelledby="tr-guides-h">
       <h2 id="tr-guides-h">Destination guides</h2>
