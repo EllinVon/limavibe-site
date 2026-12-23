@@ -439,6 +439,97 @@
     .tp-ad { font-weight: 400; color: var(--muted); font-size: .78rem; }
     .tp-disc { margin: .8rem 0 0; font-size: .85rem; color: var(--muted); }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Renting a Car in Cyprus: What to Know Before You Book (2026)", "description": "Local Cyprus car rental guide from Limassol: age and licence rules, insurance, driving on the left, red plates, and crossing to the north.", "image": ["https://limavibe.com/guides/renting-a-car-in-cyprus/img/og.svg"], "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/guides/renting-a-car-in-cyprus/"}, "inLanguage": "en"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://limavibe.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Renting a Car in Cyprus", "item": "https://limavibe.com/guides/renting-a-car-in-cyprus/"}]}</script>
@@ -494,6 +585,69 @@
         <p class="main">Affiliate disclosure</p>
         <p class="sub">This guide contains affiliate links. If you book through them, LimaVibe may earn a commission at no extra cost to you.</p>
       </aside>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Top 3 Cyprus Arrival &amp; Rental Picks</h2>
+      <p class="tpk-sub">Planning your landing at Larnaca or Paphos? Compare the fastest way to get on the road, reach your hotel and stay online.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Best for Road Trips</span>
+          <h3>DiscoverCars Cyprus</h3>
+          <p class="tpk-why">Compare Larnaca and Paphos airport desks plus local Cyprus suppliers with clear fuel, deposit and excess rules.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.discovercars.com/cyprus?a_aid=ellint" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="car-renting-a-car-in-cyprus" data-placement="top-picks-car">Compare Cyprus cars</a>
+            <p class="tpk-ad">#ad</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Best for Airport Transfers</span>
+          <h3>Welcome Pickups</h3>
+          <p class="tpk-why">Skip driving right after a late-night flight with a pre-booked English-speaking driver tracking your arrival.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://tpm.lv/S9NS7wM0" target="_blank" rel="sponsored noopener" data-tp-brand="welcomepickups" data-placement="car-renting-a-car-in-cyprus-top-picks" data-ga-event="travelpayouts_click">Book airport ride</a>
+            <p class="tpk-ad">#ad</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Best for Instant Data</span>
+          <h3>Yesim eSIM</h3>
+          <p class="tpk-why">Have offline-free GPS navigation, rental vouchers and WhatsApp working the moment you taxi to the gate.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://yesim.tpm.lv/41dQ5Ave" target="_blank" rel="sponsored noopener" data-tp-brand="yesim" data-placement="car-renting-a-car-in-cyprus-top-picks" data-ga-event="travelpayouts_click">Get Cyprus eSIM</a>
+            <p class="tpk-ad">#ad</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Quick Cyprus Arrival Comparison</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Option</th><th>Best For</th><th>When to Book</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">DiscoverCars</span></td>
+              <td>Beaches, Troodos &amp; multi-town trips</td><td>Weeks ahead (especially summer)</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.discovercars.com/cyprus?a_aid=ellint" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="car-renting-a-car-in-cyprus" data-placement="cmp-car">Compare cars</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Welcome Pickups</span></td>
+              <td>Late arrivals &amp; direct hotel drop-off</td><td>24+ hours before landing</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://tpm.lv/S9NS7wM0" target="_blank" rel="sponsored noopener" data-tp-brand="welcomepickups" data-placement="car-renting-a-car-in-cyprus-cmp" data-ga-event="travelpayouts_click">Book ride</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Yesim eSIM</span></td>
+              <td>GPS navigation &amp; mobile data on arrival</td><td>Before boarding on home Wi-Fi</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://yesim.tpm.lv/41dQ5Ave" target="_blank" rel="sponsored noopener" data-tp-brand="yesim" data-placement="car-renting-a-car-in-cyprus-cmp" data-ga-event="travelpayouts_click">View eSIM</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">AirHelp</span></td>
+              <td>EU flight-delay or cancellation claims</td><td>After any disrupted flight</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://airhelp.tpm.lv/677t06tl" target="_blank" rel="sponsored noopener" data-tp-brand="airhelp" data-placement="car-renting-a-car-in-cyprus-cmp" data-ga-event="travelpayouts_click">Check flight</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Affiliate links (#ad): booking through these partners supports LimaVibe at no extra cost to you.</p>
+    </section>
+
       <p>I live in Limassol, and the honest answer to "do I need a car in Cyprus?" is usually yes. Buses connect the main towns, but the best beaches, mountain villages in the Troodos and day trips along the coast are far easier with your own wheels.</p>
       <div class="guide-cta">
         <p><strong>Compare rental prices across companies:</strong></p>
