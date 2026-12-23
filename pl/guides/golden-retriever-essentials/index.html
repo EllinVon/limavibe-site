@@ -363,6 +363,97 @@
     .guide-card p { margin: 0; color: var(--muted); }
     .guide-card .more { display: inline-block; margin-top: .8rem; font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 650; color: var(--accent); }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Niezbędnik golden retrievera: akcesoria na linienie, aport, błoto i nie tylko", "description": "Praktyczny poradnik dla golden retrievera: szczotki na linienie, legowiska, zabawki do aportu, czyszczenie łap, klatki i pokrowce do auta.", "image": ["https://limavibe.com/guides/golden-retriever-essentials/img/og.svg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/pl/guides/golden-retriever-essentials/"}, "inLanguage": "pl"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Jak często szczotkować golden retrievera?", "acceptedAnswer": {"@type": "Answer", "text": "Wielu opiekunów szczotkuje kilka razy w tygodniu, a częściej w czasie sezonowego linienia. Krótkie, spokojne sesje sprawdzają się lepiej niż jedna długa. Jeśli zauważysz łyse placki, zaczerwienienie lub nagłą zmianę sierści, zapytaj weterynarza."}}, {"@type": "Question", "name": "Jakiego rozmiaru legowisko potrzebuje golden retriever?", "acceptedAnswer": {"@type": "Answer", "text": "Wybieraj według długości psa, gdy się wyciąga, plus trochę zapasu, i sprawdź wskazówki dotyczące wagi w ofercie. Dorosłe goldeny często ważą około 55–75 funtów (ok. 25–34 kg), więc zwykle potrzebne są duże lub bardzo duże legowiska."}}, {"@type": "Question", "name": "Jakie zabawki lubią golden retrievery?", "acceptedAnswer": {"@type": "Answer", "text": "Większość uwielbia aportować, więc popularne są piłki i pływające zabawki. Wiele lubi też zabawki do napełniania i wytrzymałe gryzaki. Dopasuj rozmiar do psa i nadzoruj nowe zabawki."}}, {"@type": "Question", "name": "Czy golden retriever potrzebuje klatki?", "acceptedAnswer": {"@type": "Answer", "text": "Klatka jest opcjonalna, ale wielu opiekunów używa jej do nauki czystości, w podróży i jako spokojnego miejsca do odpoczynku. Pies powinien móc wygodnie stanąć, obrócić się i położyć. Wprowadzaj ją stopniowo i nigdy nie używaj jako kary."}}, {"@type": "Question", "name": "Czy pokrowiec na siedzenie to to samo co pas bezpieczeństwa dla psa?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Pokrowiec na siedzenie chroni tapicerkę. Sprawdź wskazówki producenta dotyczące zabezpieczania psa podczas jazdy, a jeśli nie masz pewności, zapytaj weterynarza lub producenta."}}, {"@type": "Question", "name": "Czy linki do produktów są linkami afiliacyjnymi?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Jako uczestnicy programu Amazon Associates zarabiamy na kwalifikujących się zakupach, bez dodatkowych kosztów dla Ciebie. Opisujemy tylko to, co podano w ofercie."}}]}</script>
@@ -400,7 +491,7 @@
       <p class="kicker">Poradnik o rasie</p>
       <h1>Niezbędnik golden retrievera</h1>
       <p class="lede">Goldeny są duże, przyjazne, puchate i najszczęśliwsze, gdy mają coś do noszenia, gryzienia albo chlapania się. Oto akcesoria dopasowane do tego, jak ta rasa naprawdę żyje, sekcja po sekcji.</p>
-      <p class="byline">Autor: LimaVibe · Zaktualizowano 22 grudnia 2026 · 6 min czytania</p>
+      <p class="byline">Autor: LimaVibe · Zaktualizowano 23 grudnia 2026 · 6 min czytania</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/golden-retriever-essentials/img/hero.svg" alt="Szczęśliwy golden retriever leży na słonecznym trawniku w jesiennym ogrodzie obok pomarańczowej gumowej piłki." width="1280" height="720" style="object-position: 50% 55%">
@@ -410,6 +501,90 @@
         <p class="main">Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach.</p>
         <p class="sub">Linki do produktów na tej stronie są linkami afiliacyjnymi (#ad). Możemy otrzymać prowizję, jeśli dokonasz zakupu za ich pośrednictwem, bez dodatkowych kosztów dla Ciebie. Szczegóły produktów pochodzą z ofert na Amazon, a opinii, ocen ani cen nie wymyślamy. Ogólne wskazówki dotyczące opieki nie zastępują porady weterynaryjnej; o zdrowie zwierzaka zapytaj swojego weterynarza. Oryginalne sformułowanie: „As an Amazon Associate I earn from qualifying purchases.” Strony Amazon są w języku angielskim i prowadzą do sklepu w USA (amazon.com).</p>
       </aside>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Top 3 Wybory w Skrócie</h2>
+      <p class="tpk-sub">Masz mało czasu? Zacznij od trzech najważniejszych produktów, zanim przejdziesz do pełnego poradnika poniżej.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Najlepszy Wybór</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B07MZDTG76.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>FURminator Undercoat deShedding Tool for Large Dogs with Long Hair</h3>
+          </div>
+          <p class="tpk-why">Stalowe ostrze do podszerstka dla dużych psów długowłosych powyżej 50 funtów, z przyciskiem usuwania sierści.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B07MZDTG76?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+            <a class="tpk-jump" href="#p-B07MZDTG76">Czytaj szczegóły</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Codzienny Niezbędnik</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B0BZYG5R7W.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>EHEYCIGA Memory Foam Orthopedic Dog Bed (44&quot;×32&quot;, Grey)</h3>
+          </div>
+          <p class="tpk-why">Ortopedyczne legowisko z pianki memory 44×32 cale z podparciem w kształcie litery L i zdejmowanym pokrowcem do prania.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B0BZYG5R7W?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+            <a class="tpk-jump" href="#p-B0BZYG5R7W">Czytaj szczegóły</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Najlepszy do Zabawy</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B0002AR0I8.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>KONG Classic Stuffable Dog Toy (Large)</h3>
+          </div>
+          <p class="tpk-why">Pusta w środku zabawka z naturalnej gumy do napełniania smakołykami i dynamicznej zabawy w aportowanie.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B0002AR0I8?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+            <a class="tpk-jump" href="#p-B0002AR0I8">Czytaj szczegóły</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Szybka Tabela Porównawcza</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Produkt</th><th>Najlepszy do</th><th>Rozmiar / Etap</th><th>Kluczowa cecha</th><th>Akcja</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">FURminator Undercoat deShedding Tool for Large Dogs with Long Hair</span></td>
+              <td>Wyczesywanie podszerstka</td><td>Duże psy (50+ funtów)</td><td>Stalowe ostrze + przycisk FURejector</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B07MZDTG76?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B07MZDTG76">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">EHEYCIGA Memory Foam Orthopedic Dog Bed (44&quot;×32&quot;, Grey)</span></td>
+              <td>Wygodny odpoczynek</td><td>Psy do 100 funtów</td><td>Pianka memory + prany pokrowiec</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B0BZYG5R7W?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B0BZYG5R7W">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">KONG Classic Stuffable Dog Toy (Large)</span></td>
+              <td>Napełnianie i aport</td><td>Duże psy (średnie gryzienie)</td><td>Pusta naturalna guma</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B0002AR0I8?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B0002AR0I8">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">MidWest iCrate 42-Inch Double Door Folding Crate</span></td>
+              <td>Trening klatkowy i dom</td><td>Szczeniak i dorosły (71–90 lb)</td><td>42 cale, dwoje drzwi + przegroda</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00C3OLSJI?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B00C3OLSJI">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Active Pets XL Waterproof Hammock Car Seat Cover</span></td>
+              <td>Ochrona tapicerki auta</td><td>SUV-y, kombi i duże sedany</td><td>4-warstwowy wodoodporny Oxford 600D</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B083C3FKH1?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B083C3FKH1">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Earth Rated Dog Wipes for Paws &amp; Butt (Unscented, 100 ct)</span></td>
+              <td>Szybkie czyszczenie łap</td><td>Każdy wiek, codziennie</td><td>Bezzapachowe, fakturowane, 100 szt.</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B07NHL31CC?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B07NHL31CC">Czytaj szczegóły</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Linki partnerskie (#ad): przekierowują do Amazon US bez dodatkowych kosztów. Opisy pochodzą z kart produktów; bez podawania cen.</p>
+    </section>
       <p>Golden retriever to dużo psa w najlepszym tego słowa znaczeniu: gęsta podwójna sierść, ciało, które potrzebuje porządnego legowiska, nos uwielbiający aportowanie i silny pociąg do wody i błota. Większość dorosłych osobników waży około 55–75 funtów (ok. 25–34 kg), więc rozmiar ma znaczenie przy niemal każdym zakupie.</p>
       <p>Poradnik jest ułożony według potrzeb, a nie marek. Wybierz sekcje, które pasują do Twojego tygodnia. Jeśli na początek masz poprawić tylko dwie rzeczy, niech to będzie dobra szczotka na sezon linienia i legowisko, które naprawdę jest wystarczająco duże.</p>
       <p>Produkty wybieramy, czytając oferty na Amazon, i opisujemy tylko to, co w nich napisano. Nie przetestowaliśmy osobiście każdego z nich, więc potraktuj to jako krótką listę do porównania, a nie obietnicę.</p>
@@ -436,6 +611,10 @@
       <div>
         <h3>FURminator Undercoat deShedding Tool for Large Dogs with Long Hair</h3>
         <p>Stworzone dla psów o wadze powyżej 50 funtów (ok. 23 kg). Ostrze ze stali nierdzewnej przechodzi przez włos okrywowy i usuwa luźny podszerstek przy użyciu zgodnym z instrukcją, a przycisk FURejector zrzuca sierść.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Dociera do luźnego podszerstka przy prawidłowym użyciu; przycisk łatwego oczyszczania.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Stosuj delikatnie 1–2 razy w tygodniu, aby nie podrażnić skóry.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07MZDTG76?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -445,6 +624,10 @@
       <div>
         <h3>Swihauk Self-Cleaning Slicker Brush</h3>
         <p>Zaokrąglone, bezpieczne włosie i zrzucanie sierści jednym przyciskiem, dla psów i kotów o długiej lub krótkiej sierści.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Zaokrąglone końcówki do codziennego rozczesywania i przycisk usuwania sierści.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Do codziennej pielęgnacji, nie zastąpi narzędzia do głębokiego podszerstka.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -459,6 +642,10 @@
       <div>
         <h3>EHEYCIGA Memory Foam Orthopedic Dog Bed (44&quot;×32&quot;, Grey)</h3>
         <p>Pianka memory z wałkiem w kształcie litery L, miękką flanelową powierzchnią, antypoślizgowym spodem i zdejmowanym, nadającym się do prania pokrowcem. Oferta przeznacza go dla psów do 100 funtów (ok. 45 kg).</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Pianka memory, podparcie w kształcie L, antypoślizgowy spód i zdejmowany pokrowiec.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Wymiary 44×32 cale — warto zmierzyć miejsce na podłodze przed zakupem.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BZYG5R7W?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -473,6 +660,10 @@
         <h3>Chuckit! Ultra Ball, Large 3-inch (single)</h3>
         <p>Gruby gumowy rdzeń z fakturowaną powierzchnią, stworzony do odbijania się i pływania. Oferta określa rozmiar Large dla ras o wadze 60–100 funtów (ok. 27–45 kg) i podaje, że piłka pasuje do dużych wyrzutni Chuckit!.</p>
         <p class="pick-note">Nie jest przeznaczona do gryzienia.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Sprężysta guma, która unosi się na wodzie i pasuje do dużych wyrzutni Chuckit!.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Do aportowania, nie jest przeznaczona do długiego gryzienia.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00280MUVM?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -487,6 +678,10 @@
         <h3>Benebone Wishbone Chew Toy, Real Bacon, Large</h3>
         <p>Wytrzymały nylonowy gryzak dla psów, które mocno gryzą, wygięty tak, by pies mógł trzymać go łapami, o smaku prawdziwego bekonu, wyprodukowany w USA.</p>
         <p class="pick-note">Nadzoruj psa i wymień gryzak, gdy pokaże wyraźne zużycie.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Zakrzywiony kształt ułatwia trzymanie łapami; wytrzymały nylon dla mocnych gryzaczy.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Zawsze nadzoruj gryzienie i wymień zabawkę przy wyraźnym zużyciu.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B014JY9E9U?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -497,6 +692,10 @@
         <h3>KONG Classic Stuffable Dog Toy (Large)</h3>
         <p>Pusta w środku zabawka z naturalnej gumy, którą można wypełnić, o nieprzewidywalnym odbiciu do aportowania. Podana dla psów gryzących z przeciętną siłą.</p>
         <p class="pick-note">Sprawdź tabelę rozmiarów KONG; większe dorosłe psy mogą potrzebować rozmiaru wyżej.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Można napełnić smakołykami; nieprzewidywalny kozioł podczas zabawy.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Dla psów o średniej sile gryzienia; większe dorosłe psy mogą potrzebować większego rozmiaru.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0002AR0I8?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -511,6 +710,10 @@
       <div>
         <h3>Earth Rated Dog Wipes for Paws &amp; Butt (Unscented, 100 ct)</h3>
         <p>Grube, fakturowane chusteczki bez zapachu z aloesem, masłem shea i sodą oczyszczoną, na tyle łagodne, by stosować je codziennie.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Grube, bezzapachowe chusteczki z aloesem i masłem shea do codziennego przecierania łap.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Świetne na kurz i lekkie zabrudzenia; grube błoto nadal wymaga spłukania wodą.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07NHL31CC?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -520,6 +723,10 @@
       <div>
         <h3>Comotech 7-in-1 Portable Dog Paw Cleaner (Large)</h3>
         <p>Silikonowy kubek do mycia łap o szerokości 2,5–3,5 cala (ok. 6–9 cm), w zestawie ze szczotką do kąpieli, dwiema szczoteczkami do zębów i trzema chłonnymi ręcznikami.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Silikonowy kubek do mycia łap 2,5–3,5 cala w zestawie ze szczotką i chłonnymi ręcznikami.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Zmierz szerokość łapy, aby rozmiar Large dobrze pasował.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BXM42F9S?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -534,6 +741,10 @@
       <div>
         <h3>MidWest iCrate 42-Inch Double Door Folding Crate</h3>
         <p>Dla psów o wadze 71–90 funtów (ok. 32–41 kg); w ofercie wprost wymieniono golden retrievery. W zestawie przegroda, szczelna taca, gumowe nóżki i uchwyt do noszenia; składa się na płasko bez narzędzi.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Klatka 42 cale z dwojgiem drzwi, przegrodą na czas wzrostu, tacą i składaniem bez narzędzi.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Dla psów 71–90 funtów; sprawdź wymiary w przypadku wyjątkowo wysokich osobników.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00C3OLSJI?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -544,6 +755,10 @@
         <h3>Active Pets XL Waterproof Hammock Car Seat Cover</h3>
         <p>Czterowarstwowy pokrowiec z tkaniny Oxford 600D, który zmienia się w hamak, pokrowiec na kanapę lub wykładzinę bagażnika. Stworzony do SUV-ów, pickupów i dużych sedanów, nadaje się do prania w pralce.</p>
         <p class="pick-note">To ochrona siedzenia, a nie zabezpieczenie psa. Stosuj się do wskazówek producenta dotyczących zabezpieczania psa podczas jazdy.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> 4-warstwowy wodoodporny Oxford 600D (hamak, mata na kanapę lub bagażnik); można prać w pralce.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Chroni tapicerkę, ale nie jest pasem bezpieczeństwa — użyj właściwych szelek lub transportera.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B083C3FKH1?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -557,6 +772,10 @@
       <div>
         <h3>Jasonwell Foldable Dog Pool (63&quot;)</h3>
         <p>Składany brodzik z twardego plastiku ze złączem do węża, ułatwiającym spuszczanie wody. Składa się na płasko do przechowywania.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Składany basen 63 cale ze sztywnego tworzywa z korkiem spustowym; zajmuje mało miejsca po złożeniu.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Wymaga równego podłoża bez ostrych kamyków, aby nie uszkodzić dna.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BVVP2MP4?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -643,6 +862,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-22" hidden>2026-12-22</time>
+  <time datetime="2026-12-23" hidden>2026-12-23</time>
 </body>
 </html>

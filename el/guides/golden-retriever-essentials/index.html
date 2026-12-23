@@ -363,6 +363,97 @@
     .guide-card p { margin: 0; color: var(--muted); }
     .guide-card .more { display: inline-block; margin-top: .8rem; font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 650; color: var(--accent); }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Τα απαραίτητα για Golden Retriever: εξοπλισμός για τριχόπτωση, φέρσιμο, λάσπη και όχι μόνο", "description": "Πρακτικός οδηγός εξοπλισμού για Golden Retriever: βούρτσισμα τριχόπτωσης, κρεβάτια, παιχνίδια φέρσιμου, καθαρισμός πατούσων και αυτοκίνητο.", "image": ["https://limavibe.com/guides/golden-retriever-essentials/img/og.svg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/el/guides/golden-retriever-essentials/"}, "inLanguage": "el"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Πόσο συχνά πρέπει να βουρτσίζω ένα Golden Retriever;", "acceptedAnswer": {"@type": "Answer", "text": "Πολλοί ιδιοκτήτες βουρτσίζουν μερικές φορές την εβδομάδα και συχνότερα στις εποχικές περιόδους τριχόπτωσης. Οι σύντομες, ήρεμες συνεδρίες λειτουργούν καλύτερα από μία μεγάλη. Αν δείτε φαλακρά σημεία, ερυθρότητα ή ξαφνική αλλαγή στο τρίχωμα, ρωτήστε τον κτηνίατρό σας."}}, {"@type": "Question", "name": "Τι μέγεθος κρεβατιού χρειάζεται ένα Golden Retriever;", "acceptedAnswer": {"@type": "Answer", "text": "Επιλέξτε με βάση το μήκος του σκύλου σας όταν απλώνεται, συν λίγο επιπλέον χώρο, και ελέγξτε τις οδηγίες βάρους στην καταχώριση. Οι ενήλικες Golden ζυγίζουν συχνά περίπου 55 έως 75 λίβρες (περίπου 25–34 kg), οπότε τα μεγάλα ή τα εξτρα μεγάλα κρεβάτια είναι το σύνηθες."}}, {"@type": "Question", "name": "Τι είδους παιχνίδια αρέσουν στα Golden Retriever;", "acceptedAnswer": {"@type": "Answer", "text": "Οι περισσότεροι λατρεύουν το φέρσιμο, γι' αυτό οι μπάλες και τα παιχνίδια που επιπλέουν είναι δημοφιλή. Πολλοί απολαμβάνουν επίσης παιχνίδια που γεμίζουν και γερά παιχνίδια μάσησης. Ταιριάξτε το μέγεθος στον σκύλο σας και επιβλέπετε τα νέα παιχνίδια."}}, {"@type": "Question", "name": "Χρειάζεται κλουβί ένα Golden Retriever;", "acceptedAnswer": {"@type": "Answer", "text": "Το κλουβί είναι προαιρετικό, αλλά πολλοί ιδιοκτήτες το χρησιμοποιούν για την εκπαίδευση στην καθαριότητα, για ταξίδια και ως ήσυχο μέρος ξεκούρασης. Ο σκύλος σας πρέπει να μπορεί να σταθεί, να γυρίσει και να ξαπλώσει αναπαυτικά. Εισαγάγετέ το σταδιακά και μην το χρησιμοποιείτε ποτέ ως τιμωρία."}}, {"@type": "Question", "name": "Το κάλυμμα καθίσματος είναι το ίδιο με τη ζώνη ασφαλείας σκύλου;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Το κάλυμμα καθίσματος προστατεύει την ταπετσαρία. Ελέγξτε τις οδηγίες του κατασκευαστή για την ασφάλιση του σκύλου όσο το αυτοκίνητο κινείται και ρωτήστε τον κτηνίατρο ή τον κατασκευαστή αν έχετε αμφιβολίες."}}, {"@type": "Question", "name": "Είναι οι σύνδεσμοι προϊόντων σύνδεσμοι συνεργάτη;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι. Ως συνεργάτες της Amazon (Amazon Associates) κερδίζουμε από πωλήσεις που πληρούν τις προϋποθέσεις, χωρίς επιπλέον κόστος για εσάς. Περιγράφουμε μόνο όσα αναφέρει η καταχώριση."}}]}</script>
@@ -400,7 +491,7 @@
       <p class="kicker">Οδηγός ράτσας</p>
       <h1>Τα απαραίτητα για Golden Retriever</h1>
       <p class="lede">Τα Golden είναι μεγάλα, φιλικά, χνουδωτά και πιο ευτυχισμένα όταν έχουν κάτι να κουβαλήσουν, να μασήσουν ή να πλατσουρίσουν. Να ο εξοπλισμός που ταιριάζει στον πραγματικό τρόπο ζωής της ράτσας, ενότητα προς ενότητα.</p>
-      <p class="byline">Από το LimaVibe · Ενημερώθηκε 22 Δεκεμβρίου 2026 · 7 λεπτά ανάγνωσης</p>
+      <p class="byline">Από το LimaVibe · Ενημερώθηκε 23 Δεκεμβρίου 2026 · 7 λεπτά ανάγνωσης</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/golden-retriever-essentials/img/hero.svg" alt="Ένα χαρούμενο golden retriever ξαπλωμένο σε ηλιόλουστο γκαζόν σε φθινοπωρινό κήπο, δίπλα σε μια πορτοκαλί λαστιχένια μπάλα." width="1280" height="720" style="object-position: 50% 55%">
@@ -410,6 +501,90 @@
         <p class="main">Ως συνεργάτης της Amazon (Amazon Associate) κερδίζω από πωλήσεις που πληρούν τις προϋποθέσεις.</p>
         <p class="sub">Οι σύνδεσμοι προϊόντων σε αυτή τη σελίδα είναι σύνδεσμοι συνεργάτη (affiliate, #ad). Ενδέχεται να κερδίσουμε προμήθεια αν αγοράσετε μέσω αυτών, χωρίς επιπλέον κόστος για εσάς. Οι λεπτομέρειες των προϊόντων προέρχονται από τις καταχωρίσεις της Amazon και δεν επινοούμε κριτικές, βαθμολογίες ή τιμές. Οι γενικές συμβουλές φροντίδας δεν αποτελούν κτηνιατρική συμβουλή· ρωτήστε τον κτηνίατρό σας για την υγεία του κατοικιδίου σας. Πρωτότυπη διατύπωση της δήλωσης: «As an Amazon Associate I earn from qualifying purchases.» Οι σελίδες της Amazon είναι στα αγγλικά και οδηγούν στο αμερικανικό κατάστημα (amazon.com).</p>
       </aside>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Οι 3 Κορυφαίες Επιλογές με μια Ματιά</h2>
+      <p class="tpk-sub">Βιάζεστε; Ξεκινήστε με τα τρία βασικά είδη πριν διαβάσετε την αναλυτική παρουσίαση παρακάτω.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Καλύτερη Συνολική Επιλογή</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B07MZDTG76.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>FURminator Undercoat deShedding Tool for Large Dogs with Long Hair</h3>
+          </div>
+          <p class="tpk-why">Ανοξείδωτη λεπίδα για το υπόστρωμα σε μεγαλόσωμους μακρύτριχους σκύλους άνω των 50 lb, με κουμπί καθαρισμού τριχών.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B07MZDTG76?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a>
+            <a class="tpk-jump" href="#p-B07MZDTG76">Δείτε λεπτομέρειες</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Καλύτερο Καθημερινό</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B0BZYG5R7W.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>EHEYCIGA Memory Foam Orthopedic Dog Bed (44&quot;×32&quot;, Grey)</h3>
+          </div>
+          <p class="tpk-why">Ορθοπεδικό κρεβάτι memory foam 44×32 ιντσών με μαξιλάρι σχήματος L, αντιολισθητική βάση και πλενόμενο κάλυμμα.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B0BZYG5R7W?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a>
+            <a class="tpk-jump" href="#p-B0BZYG5R7W">Δείτε λεπτομέρειες</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Καλύτερο για Απασχόληση</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B0002AR0I8.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>KONG Classic Stuffable Dog Toy (Large)</h3>
+          </div>
+          <p class="tpk-why">Κοίλο παιχνίδι από φυσικό καουτσούκ που γεμίζει με λιχουδιές ή αναπηδά απρόβλεπτα στο παιχνίδι.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B0002AR0I8?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a>
+            <a class="tpk-jump" href="#p-B0002AR0I8">Δείτε λεπτομέρειες</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Γρήγορος Πίνακας Σύγκρισης</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Προϊόν</th><th>Ιδανικό για</th><th>Μέγεθος / Στάδιο</th><th>Βασικό Χαρακτηριστικό</th><th>Ενέργεια</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">FURminator Undercoat deShedding Tool for Large Dogs with Long Hair</span></td>
+              <td>Μαδημένη γούνα</td><td>Μεγάλοι σκύλοι (50+ lb)</td><td>Ανοξείδωτη λεπίδα + κουμπί FURejector</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B07MZDTG76?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B07MZDTG76">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">EHEYCIGA Memory Foam Orthopedic Dog Bed (44&quot;×32&quot;, Grey)</span></td>
+              <td>Άνετος ύπνος &amp; στήριξη</td><td>Σκύλοι έως 100 lb</td><td>Memory foam + πλενόμενο κάλυμμα</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B0BZYG5R7W?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B0BZYG5R7W">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">KONG Classic Stuffable Dog Toy (Large)</span></td>
+              <td>Γέμισμα &amp; παιχνίδι</td><td>Μεγάλοι σκύλοι (μέτριο μάσημα)</td><td>Κοίλο φυσικό καουτσούκ</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B0002AR0I8?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B0002AR0I8">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">MidWest iCrate 42-Inch Double Door Folding Crate</span></td>
+              <td>Εκπαίδευση &amp; μεταφορά</td><td>Κουτάβι έως ενήλικος (71–90 lb)</td><td>42″ διπλή πόρτα + διαχωριστικό</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00C3OLSJI?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B00C3OLSJI">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Active Pets XL Waterproof Hammock Car Seat Cover</span></td>
+              <td>Καθαρές διαδρομές με αυτοκίνητο</td><td>SUV, αγροτικά &amp; μεγάλα sedan</td><td>Αδιάβροχο 4 στρώσεων 600D Oxford</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B083C3FKH1?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B083C3FKH1">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Earth Rated Dog Wipes for Paws &amp; Butt (Unscented, 100 ct)</span></td>
+              <td>Γρήγορος καθαρισμός μετά τη βόλτα</td><td>Όλες οι ηλικίες, καθημερινή χρήση</td><td>Άοσμα, ανάγλυφα, 100 τεμ.</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B07NHL31CC?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B07NHL31CC">Δείτε λεπτομέρειες</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Σύνδεσμοι συνεργάτη (#ad): ανοίγουν στο Amazon US χωρίς επιπλέον κόστος για εσάς. Τα στοιχεία προέρχονται από τις καταχωρίσεις προϊόντων· δεν αναφέρονται τιμές.</p>
+    </section>
       <p>Ένα Golden Retriever είναι πολύ σκύλος με τον καλύτερο τρόπο: πυκνό διπλό τρίχωμα, σώμα που χρειάζεται σωστό κρεβάτι, μύτη που λατρεύει το φέρσιμο και ισχυρή έλξη προς το νερό και τη λάσπη. Οι περισσότεροι ενήλικες ζυγίζουν περίπου 55 έως 75 λίβρες (περίπου 25–34 kg), οπότε το μέγεθος μετράει σχεδόν σε κάθε προϊόν που αγοράζετε.</p>
       <p>Ο οδηγός είναι οργανωμένος ανά ανάγκη και όχι ανά μάρκα. Διαλέξτε τις ενότητες που ταιριάζουν στη δική σας εβδομάδα. Αν διορθώσετε πρώτα μόνο δύο πράγματα, κάντε τα μια καλή βούρτσα για την περίοδο της τριχόπτωσης και ένα κρεβάτι που είναι πράγματι αρκετά μεγάλο.</p>
       <p>Επιλέγουμε προϊόντα διαβάζοντας τις καταχωρίσεις της Amazon και περιγράφουμε μόνο όσα αναφέρει η κάθε καταχώριση. Δεν έχουμε δοκιμάσει εμείς κάθε προϊόν, γι&#x27; αυτό δείτε τον οδηγό ως σύντομη λίστα για σύγκριση και όχι ως υπόσχεση.</p>
@@ -436,6 +611,10 @@
       <div>
         <h3>FURminator Undercoat deShedding Tool for Large Dogs with Long Hair</h3>
         <p>Φτιαγμένο για σκύλους άνω των 50 λιβρών (περίπου 23 kg). Μια άκρη από ανοξείδωτο ατσάλι φτάνει μέσα από το εξωτερικό τρίχωμα και αφαιρεί το χαλαρό υπόστρωμα όταν χρησιμοποιείται σύμφωνα με τις οδηγίες, ενώ ένα κουμπί FURejector απελευθερώνει τις τρίχες.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Απομακρύνει το χαλαρό υπόστρωμα όταν χρησιμοποιείται σωστά· καθαρίζει με ένα κουμπί.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Χρησιμοποιήστε το απαλά 1–2 φορές την εβδομάδα για να μην ερεθιστεί το δέρμα.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07MZDTG76?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -445,6 +624,10 @@
       <div>
         <h3>Swihauk Self-Cleaning Slicker Brush</h3>
         <p>Προστατευτικές τρίχες με στρογγυλεμένες άκρες και απελευθέρωση των τριχών με ένα κουμπί, για σκύλους και γάτες με μακρύ ή κοντό τρίχωμα.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Στρογγυλεμένα δοντάκια για καθημερινό ξεμπέρδεμα και κουμπί απομάκρυνσης τριχών.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Κατάλληλη για καθημερινό βούρτσισμα, όχι για βαθύ αφαίρεση εποχικού υποστρώματος.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -459,6 +642,10 @@
       <div>
         <h3>EHEYCIGA Memory Foam Orthopedic Dog Bed (44&quot;×32&quot;, Grey)</h3>
         <p>Αφρός μνήμης με στήριγμα σχήματος L, απαλή επιφάνεια από φανέλα, αντιολισθητική βάση και αφαιρούμενο, πλενόμενο κάλυμμα. Η καταχώριση το προορίζει για σκύλους έως 100 lbs (περίπου 45 kg).</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Στήριξη memory foam, μαξιλάρι σχήματος L, αντιολισθητική βάση και πλενόμενο κάλυμμα.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Διαστάσεις 44×32 ίντσες — μετρήστε τον διαθέσιμο χώρο πριν το τοποθετήσετε.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BZYG5R7W?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -473,6 +660,10 @@
         <h3>Chuckit! Ultra Ball, Large 3-inch (single)</h3>
         <p>Παχύς πυρήνας από καουτσούκ με ανάγλυφη επιφάνεια, φτιαγμένος για να αναπηδά και να επιπλέει. Η καταχώριση το χαρακτηρίζει Large για ράτσες βάρους 60–100 lbs (περίπου 27–45 kg) και αναφέρει ότι ταιριάζει με μεγάλους εκτοξευτές Chuckit!.</p>
         <p class="pick-note">Δεν προορίζεται ως παιχνίδι μάσησης.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Ανθεκτικό καουτσούκ που αναπηδά, επιπλέει στο νερό και ταιριάζει σε μεγάλους εκτοξευτές.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Φτιαγμένη για fetch, όχι για ανεξέλεγκτο μάσημα.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00280MUVM?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -487,6 +678,10 @@
         <h3>Benebone Wishbone Chew Toy, Real Bacon, Large</h3>
         <p>Ανθεκτικό νάιλον παιχνίδι μάσησης για σκύλους που μασούν δυνατά, καμπυλωτό ώστε να το πιάνουν με τα πόδια τους, με γεύση πραγματικό μπέικον και κατασκευασμένο στις ΗΠΑ.</p>
         <p class="pick-note">Επιβλέπετε και αντικαταστήστε το όταν παρουσιάσει σημαντική φθορά.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Καμπυλωτό σχήμα που κρατιέται εύκολα με τις πατούσες· ανθεκτικό νάιλον για έντονο μάσημα.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Πάντα με επίβλεψη και αντικατάσταση μόλις εμφανίσει έντονη φθορά.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B014JY9E9U?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -497,6 +692,10 @@
         <h3>KONG Classic Stuffable Dog Toy (Large)</h3>
         <p>Κούφιο φυσικό καουτσούκ που μπορείτε να γεμίσετε, με απρόβλεπτη αναπήδηση για φέρσιμο. Αναφέρεται για σκύλους με μέτρια ένταση μάσησης.</p>
         <p class="pick-note">Ελέγξτε τον πίνακα μεγεθών της KONG· οι μεγαλύτεροι ενήλικες μπορεί να χρειάζονται ένα μέγεθος πάνω.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Γεμίζει εύκολα για ήρεμη απασχόληση και αναπηδά απρόβλεπτα στο παιχνίδι.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Για μέτριο μάσημα· οι πιο μεγαλόσωμοι ενήλικοι σκύλοι ίσως χρειαστούν μεγαλύτερο μέγεθος.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0002AR0I8?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -511,6 +710,10 @@
       <div>
         <h3>Earth Rated Dog Wipes for Paws &amp; Butt (Unscented, 100 ct)</h3>
         <p>Χοντρά, ανάγλυφα μαντηλάκια χωρίς άρωμα με αλόη, βούτυρο καριτέ και μαγειρική σόδα, φτιαγμένα ώστε να είναι αρκετά απαλά για καθημερινή χρήση.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Χοντρά, άοσμα μαντηλάκια με αλόη και βούτυρο καριτέ για καθημερινό καθάρισμα πατουσών.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Ιδανικά για ελαφριά βρωμιά· για πολλή λάσπη χρειάζεται ξέπλυμα με νερό.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07NHL31CC?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -520,6 +723,10 @@
       <div>
         <h3>Comotech 7-in-1 Portable Dog Paw Cleaner (Large)</h3>
         <p>Ένα σιλικονούχο ποτήρι πλύσης για πατούσες πλάτους 2,5–3,5 ιντσών (περίπου 6–9 εκ.), συσκευασμένο με βούρτσα μπάνιου, δύο οδοντόβουρτσες και τρεις απορροφητικές πετσέτες.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Κύπελλο σιλικόνης για πατούσες 2,5–3,5 ιντσών, μαζί με βούρτσα και απορροφητικές πετσέτες.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Μετρήστε το πλάτος της πατούσας ώστε το μέγεθος Large να εφαρμόζει άνετα.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BXM42F9S?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -534,6 +741,10 @@
       <div>
         <h3>MidWest iCrate 42-Inch Double Door Folding Crate</h3>
         <p>Για σκύλους 71–90 lbs (περίπου 32–41 kg), με αναφορά στα Golden Retriever στην καταχώριση. Περιλαμβάνει διαχωριστικό, λεκάνη που δεν στάζει, λαστιχένια πόδια και χερούλι μεταφοράς, και διπλώνει επίπεδο χωρίς εργαλεία.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Κλουβί 42″ με διπλή πόρτα, διαχωριστικό ανάπτυξης, αδιάβροχο δίσκο και εύκολο δίπλωμα.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Για σκύλους 71–90 lb· ελέγξτε τις διαστάσεις για πολύ μεγαλόσωμους ενήλικους σκύλους.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00C3OLSJI?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -544,6 +755,10 @@
         <h3>Active Pets XL Waterproof Hammock Car Seat Cover</h3>
         <p>Κάλυμμα τεσσάρων στρωμάτων με ύφασμα Oxford 600D που μετατρέπεται σε αιώρα, κάλυμμα πάγκου ή επένδυση χώρου αποσκευών. Φτιάχτηκε για SUV, φορτηγά και μεγάλα σεντάν και πλένεται στο πλυντήριο.</p>
         <p class="pick-note">Προστατεύει το κάθισμα, δεν είναι σύστημα συγκράτησης. Ακολουθήστε τις οδηγίες του κατασκευαστή για την ασφάλιση του σκύλου κατά την οδήγηση.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Αδιάβροχο 4 στρώσεων 600D Oxford (αιώρα, κάλυμμα καθίσματος ή πορτμπαγκάζ)· πλένεται στο πλυντήριο.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Προστατεύει τα καθίσματα, δεν αντικαθιστά ζώνη ασφαλείας ή κλουβί μεταφοράς.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B083C3FKH1?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -557,6 +772,10 @@
       <div>
         <h3>Jasonwell Foldable Dog Pool (63&quot;)</h3>
         <p>Πτυσσόμενη πισίνα από σκληρό πλαστικό με σύνδεσμο λάστιχου για αποστράγγιση. Διπλώνει επίπεδη για αποθήκευση.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Πτυσσόμενη πισίνα 63″ από σκληρό πλαστικό με βαλβίδα αποστράγγισης· διπλώνει εύκολα.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Τοποθετήστε την σε επίπεδο σημείο χωρίς πετραδάκια για προστασία της επιφάνειας.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BVVP2MP4?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -643,6 +862,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-22" hidden>2026-12-22</time>
+  <time datetime="2026-12-23" hidden>2026-12-23</time>
 </body>
 </html>
