@@ -383,6 +383,17 @@
       display: flex;
       flex-direction: column;
     }
+    .dest-card-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 14px;
+      margin: 0 0 .9rem;
+      background: #e8dfd2;
+      box-shadow: 0 6px 18px rgba(28,25,21,.08);
+    }
     .dest-card h2 {
       font-size: 1.65rem;
       margin: 0 0 .45rem;
@@ -438,6 +449,7 @@
       background: var(--forest); color: var(--paper); border-radius: 18px; padding: 1.4rem 1.6rem;
     }
     .tools-banner-art { flex: 0 0 auto; width: 150px; height: auto; }
+    .tools-banner-photo { flex: 0 0 auto; width: 220px; height: 124px; object-fit: cover; border-radius: 12px; box-shadow: 0 8px 22px rgba(0,0,0,.28); border: 1px solid rgba(246,241,232,.18); }
     .tools-banner-text { flex: 1 1 18rem; min-width: 0; }
     .tools-banner .kicker { color: rgba(246,241,232,.75); margin: 0 0 .25rem; }
     .tools-banner h2 { margin: 0 0 .4rem; font-size: clamp(1.35rem, 3vw, 1.7rem); color: var(--paper); }
@@ -447,6 +459,7 @@
     @media (max-width: 640px) {
       .tools-banner-inner { padding: 1.15rem 1.15rem 1.3rem; gap: 1rem; }
       .tools-banner-art { width: 110px; }
+      .tools-banner-photo { width: 100%; height: auto; aspect-ratio: 16 / 9; }
     }
 
   </style>
@@ -502,16 +515,19 @@
       <div class="wrap">
         <div class="triple">
           <article class="dest-card">
+            <img class="dest-card-img" src="../img/card-shop.svg" alt="Иллюстрации питомцев и керамическая кружка на солнечном столе" width="800" height="450" loading="lazy" decoding="async">
             <h2>Магазин</h2>
             <p>Цифровые планеры и дневники. Смотрите и покупайте шаблоны на Ko-fi.</p>
             <a class="btn" href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Перейти в магазин Ko-fi</a>
           </article>
           <article class="dest-card">
+            <img class="dest-card-img" src="../img/card-picks.svg" alt="Золотистый ретривер и кот рядом с подобранными товарами для питомцев" width="800" height="450" loading="lazy" decoding="async">
             <h2>Sky &amp; Mocha Picks</h2>
             <p>Тщательно отобранная подборка практичных товаров для собак и кошек: ссылки на Amazon с нашей партнёрской меткой и понятное раскрытие партнёрских отношений.</p>
             <a class="btn" href="picks/">Открыть страницу подборок</a>
           </article>
           <article class="dest-card">
+            <img class="dest-card-img" src="../img/card-freebies.svg" alt="Утренний кофе и чек-лист ухода за питомцем на деревянном столе" width="800" height="450" loading="lazy" decoding="async">
             <h2>Бесплатный гид</h2>
             <p>Те же находки в бесплатном гиде на Buy Me a Coffee, который можно сохранить и переслать.</p>
             <a class="btn" href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Получить бесплатный гид</a>
@@ -609,7 +625,7 @@
     <section class="tools-banner" aria-labelledby="tools-banner-h">
       <div class="wrap">
         <div class="tools-banner-inner">
-          <svg class="tools-banner-art" viewBox="0 0 220 120" width="220" height="120" aria-hidden="true" focusable="false"><g stroke="#f6f1e8" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"><path d="M24 44v50M54 30v54M84 52v40M114 36v46M144 20v50M174 28v38"/></g><g fill="#f6f1e8" fill-opacity=".85"><rect x="17" y="58" width="14" height="28" rx="2"/><rect x="77" y="62" width="14" height="22" rx="2"/><rect x="137" y="30" width="14" height="30" rx="2"/></g><g fill="#8b3d24"><rect x="47" y="42" width="14" height="30" rx="2"/><rect x="107" y="46" width="14" height="26" rx="2"/><rect x="167" y="38" width="14" height="20" rx="2"/></g><circle cx="196" cy="88" r="18" fill="#c9a24a"/><circle cx="178" cy="98" r="14" fill="#c3c7c2" fill-opacity=".95"/></svg>
+          <img class="tools-banner-photo" src="../trading-tools/img/hero.svg" alt="Рабочее место трейдера в тёмной теме с двумя мониторами графиков на закате" width="240" height="135" loading="lazy" decoding="async">
           <div class="tools-banner-text">
             <p class="kicker">Также от LimaVibe</p>
             <h2 id="tools-banner-h">Торговые инструменты для MetaTrader 5</h2>
