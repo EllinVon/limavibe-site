@@ -380,6 +380,13 @@
     .nav-links .lang-switch ul a { color: #F5F1E8; }
     .nav-links .lang-switch ul a:hover { background: #212633; color: #C9A96E; }
     .nav-links .lang-switch ul a[aria-current="true"] { color: #C9A96E; }
+    .archive li.is-hidden { display: none; }
+    .archive-pager { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 18px; flex-wrap: wrap; }
+    .archive-pager[hidden] { display: none; }
+    .pager-btn { background: #171A23; color: #C9A96E; border: 1px solid rgba(201,169,110,0.45); border-radius: 999px; padding: 9px 18px; font: inherit; font-weight: 600; cursor: pointer; transition: background .2s, color .2s; }
+    .pager-btn:hover:not(:disabled), .pager-btn:focus-visible { background: #C9A96E; color: #11100E; }
+    .pager-btn:disabled { opacity: 0.38; cursor: not-allowed; }
+    .pager-status { color: #F5F1E8; font-size: 0.95rem; }
     .btn { background: #C9A96E; color: #11100E; font-weight: 600; }
     .btn:hover { background: #DFC693; color: #11100E; box-shadow: 0 8px 24px rgba(201,169,110,.22); }
     .page-head { padding: clamp(2rem, 4.5vw, 3.2rem) 0 0; }
@@ -720,6 +727,31 @@
         <li><a href="./2026-12-03/"><span class="archive-date">czwartek, 3 grudnia 2026 · czas cypryjski</span><span class="archive-title">Blask latarni i zimowe gwiazdy</span></a></li>
         <li><a href="./2026-12-02/"><span class="archive-date">środa, 2 grudnia 2026 · czas cypryjski</span><span class="archive-title">Światło gwiazd i miękkie koce</span></a></li>
       </ul>
+      <nav class="archive-pager" aria-label="Strony" data-per-page="6" data-fmt="Strona {x} z {y}" hidden>
+        <button type="button" class="pager-btn" data-dir="-1" disabled>← Poprzednie</button>
+        <span class="pager-status" aria-live="polite">Strona 1 z 4</span>
+        <button type="button" class="pager-btn" data-dir="1">Następne →</button>
+      </nav>
+      <script>
+      (function(){
+        var nav=document.currentScript.previousElementSibling;
+        var sec=nav.closest('.archive'); var items=sec.querySelectorAll('ul > li');
+        var per=+nav.dataset.perPage, pages=Math.ceil(items.length/per), cur=1;
+        var btns=nav.querySelectorAll('.pager-btn'), st=nav.querySelector('.pager-status');
+        var head=sec.querySelector('h2');
+        function show(n, scroll){
+          cur=Math.min(Math.max(1,n),pages);
+          for(var i=0;i<items.length;i++)items[i].classList.toggle('is-hidden', Math.floor(i/per)+1!==cur);
+          btns[0].disabled=cur===1; btns[1].disabled=cur===pages;
+          st.textContent=nav.dataset.fmt.replace('{x}',cur).replace('{y}',pages);
+          if(scroll&&head.getBoundingClientRect().top<0)head.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+        if(pages>1){nav.hidden=false;
+          btns[0].addEventListener('click',function(){show(cur-1,true);});
+          btns[1].addEventListener('click',function(){show(cur+1,true);});
+          show(1,false);}
+      })();
+      </script>
     </section>
 
 
