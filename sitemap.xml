@@ -1584,4 +1584,48 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://limavibe.com/travel/paris/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/paris/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/travel/paris/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/paris/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/travel/paris/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/paris/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/travel/paris/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/paris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/paris/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
