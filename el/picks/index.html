@@ -36,7 +36,10 @@
   <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/picks/">
   <link rel="alternate" hreflang="x-default" href="https://limavibe.com/picks/">
   <meta name="robots" content="index,follow">
-  <meta name="theme-color" content="#2c4a3e">
+  <meta name="theme-color" content="#151412">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap">
   <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
   <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
   <meta property="og:type" content="website">
@@ -93,60 +96,74 @@
   <style>
 
     :root {
-      --paper: #f6f1e8;
-      --ink: #1c1915;
-      --muted: #5c564c;
-      --card: #fffdf8;
-      --line: #e4d8c8;
-      --accent: #8b3d24;
-      --accent-hover: #6f2f1b;
-      --forest: #2c4a3e;
-      --forest-hover: #1f362e;
-      --disclose: #efe6d6;
-      --focus: #2c4a3e;
+      --paper: #FAF8F4;
+      --ink: #151412;
+      --muted: #59544C;
+      --card: #FFFFFF;
+      --line: rgba(182, 145, 84, 0.24);
+      --line-strong: rgba(182, 145, 84, 0.48);
+      --gold: #B69154;
+      --gold-text: #8C6A32;
+      --accent: #8C6A32;
+      --accent-hover: #705222;
+      --forest: #151412;
+      --forest-hover: #2C2924;
+      --disclose: #F3EFE6;
+      --focus: #B69154;
+      --font-display: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --shadow-card: 0 12px 36px rgba(20, 18, 15, 0.05);
+      --shadow-hover: 0 18px 44px rgba(20, 18, 15, 0.09);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
     body {
       margin: 0;
       background: var(--paper);
       color: var(--ink);
-      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
-      font-size: 1.0625rem;
-      line-height: 1.55;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
-    a { color: var(--forest); }
-    a:hover { color: var(--accent); }
+    a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--line-strong); transition: color .2s ease, border-color .2s ease; }
+    a:hover { color: var(--gold-text); }
     a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
-      outline: 3px solid var(--focus);
+      outline: 2px solid var(--focus);
       outline-offset: 3px;
     }
     .skip {
       position: absolute;
       left: -999px;
       top: 0;
-      background: #fff;
+      background: var(--card);
+      color: var(--ink);
       padding: .5rem .75rem;
     }
-    .skip:focus { left: 1rem; top: 1rem; z-index: 20; }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 50; }
     .wrap {
-      width: min(70rem, calc(100% - 2.5rem));
+      width: min(72rem, calc(100% - 2.5rem));
       margin: 0 auto;
     }
     .kicker {
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      font-size: .75rem;
+      font-family: var(--font-sans);
+      font-size: .72rem;
+      font-weight: 600;
       letter-spacing: .16em;
       text-transform: uppercase;
-      color: var(--muted);
-      margin: 0 0 .5rem;
+      color: var(--gold-text);
+      margin: 0 0 .55rem;
     }
     h1, h2, h3 {
-      font-weight: 700;
-      line-height: 1.15;
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.012em;
     }
     .topnav {
       display: flex;
@@ -154,61 +171,76 @@
       justify-content: space-between;
       gap: 1rem;
       flex-wrap: wrap;
-      padding: 1rem 0;
+      padding: .95rem 0;
     }
     .topnav .mark {
       display: inline-flex;
       align-items: center;
-      gap: .55rem;
-      font-size: 1.15rem;
-      letter-spacing: .02em;
+      gap: .6rem;
       text-decoration: none;
       color: inherit;
-      font-weight: 700;
     }
-    .logo-mark { height: 36px; width: 36px; flex: none; display: block; }
+    .topnav .wordmark {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .logo-mark { height: 34px; width: 34px; flex: none; display: block; }
     .logo-mark-sm { height: 22px; width: 22px; }
-    footer .foot-mark { display: inline-flex; align-items: center; gap: .4rem; vertical-align: middle; }
-    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 30px; width: 30px; } }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .45rem; vertical-align: middle; font-family: var(--font-display); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 28px; width: 28px; } .topnav .wordmark { font-size: 1.15rem; } }
     .nav-links {
       display: flex;
       flex-wrap: wrap;
-      gap: .15rem .35rem;
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      font-size: .78rem;
-      letter-spacing: .12em;
+      align-items: center;
+      gap: .15rem .3rem;
+      font-family: var(--font-sans);
+      font-size: .74rem;
+      font-weight: 500;
+      letter-spacing: .14em;
       text-transform: uppercase;
     }
     .nav-links a {
       text-decoration: none;
       color: inherit;
-      padding: .4rem .7rem;
+      padding: .42rem .72rem;
       border-radius: 999px;
+      transition: color .2s ease, background .2s ease, opacity .2s ease;
     }
-    .nav-links a:hover { color: inherit; opacity: .8; }
+    .nav-links a:hover { color: inherit; opacity: .82; }
     .nav-links a[aria-current="page"] {
       opacity: 1;
-      box-shadow: inset 0 -1px 0 currentColor;
+      box-shadow: inset 0 -1.5px 0 var(--gold);
     }
     .site-header {
-      background: var(--paper);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
     }
-    .site-header .topnav { padding: .85rem 0; }
-    .site-header .mark, .site-header .nav-links a { color: var(--forest); }
-    .site-header .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .site-header .topnav { padding: .82rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--ink); }
+    .site-header .nav-links a:hover { color: var(--gold-text); opacity: 1; }
     .disclose {
       background: var(--disclose);
-      border-left: 4px solid var(--forest);
-      padding: .85rem 1rem;
-      margin: 0 0 1.5rem;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: .9rem 1.15rem;
+      margin: 0 0 1.6rem;
     }
-    .disclose p { margin: 0; }
-    .disclose .main { font-weight: 650; color: var(--ink); }
-    .disclose .sub { margin-top: .35rem; font-size: .95rem; color: var(--muted); }
+    .disclose p { margin: 0; font-size: .92rem; }
+    .disclose .main { font-weight: 600; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .88rem; color: var(--muted); }
     .triple, .latest-grid, .catalog {
       display: grid;
-      gap: 1.25rem;
+      gap: 1.5rem;
       grid-template-columns: 1fr;
     }
     @media (min-width: 640px) {
@@ -220,10 +252,17 @@
     .card {
       background: var(--card);
       border: 1px solid var(--line);
-      border-radius: 16px;
+      border-radius: 14px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--line-strong);
     }
     .card-media img {
       display: block;
@@ -231,129 +270,137 @@
       height: auto;
       aspect-ratio: 2 / 3;
       object-fit: cover;
-      background: #e8dfd2;
+      background: #EAE4D9;
     }
     .card-body {
-      padding: 1rem 1.05rem 1.15rem;
+      padding: 1.15rem 1.25rem 1.3rem;
       display: flex;
       flex-direction: column;
       flex: 1;
     }
     .card-body h2, .card-body h3 {
-      font-size: 1.2rem;
-      line-height: 1.3;
+      font-size: 1.32rem;
+      line-height: 1.22;
       margin: 0 0 .5rem;
+      color: var(--ink);
     }
     .benefit, .card-body p.tease {
-      margin: 0 0 1rem;
+      margin: 0 0 1.05rem;
       color: var(--muted);
+      font-size: .94rem;
     }
     .card-body .btn { margin-top: auto; align-self: flex-start; }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 2.75rem;
-      padding: .7rem 1.15rem;
+      min-height: 2.7rem;
+      padding: .68rem 1.35rem;
       background: var(--forest);
-      color: #fff;
+      color: #FAF8F4;
       text-decoration: none;
       border-radius: 999px;
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      font-weight: 650;
-      font-size: 1rem;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
     }
-    .btn:hover { background: var(--forest-hover); color: #fff; }
-    .btn-accent { background: var(--accent); }
-    .btn-accent:hover { background: var(--accent-hover); color: #fff; }
+    .btn:hover { background: var(--forest-hover); color: #FFFFFF; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(20,18,15,.14); }
+    .btn-accent { background: var(--accent); color: #FFFFFF; }
+    .btn-accent:hover { background: var(--accent-hover); color: #FFFFFF; }
     .ad-note {
       margin: .55rem 0 0;
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      font-size: .8rem;
+      font-family: var(--font-sans);
+      font-size: .78rem;
       color: var(--muted);
     }
     footer {
       border-top: 1px solid var(--line);
-      padding: 1.5rem 0 2.25rem;
+      padding: 2.25rem 0 3rem;
       color: var(--muted);
-      font-size: .95rem;
-      margin-top: 2.5rem;
+      font-size: .9rem;
+      margin-top: clamp(3rem, 6vw, 4.5rem);
     }
-    footer p { margin: 0 0 .6rem; }
-    footer .fine { font-size: .9rem; max-width: 46rem; }
+    footer p { margin: 0 0 .65rem; }
+    footer .fine { font-size: .84rem; max-width: 48rem; line-height: 1.6; }
     [hidden] { display: none !important; }
     .lang-switch { position: relative; display: inline-block; }
     .lang-switch summary {
-      list-style: none; cursor: pointer; padding: .4rem .7rem; border-radius: 999px;
-      border: 1px solid currentColor; line-height: 1.2; display: inline-flex; align-items: center; gap: .35rem;
+      list-style: none; cursor: pointer; padding: .38rem .72rem; border-radius: 999px;
+      border: 1px solid var(--line-strong); line-height: 1.2; display: inline-flex; align-items: center; gap: .38rem;
+      transition: border-color .2s ease;
     }
+    .lang-switch summary:hover { border-color: var(--gold); }
     .lang-switch summary::-webkit-details-marker { display: none; }
     .lang-switch summary::after {
-      content: ""; width: .4rem; height: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      content: ""; width: .38rem; height: .38rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
       transform: rotate(45deg) translateY(-1px);
     }
     .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
-    .lang-switch summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .lang-switch summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
     .lang-switch ul {
-      position: absolute; z-index: 30; top: calc(100% + .4rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      position: absolute; z-index: 50; top: calc(100% + .45rem); right: 0; left: auto; margin: 0; padding: .35rem;
       list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
-      border-radius: 12px; box-shadow: 0 10px 30px rgba(28,25,21,.18);
+      border-radius: 12px; box-shadow: 0 14px 36px rgba(20,18,15,.16);
     }
     .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
       display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
-      font-size: .95rem; padding: .55rem .8rem; border-radius: 8px; opacity: 1;
+      font-size: .9rem; font-weight: 400; padding: .52rem .8rem; border-radius: 8px; opacity: 1;
     }
-    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--forest); }
-    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 700; color: var(--forest); box-shadow: none; }
-    .lang-bar { background: var(--forest); color: #fff; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .9rem; padding: .5rem 1rem; text-align: center; }
-    .lang-bar a { color: #fff; font-weight: 700; }
-    .lang-bar button { background: none; border: 0; color: #fff; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--gold-text); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 600; color: var(--gold-text); box-shadow: none; }
+    .lang-bar { background: #151412; color: #FAF8F4; font-family: var(--font-sans); font-size: .88rem; padding: .5rem 1rem; text-align: center; border-bottom: 1px solid rgba(201,169,110,.3); }
+    .lang-bar a { color: #C9A96E; font-weight: 600; }
+    .lang-bar button { background: none; border: 0; color: #FAF8F4; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
 
 
-    .page-head { padding: 1.75rem 0 0; }
+    .page-head { padding: clamp(2rem, 4vw, 3rem) 0 0; }
     .page-head h1 {
-      font-size: clamp(2rem, 6vw, 3.1rem);
-      margin: 0 0 .6rem;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      margin: 0 0 .65rem;
     }
     .page-head .lede {
-      margin: 0 0 1.25rem;
+      margin: 0 0 1.4rem;
       color: var(--muted);
-      font-size: 1.125rem;
-      max-width: 40rem;
+      font-size: 1.06rem;
+      max-width: 42rem;
     }
     .filters {
       display: flex;
       flex-wrap: wrap;
-      gap: .45rem;
-      margin: 0 0 1.5rem;
+      gap: .5rem;
+      margin: 0 0 1.75rem;
     }
     .filters button {
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      font-size: .85rem;
-      letter-spacing: .06em;
+      font-family: var(--font-sans);
+      font-size: .78rem;
+      font-weight: 500;
+      letter-spacing: .1em;
       text-transform: uppercase;
-      background: transparent;
-      color: var(--forest);
+      background: var(--card);
+      color: var(--ink);
       border: 1px solid var(--line);
       border-radius: 999px;
-      padding: .45rem .9rem;
-      min-height: 2.4rem;
+      padding: .48rem 1rem;
+      min-height: 2.45rem;
       cursor: pointer;
+      transition: background .2s ease, color .2s ease, border-color .2s ease;
     }
-    .filters button:hover { border-color: var(--forest); }
+    .filters button:hover { border-color: var(--gold); color: var(--gold-text); }
     .filters button[aria-pressed="true"] {
-      background: var(--forest);
-      border-color: var(--forest);
-      color: #fff;
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FAF8F4;
     }
     .filter-empty {
       color: var(--muted);
       margin: 0 0 1rem;
     }
-    .catalog { margin-bottom: 1rem; }
+    .catalog { margin-bottom: 1.25rem; }
     .updated {
       color: var(--muted);
-      font-size: .95rem;
+      font-size: .88rem;
       margin: 0 0 1rem;
     }
 
@@ -366,7 +413,7 @@
   <header class="site-header">
     <div class="wrap">
     <nav class="topnav" aria-label="Κύρια πλοήγηση">
-      <a class="mark" href="../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span class="wordmark">LimaVibe</span></a>
+      <a class="mark" href="../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span class="wordmark">LimaVibe</span></a>
       <div class="nav-links">
         <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Κατάστημα</a>
         <a href="./" aria-current="page">Επιλογές</a>
@@ -923,7 +970,7 @@
     <div class="wrap">
       
       <p>
-        <a class="foot-mark" href="../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#2c4a3e"/><g fill="#f6f1e8"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#f6f1e8"/><circle cx="32" cy="43" r="11.6" fill="#8b3d24"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#f6f1e8" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#f6f1e8"/></svg><span>LimaVibe</span></a>
+        <a class="foot-mark" href="../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span>LimaVibe</span></a>
         ·
         <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Κατάστημα Ko-fi</a>
         ·
