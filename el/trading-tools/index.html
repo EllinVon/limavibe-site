@@ -337,6 +337,97 @@
     .tv-banner p { margin: 0; color: var(--muted); }
     .tv-cta .tv-disc { margin: .5rem 0 0; font-size: .85rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Εργαλεία συναλλαγών", "url": "https://limavibe.com/el/trading-tools/", "inLanguage": "el", "description": "Τέσσερα εργαλεία MetaTrader 5 για χρυσό και ασήμι στο MQL5 Market: GoldSilver Edge, GoldSilver Context, EA Fleet Guard & R Multiple.", "hasPart": [{"@type": "WebPage", "name": "GoldSilver Edge", "url": "https://www.mql5.com/en/market/product/207206"}, {"@type": "WebPage", "name": "GoldSilver Context", "url": "https://www.mql5.com/en/market/product/207745"}, {"@type": "WebPage", "name": "EA Fleet Guard MT5", "url": "https://www.mql5.com/en/market/product/207807"}, {"@type": "WebPage", "name": "R Multiple Trade Manager MT5", "url": "https://www.mql5.com/en/market/product/207947"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/el/"}, {"@type": "ListItem", "position": 2, "name": "Εργαλεία συναλλαγών", "item": "https://limavibe.com/el/trading-tools/"}]}</script>
@@ -378,6 +469,73 @@
         <p>Οι συναλλαγές ενέχουν κίνδυνο και μπορεί να χάσετε χρήματα. Τα εργαλεία αυτά δεν εγγυώνται κέρδη και δεν αποτελούν επενδυτική συμβουλή. Δοκιμάστε πρώτα σε demo λογαριασμό και μην ρισκάρετε ποτέ χρήματα που δεν αντέχετε να χάσετε. Οι προηγούμενες επιδόσεις δεν εγγυώνται μελλοντικά αποτελέσματα.</p>
       </aside>
     </div>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Τα 3 Κορυφαία Εργαλεία Trading με μια Ματιά</h2>
+      <p class="tpk-sub">Επιλέξτε το κατάλληλο εργαλείο MetaTrader 5 ή πλατφόρμα διαγραμμάτων για τη ροή εργασίας σας και συγκρίνετε και τα πέντε παρακάτω.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Αυτοματισμός Χρυσού/Αργύρου</span>
+          <h3>GoldSilver Edge</h3>
+          <p class="tpk-why">Expert Advisor για MetaTrader 5 βασισμένο σε κανόνες για Χρυσό και Άργυρο με ενσωματωμένο έλεγχο ρίσκου.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.mql5.com/en/market/product/207206" target="_blank" rel="noopener" data-product="207206">Δείτε στο MQL5</a>
+            <p class="tpk-ad">Ανοίγει το MQL5 Market</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Διαχείριση Ρίσκου 1R</span>
+          <h3>R Multiple Trade Manager MT5</h3>
+          <p class="tpk-why">Υπολογίστε μέγεθος θέσης από γραμμές SL/TP στο γράφημα και διαχειριστείτε θέσεις σε βήματα 1R.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.mql5.com/en/market/product/207947" target="_blank" rel="noopener" data-product="207947">Δείτε στο MQL5</a>
+            <p class="tpk-ad">Ανοίγει το MQL5 Market</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Καλύτερο για Διαγράμματα</span>
+          <h3>TradingView</h3>
+          <p class="tpk-why">Διαγράμματα πολλαπλών χρονικών πλαισίων, εργαλεία σχεδίασης, ειδοποιήσεις και φίλτρα αγοράς στον browser.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.tradingview.com/?aff_id=150856&amp;aff_sub=el&amp;source=limavibe-trading-tools" target="_blank" rel="sponsored noopener" data-ga-event="tradingview_click">Άνοιγμα TradingView</a>
+            <p class="tpk-ad">#ad · Σύνδεσμος συνεργάτη</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Γρήγορη Σύγκριση Εργαλείων Trading</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Εργαλείο</th><th>Τύπος</th><th>Πλατφόρμα</th><th>Ιδανικό για</th><th>Ενέργεια</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">GoldSilver Edge</span></td>
+              <td>Expert Advisor</td><td>MetaTrader 5</td><td>Αυτοματοποιημένες στρατηγικές Χρυσού/Αργύρου</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.mql5.com/en/market/product/207206" target="_blank" rel="noopener" data-product="207206">Δείτε στο MQL5</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">GoldSilver Context</span></td>
+              <td>Δείκτης</td><td>MetaTrader 5</td><td>Οπτική ανάγνωση τάσης &amp; πλαισίου αγοράς</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.mql5.com/en/market/product/207745" target="_blank" rel="noopener" data-product="207745">Δείτε στο MQL5</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">EA Fleet Guard MT5</span></td>
+              <td>Βοηθητικό εργαλείο</td><td>MetaTrader 5</td><td>Όρια ρίσκου λογαριασμού &amp; αρχείο CSV</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.mql5.com/en/market/product/207807" target="_blank" rel="noopener" data-product="207807">Δείτε στο MQL5</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">R Multiple Trade Manager MT5</span></td>
+              <td>Βοηθητικό εργαλείο</td><td>MetaTrader 5</td><td>Υπολογισμός lot από SL/TP &amp; διαχείριση 1R</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.mql5.com/en/market/product/207947" target="_blank" rel="noopener" data-product="207947">Δείτε στο MQL5</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">TradingView</span></td>
+              <td>Πλατφόρμα διαγραμμάτων</td><td>Web, Desktop &amp; Mobile</td><td>Διαγράμματα, ειδοποιήσεις &amp; φίλτρα αγοράς</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.tradingview.com/?aff_id=150856&amp;aff_sub=el&amp;source=limavibe-trading-tools" target="_blank" rel="sponsored noopener" data-ga-event="tradingview_click">Άνοιγμα TradingView</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Οι σύνδεσμοι MQL5 ανοίγουν απευθείας τις επίσημες σελίδες του MQL5 Market. Ο σύνδεσμος TradingView είναι σύνδεσμος συνεργάτη (#ad): ενδέχεται να λάβουμε προμήθεια αν αναβαθμίσετε σε επί πληρωμή πρόγραμμα, χωρίς επιπλέον κόστος.</p>
+    </section>
     <div class="tools-grid">
         <article class="tool-card">
           <div class="tool-top">
