@@ -363,6 +363,97 @@
     .guide-card p { margin: 0; color: var(--muted); }
     .guide-card .more { display: inline-block; margin-top: .8rem; font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 650; color: var(--accent); }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Niezbędnik nowego kociaka: poradnik zakupowy na pierwszy tydzień", "description": "Poradnik startowy dla kociaka: kuweta, miski, drapaki, zabawki, legowiska, transporter, pielęgnacja i zabezpieczenie domu z FAQ.", "image": ["https://limavibe.com/guides/new-kitten-must-haves/img/og.svg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/pl/guides/new-kitten-must-haves/"}, "inLanguage": "pl"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Co kupić, zanim przyniosę do domu kociaka?", "acceptedAnswer": {"@type": "Answer", "text": "Kuwetę i żwirek, miski na jedzenie i wodę, drapak, kilka zabawek, legowisko lub kryjówkę oraz transporter na wizytę u weterynarza. Zapytaj hodowcę lub schronisko, jaką karmę dostaje kociak, a o porady dotyczące karmienia zapytaj weterynarza."}}, {"@type": "Question", "name": "Jaka kuweta jest najlepsza dla kociaka?", "acceptedAnswer": {"@type": "Answer", "text": "Szukaj niskich brzegów, które kociak łatwo pokona, i postaw ją w cichym miejscu. Małe kocięta mogą mieć kłopot z wysokimi brzegami. Gdy kociak urośnie, możesz przejść na większą kuwetę."}}, {"@type": "Question", "name": "Jak odzwyczaić kociaka od drapania mebli?", "acceptedAnswer": {"@type": "Answer", "text": "Daj mu solidny drapak w pobliżu jego ulubionych miejsc, chwal, gdy z niego korzysta, i przycinaj pazury tak, jak pokaże Ci weterynarz. Drapanie jest normalne, więc przekierowuj je zamiast karcić."}}, {"@type": "Question", "name": "Ile zabawek potrzebuje kociak?", "acceptedAnswer": {"@type": "Answer", "text": "Wystarczy garść, jeśli je rotujesz. Dołącz jedną interaktywną wędkę do wspólnej zabawy i kilka małych zabawek do zabawy w pojedynkę. Regularnie sprawdzaj zabawki pod kątem luźnych części."}}, {"@type": "Question", "name": "Od kiedy kocięta mogą bawić się torami i zabawkami z kulkami?", "acceptedAnswer": {"@type": "Answer", "text": "Stosuj się do wskazówek producenta dla każdej zabawki. Na przykład oferta Catstages Tower of Tracks podaje, że nie jest zalecana dla kociąt poniżej 12. tygodnia życia."}}, {"@type": "Question", "name": "Czy linki do produktów są linkami afiliacyjnymi?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Jako uczestnicy programu Amazon Associates zarabiamy na kwalifikujących się zakupach, bez dodatkowych kosztów dla Ciebie. Opisujemy tylko to, co podano w ofercie."}}]}</script>
@@ -400,7 +491,7 @@
       <p class="kicker">Poradnik o typie zwierzaka</p>
       <h1>Niezbędnik nowego kociaka</h1>
       <p class="lede">Kociak potrzebuje zaskakująco niewiele, by poczuć się jak w domu. Oto spokojna lista zakupów według potrzeb na pierwszy tydzień, z krótkim obchodem domu pod kątem bezpieczeństwa kociaka.</p>
-      <p class="byline">Autor: LimaVibe · Zaktualizowano 22 grudnia 2026 · 6 min czytania</p>
+      <p class="byline">Autor: LimaVibe · Zaktualizowano 23 grudnia 2026 · 6 min czytania</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/new-kitten-must-haves/img/hero.svg" alt="Mały rudo-biały kociak rzuca się na wędkę z piórkami na kremowym dywanie w jasnym salonie." width="1280" height="720" style="object-position: 50% 50%">
@@ -410,6 +501,90 @@
         <p class="main">Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach.</p>
         <p class="sub">Linki do produktów na tej stronie są linkami afiliacyjnymi (#ad). Możemy otrzymać prowizję, jeśli dokonasz zakupu za ich pośrednictwem, bez dodatkowych kosztów dla Ciebie. Szczegóły produktów pochodzą z ofert na Amazon, a opinii, ocen ani cen nie wymyślamy. Ogólne wskazówki dotyczące opieki nie zastępują porady weterynaryjnej; o zdrowie zwierzaka zapytaj swojego weterynarza. Oryginalne sformułowanie: „As an Amazon Associate I earn from qualifying purchases.” Strony Amazon są w języku angielskim i prowadzą do sklepu w USA (amazon.com).</p>
       </aside>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Top 3 Wybory w Skrócie</h2>
+      <p class="tpk-sub">Masz mało czasu? Zacznij od trzech najważniejszych produktów, zanim przejdziesz do pełnego poradnika poniżej.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Najlepszy Wybór</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B07W865K8N.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
+          </div>
+          <p class="tpk-why">Wysoki na 32 cale drapak z tkanego sizalu na szerokiej podstawie 16 cali — starczy od kociaka po dorosłego kota.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+            <a class="tpk-jump" href="#p-B07W865K8N">Czytaj szczegóły</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Codzienny Niezbędnik</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B0BYDT4H99.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
+          </div>
+          <p class="tpk-why">Legowisko 4 w 1 z tunelem, jaskinią i filcową powierzchnią w rozmiarze XL dla rosnącego kociaka.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+            <a class="tpk-jump" href="#p-B0BYDT4H99">Czytaj szczegóły</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Najlepszy do Zabawy</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B00DOZJZD6.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
+          </div>
+          <p class="tpk-why">Dwuczęściowa wędka 36 cali z obrotowym piórkiem naśladującym lot ptaka — uczy zabawy z dala od dłoni.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
+            <a class="tpk-jump" href="#p-B00DOZJZD6">Czytaj szczegóły</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Szybka Tabela Porównawcza</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Produkt</th><th>Najlepszy do</th><th>Rozmiar / Etap</th><th>Kluczowa cecha</th><th>Akcja</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">SmartCat Ultimate Scratching Post (32&quot;, Gray)</span></td>
+              <td>Pionowe drapanie</td><td>Od kociaka po dorosłego</td><td>Sizal 32″ + podstawa 16″</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B07W865K8N">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</span></td>
+              <td>Chowanie, drzemka i zabawa</td><td>Rosnące kociaki (XL)</td><td>4 w 1: budka, tunel i legowisko</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B0BYDT4H99">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</span></td>
+              <td>Wspólna zabawa wędką</td><td>Wszystkie kociaki i koty</td><td>Wędka 36″ + obrotowe piórko</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B00DOZJZD6">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Catstages Tower of Tracks Interactive Cat Toy</span></td>
+              <td>Samodzielna zabawa</td><td>Kociaki od 12 tygodni</td><td>3 poziomy + 6 kulek</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B00DT2WL26">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">FurHaven ThermaNAP Self-Warming Cat Mat</span></td>
+              <td>Ciepłe drzemki</td><td>Każdy wiek</td><td>Mylar bez prądu + pranie w pralce</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B06XF4YD9Y">Czytaj szczegóły</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Youngever 24-Piece Kitten Toy Assortment</span></td>
+              <td>Sprawdzenie ulubionych zabawek</td><td>Nowe kociaki</td><td>Zestaw 24 el. + składany tunel</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B077B9PHKD?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a><a class="cmp-jump" href="#p-B077B9PHKD">Czytaj szczegóły</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Linki partnerskie (#ad): przekierowują do Amazon US bez dodatkowych kosztów. Opisy pochodzą z kart produktów; bez podawania cen.</p>
+    </section>
       <p>Przyniesienie do domu kociaka to głównie bezpieczny pokój, dobre miejsce na kuwetę i rzeczy do drapania, wspinania się i gonienia. Kocięta są ciekawskie, szybkie i na tyle małe, że wcisną się w miejsca, o których istnieniu nie miałeś pojęcia, więc warto wszystko przygotować, zanim się pojawią.</p>
       <p>Poradnik idzie w kolejności, w jakiej większość osób potrzebuje rzeczy: kuweta, miski, drapanie, zabawa, odpoczynek, podróż, pielęgnacja i zabezpieczenie domu. Zacznij od jednego małego pokoju i dodawaj przestrzeń w miarę, jak kociak nabiera pewności siebie.</p>
       <p>Produkty wybieramy, czytając oferty na Amazon, i opisujemy tylko to, co w nich napisano. Nie przetestowaliśmy osobiście każdego z nich. W sprawach zdrowia, szczepień i karmienia najlepiej zapytać weterynarza.</p>
@@ -437,6 +612,10 @@
         <h3>Van Ness Extra Small Open Litter Box (Kitten/Rabbit Size)</h3>
         <p>Kompaktowa otwarta kuweta z niskimi brzegami dla łatwego wejścia, w rozmiarze dla kociąt i królików.</p>
         <p class="pick-note">Jest mała, więc większość kociąt szybko z niej wyrasta.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Niskie ścianki ułatwiają małym kociakom wchodzenie i naukę korzystania z kuwety.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Kociaki szybko z niej wyrastają — po kilku miesiącach potrzebna będzie większa kuweta.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0002ASCEO?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -450,6 +629,10 @@
       <div>
         <h3>Necoichi Raised Stress-Free Cat Food Bowl</h3>
         <p>Podwyższona porcelanowa miska z antypoślizgowym silikonowym pierścieniem, nadaje się do zmywarki i mikrofalówki; w ofercie podano, że nie zawiera ołowiu ani kadmu.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Podwyższona porcelana bez ołowiu i kadmu z antypoślizgową podstawką; do zmywarki i mikrofali.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Porcelana może się wyszczerbić przy upadku na kafelki — uważaj podczas mycia.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B06ZZNTF5F?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -464,6 +647,10 @@
       <div>
         <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
         <p>Wysoki drapak z plecionego sizalu na szerokiej, 16-calowej podstawie (ok. 41 cm), opisany jako odpowiedni dla kotów każdej wielkości.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Wysokość 32 cale z tkanego sizalu na stabilnej podstawie 16 cali pozwala na pełne wyciągnięcie.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> To wyłącznie słupek do drapania — na drzemki przyda się osobne legowisko lub budka.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -479,6 +666,10 @@
         <h3>Youngever 24-Piece Kitten Toy Assortment</h3>
         <p>Składany tunel dwustronny, wędka-przynęta, zabawka z piórkami, puszysta myszka, szeleszczące kulki i sprężynki w jednym zestawie.</p>
         <p class="pick-note">Nadzoruj zabawę i szybko wymieniaj uszkodzone zabawki.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Zestaw 24 zabawek ze składanym tunelem, wędką i sprężynkami, aby sprawdzić preferencje kociaka.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Nadzoruj zabawę drobnymi elementami i odkładaj uszkodzone zabawki.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B077B9PHKD?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -489,6 +680,10 @@
         <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
         <p>Dwuczęściowa wędka o długości 36 cali (ok. 91 cm) z obrotową przynętą z piór, która porusza się jak ptak w locie, do zabawy interaktywnej.</p>
         <p class="pick-note">Chowaj ją, gdy zabawa się skończy.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Wędka 36 cali z obrotowym piórkiem naśladuje lot ptaka i trzyma pazurki z dala od dłoni.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Po zabawie zawsze chowaj wędkę poza zasięgiem kota, aby nie przegryzł sznurka.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -499,6 +694,10 @@
         <h3>Catstages Tower of Tracks Interactive Cat Toy</h3>
         <p>Trzy poziomy torów i sześć obracających się kulek do uderzania i gonienia, na antypoślizgowej podstawie do zabawy w pojedynkę.</p>
         <p class="pick-note">Producent nie zaleca jej dla kociąt poniżej 12. tygodnia życia.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Trzy poziomy z sześcioma kręcącymi się kulkami na antypoślizgowej podstawie do samodzielnej zabawy.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Producent nie zaleca zabawki dla kociąt poniżej 12. tygodnia życia.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -513,6 +712,10 @@
       <div>
         <h3>FurHaven ThermaNAP Self-Warming Cat Mat</h3>
         <p>Rdzeń z folii Mylar, który nie wymaga prądu, odbija ciepło ciała samego kota pod pluszowym sztucznym futerkiem. Lekka mata, nadaje się do prania w pralce.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Wkład Mylar bez prądu odbija ciepło ciała pod miękkim futerkiem; lekka i do prania w pralce.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Płaska mata bez podwyższonych boków — świetnie pasuje do transportera lub na kanapę.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -523,6 +726,10 @@
         <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
         <p>Na górze legowisko-pączek z okienkiem do podglądania, pod nim tunel, zadaszona jaskinia i filcowa powierzchnia do drapania. Nie potrzeba narzędzi.</p>
         <p class="pick-note">To rozmiar Extra Large, więc pasuje rosnącemu kociakowi.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Łączy legowisko, budkę, tunel i filc do drapania w jednym zestawie XL bez użycia narzędzi.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Rozmiar XL zajmuje więcej miejsca na podłodze niż klasyczne małe legowisko.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -537,6 +744,10 @@
         <h3>Sherpa Original Deluxe Pet Carrier (Small, Black)</h3>
         <p>Miękki transporter zatwierdzony przez linie lotnicze, 15 × 10 × 8,5 cala (ok. 38 × 25 × 22 cm), z siatkową wentylacją, zamkami błyskawicznymi z blokadą, pokrowcem nadającym się do prania i paskiem na ramię.</p>
         <p class="pick-note">Porównaj tabelę rozmiarów z oferty z rozmiarem dorosłego kota.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Miękki transporter lotniczy z siatką wentylacyjną, blokowanymi zamkami i praną wkładką.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Rozmiar Small (15×10×8,5 cala) — porównaj tabelę rozmiarów z docelową wielkością dorosłego kota.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00063433G?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -551,6 +762,10 @@
       <div>
         <h3>Swihauk Self-Cleaning Slicker Brush</h3>
         <p>Zaokrąglone, bezpieczne włosie i zrzucanie sierści jednym przyciskiem, dla psów i kotów o długiej lub krótkiej sierści.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Zaokrąglone końcówki do codziennego rozczesywania i przycisk usuwania sierści.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Do codziennej pielęgnacji, nie zastąpi narzędzia do głębokiego podszerstka.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -566,6 +781,10 @@
         <h3>Alex Tech 10 ft Split Cord Protector (1/2&quot;, Black)</h3>
         <p>Nacięta osłona, która zamyka się wokół kabli zasilających, USB i AV, można ją przyciąć na długość i jest reklamowana jako ochrona kabli przed gryzieniem przez koty.</p>
         <p class="pick-note">Mimo to, gdzie się da, chowaj kable poza zasięgiem.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Plus:</strong> Osłona 10 stóp z rozcięciem szybko zamyka kable zasilające i USB; łatwa do przycięcia.</div>
+          <div class="pw-con"><strong>Na co uważać:</strong> Zwiększa bezpieczeństwo, ale luźne przewody nadal warto schować poza zasięgiem.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07FW3GTXB?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Zobacz na Amazon</a>
         <p class="ad-note">#ad · Link afiliacyjny</p>
       </div>
@@ -652,6 +871,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-22" hidden>2026-12-22</time>
+  <time datetime="2026-12-23" hidden>2026-12-23</time>
 </body>
 </html>

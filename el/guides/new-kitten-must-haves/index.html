@@ -363,6 +363,97 @@
     .guide-card p { margin: 0; color: var(--muted); }
     .guide-card .more { display: inline-block; margin-top: .8rem; font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 650; color: var(--accent); }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Τα απαραίτητα για ένα νέο γατάκι: οδηγός αγορών για την πρώτη εβδομάδα", "description": "Οδηγός εκκίνησης για νέο γατάκι: άμμος, μπολ, ονυχοδρόμια, παιχνίδια, κρεβάτια, μεταφορέας και ασφάλεια σπιτιού με checklist και FAQ.", "image": ["https://limavibe.com/guides/new-kitten-must-haves/img/og.svg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/el/guides/new-kitten-must-haves/"}, "inLanguage": "el"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Τι πρέπει να αγοράσω πριν φέρω σπίτι ένα γατάκι;", "acceptedAnswer": {"@type": "Answer", "text": "Λεκάνη άμμου και άμμο, μπολ φαγητού και νερού, έναν στύλο ξυσίματος, μερικά παιχνίδια, ένα κρεβάτι ή κρυψώνα και έναν μεταφορέα για την επίσκεψη στον κτηνίατρο. Ρωτήστε τον εκτροφέα ή το καταφύγιο τι τροφή τρώει το γατάκι σας και ζητήστε από τον κτηνίατρό σας συμβουλές διατροφής."}}, {"@type": "Question", "name": "Ποια λεκάνη άμμου είναι η καλύτερη για γατάκι;", "acceptedAnswer": {"@type": "Answer", "text": "Ψάξτε για χαμηλά τοιχώματα που το γατάκι σας μπορεί να περάσει εύκολα και κρατήστε τη σε ήσυχο σημείο. Τα μικρά γατάκια μπορεί να δυσκολεύονται με ψηλά τοιχώματα. Όταν το γατάκι μεγαλώσει, μπορείτε να περάσετε σε μεγαλύτερη λεκάνη."}}, {"@type": "Question", "name": "Πώς θα εμποδίσω το γατάκι μου να ξύνει τα έπιπλα;", "acceptedAnswer": {"@type": "Answer", "text": "Δώστε του έναν γερό στύλο ξυσίματος κοντά στα αγαπημένα του σημεία, επαινέστε το όταν τον χρησιμοποιεί και κρατήστε τα νύχια του κομμένα όπως σας δείξει ο κτηνίατρός σας. Το ξύσιμο είναι φυσιολογικό, γι' αυτό ανακατευθύνετέ το αντί να μαλώνετε."}}, {"@type": "Question", "name": "Πόσα παιχνίδια χρειάζεται ένα γατάκι;", "acceptedAnswer": {"@type": "Answer", "text": "Λίγα αρκούν, αρκεί να τα εναλλάσσετε. Συμπεριλάβετε ένα διαδραστικό καλάμι για παιχνίδι μαζί και μερικά μικρά παιχνίδια για μοναχικό παιχνίδι. Ελέγχετε τακτικά τα παιχνίδια για χαλαρά κομμάτια."}}, {"@type": "Question", "name": "Από πότε μπορούν τα γατάκια να χρησιμοποιούν παιχνίδια με πίστες και μπάλες;", "acceptedAnswer": {"@type": "Answer", "text": "Ακολουθήστε τις οδηγίες του κατασκευαστή για κάθε παιχνίδι. Για παράδειγμα, η καταχώριση του Catstages Tower of Tracks αναφέρει ότι δεν συνιστάται για γατάκια κάτω των 12 εβδομάδων."}}, {"@type": "Question", "name": "Είναι οι σύνδεσμοι προϊόντων σύνδεσμοι συνεργάτη;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι. Ως συνεργάτες της Amazon (Amazon Associates) κερδίζουμε από πωλήσεις που πληρούν τις προϋποθέσεις, χωρίς επιπλέον κόστος για εσάς. Περιγράφουμε μόνο όσα αναφέρει η καταχώριση."}}]}</script>
@@ -400,7 +491,7 @@
       <p class="kicker">Οδηγός τύπου κατοικιδίου</p>
       <h1>Τα απαραίτητα για ένα νέο γατάκι</h1>
       <p class="lede">Ένα γατάκι χρειάζεται εκπληκτικά λίγα για να νιώσει σαν στο σπίτι του. Ακολουθεί μια ήρεμη λίστα αγορών ανά ανάγκη για την πρώτη εβδομάδα, με μια σύντομη βόλτα «θωράκισης» του σπιτιού για γατάκια.</p>
-      <p class="byline">Από το LimaVibe · Ενημερώθηκε 22 Δεκεμβρίου 2026 · 7 λεπτά ανάγνωσης</p>
+      <p class="byline">Από το LimaVibe · Ενημερώθηκε 23 Δεκεμβρίου 2026 · 7 λεπτά ανάγνωσης</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/new-kitten-must-haves/img/hero.svg" alt="Ένα μικρό κόκκινο και λευκό γατάκι χιμά πάνω σε ένα παιχνίδι με πούπουλα σε κρεμ χαλί σε ένα φωτεινό σαλόνι." width="1280" height="720" style="object-position: 50% 50%">
@@ -410,6 +501,90 @@
         <p class="main">Ως συνεργάτης της Amazon (Amazon Associate) κερδίζω από πωλήσεις που πληρούν τις προϋποθέσεις.</p>
         <p class="sub">Οι σύνδεσμοι προϊόντων σε αυτή τη σελίδα είναι σύνδεσμοι συνεργάτη (affiliate, #ad). Ενδέχεται να κερδίσουμε προμήθεια αν αγοράσετε μέσω αυτών, χωρίς επιπλέον κόστος για εσάς. Οι λεπτομέρειες των προϊόντων προέρχονται από τις καταχωρίσεις της Amazon και δεν επινοούμε κριτικές, βαθμολογίες ή τιμές. Οι γενικές συμβουλές φροντίδας δεν αποτελούν κτηνιατρική συμβουλή· ρωτήστε τον κτηνίατρό σας για την υγεία του κατοικιδίου σας. Πρωτότυπη διατύπωση της δήλωσης: «As an Amazon Associate I earn from qualifying purchases.» Οι σελίδες της Amazon είναι στα αγγλικά και οδηγούν στο αμερικανικό κατάστημα (amazon.com).</p>
       </aside>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Οι 3 Κορυφαίες Επιλογές με μια Ματιά</h2>
+      <p class="tpk-sub">Βιάζεστε; Ξεκινήστε με τα τρία βασικά είδη πριν διαβάσετε την αναλυτική παρουσίαση παρακάτω.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Καλύτερη Συνολική Επιλογή</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B07W865K8N.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
+          </div>
+          <p class="tpk-why">Ονυχοδρόμιο 32 ιντσών από υφαντό σιζάλ με φαρδιά βάση 16 ιντσών για πλήρες τέντωμα από μικρή ηλικία έως ενήλικη γάτα.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a>
+            <a class="tpk-jump" href="#p-B07W865K8N">Δείτε λεπτομέρειες</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Καλύτερο Καθημερινό</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B0BYDT4H99.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
+          </div>
+          <p class="tpk-why">Κρεβάτι 4-σε-1 με τούνελ, σπηλιά και επιφάνεια τσόχας σε μέγεθος Extra Large που ακολουθεί την ανάπτυξη του γατιού.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a>
+            <a class="tpk-jump" href="#p-B0BYDT4H99">Δείτε λεπτομέρειες</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Καλύτερο για Παιχνίδι</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B00DOZJZD6.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
+          </div>
+          <p class="tpk-why">Ράβδος 36 ιντσών δύο τεμαχίων με περιστρεφόμενο φτερό που μιμείται πτήση πουλιού και κρατά τα νύχια μακριά από τα χέρια.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a>
+            <a class="tpk-jump" href="#p-B00DOZJZD6">Δείτε λεπτομέρειες</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Γρήγορος Πίνακας Σύγκρισης</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Προϊόν</th><th>Ιδανικό για</th><th>Μέγεθος / Στάδιο</th><th>Βασικό Χαρακτηριστικό</th><th>Ενέργεια</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">SmartCat Ultimate Scratching Post (32&quot;, Gray)</span></td>
+              <td>Κάθετο ξύσιμο νυχιών</td><td>Γατάκι έως ενήλικη γάτα</td><td>32″ σιζάλ + βάση 16″</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B07W865K8N">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</span></td>
+              <td>Κρυψώνα, ύπνος &amp; παιχνίδι</td><td>Αναπτυσσόμενα γατάκια (XL)</td><td>4-σε-1 σπηλιά &amp; τούνελ</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B0BYDT4H99">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</span></td>
+              <td>Διαδραστικό παιχνίδι</td><td>Όλα τα γατάκια &amp; γάτες</td><td>Ράβδος 36″ + περιστρεφόμενο φτερό</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B00DOZJZD6">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Catstages Tower of Tracks Interactive Cat Toy</span></td>
+              <td>Αυτόνομο παιχνίδι</td><td>Γατάκια 12+ εβδομάδων</td><td>3 επίπεδα + 6 μπάλες</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B00DT2WL26">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">FurHaven ThermaNAP Self-Warming Cat Mat</span></td>
+              <td>Ζεστός, άνετος ύπνος</td><td>Όλες οι ηλικίες</td><td>Χωρίς ρεύμα (Mylar) + πλενόμενο</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B06XF4YD9Y">Δείτε λεπτομέρειες</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Youngever 24-Piece Kitten Toy Assortment</span></td>
+              <td>Δοκιμή διαφορετικών παιχνιδιών</td><td>Νέα γατάκια</td><td>Σετ 24 τεμαχίων + τούνελ</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B077B9PHKD?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στο Amazon</a><a class="cmp-jump" href="#p-B077B9PHKD">Δείτε λεπτομέρειες</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Σύνδεσμοι συνεργάτη (#ad): ανοίγουν στο Amazon US χωρίς επιπλέον κόστος για εσάς. Τα στοιχεία προέρχονται από τις καταχωρίσεις προϊόντων· δεν αναφέρονται τιμές.</p>
+    </section>
       <p>Το να φέρετε σπίτι ένα γατάκι έχει να κάνει κυρίως με ένα ασφαλές δωμάτιο, ένα καλό σημείο για την άμμο και πράγματα για να ξύνει, να σκαρφαλώνει και να κυνηγά. Τα γατάκια είναι περίεργα, γρήγορα και αρκετά μικρά ώστε να χωράνε σε μέρη που δεν ξέρατε ότι υπάρχουν, γι&#x27; αυτό βοηθά να προετοιμαστείτε πριν φτάσουν.</p>
       <p>Ο οδηγός ακολουθεί τη σειρά με την οποία οι περισσότεροι χρειάζονται τα πράγματα: άμμος, μπολ, ξύσιμο, παιχνίδι, ξεκούραση, μετακίνηση, βούρτσισμα και θωράκιση του σπιτιού. Ξεκινήστε σε ένα μικρό δωμάτιο και προσθέστε χώρο καθώς το γατάκι σας αποκτά αυτοπεποίθηση.</p>
       <p>Επιλέγουμε προϊόντα διαβάζοντας τις καταχωρίσεις της Amazon και περιγράφουμε μόνο όσα αναφέρει η κάθε καταχώριση. Δεν έχουμε δοκιμάσει εμείς κάθε προϊόν. Για οτιδήποτε αφορά την υγεία, τους εμβολιασμούς ή τη διατροφή, ο κτηνίατρός σας είναι το σωστό πρόσωπο για να ρωτήσετε.</p>
@@ -437,6 +612,10 @@
         <h3>Van Ness Extra Small Open Litter Box (Kitten/Rabbit Size)</h3>
         <p>Μια μικρή ανοιχτή λεκάνη με χαμηλά τοιχώματα για εύκολη είσοδο, σε μέγεθος για γατάκι και κουνέλι.</p>
         <p class="pick-note">Είναι μικρή, οπότε τα περισσότερα γατάκια την ξεπερνούν γρήγορα.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Χαμηλά τοιχώματα και μικρό μέγεθος για εύκολη πρόσβαση σε πολύ μικρά γατάκια.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Τα γατάκια τη μεγαλώνουν γρήγορα· θα χρειαστείτε μεγαλύτερη αμμολεκάνη σε λίγους μήνες.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0002ASCEO?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -450,6 +629,10 @@
       <div>
         <h3>Necoichi Raised Stress-Free Cat Food Bowl</h3>
         <p>Ένα υπερυψωμένο πορσελάνινο μπολ με αντιολισθητικό δακτύλιο σιλικόνης, κατάλληλο για πλυντήριο πιάτων και φούρνο μικροκυμάτων, χωρίς μόλυβδο και κάδμιο σύμφωνα με την καταχώριση.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Υπερυψωμένη πορσελάνη χωρίς μόλυβδο/κάδμιο με αντιολισθητική βάση· μπαίνει σε πλυντήριο πιάτων.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Η πορσελάνη μπορεί να ραγίσει αν πέσει σε πλακάκι· θέλει προσοχή στο πλύσιμο.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B06ZZNTF5F?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -464,6 +647,10 @@
       <div>
         <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
         <p>Ένας ψηλός στύλος από υφαντό σιζάλ σε φαρδιά βάση 16 ιντσών (περίπου 41 εκ.), που περιγράφεται ως κατάλληλος για γάτες κάθε μεγέθους.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Ύψος 32″ από υφαντό σιζάλ σε φαρδιά βάση 16″ για σταθερό, πλήρες τέντωμα.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Είναι μόνο κάθετος στύλος· συνδυάστε το με ξεχωριστό κρεβάτι ή σπηλιά για ύπνο.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -479,6 +666,10 @@
         <h3>Youngever 24-Piece Kitten Toy Assortment</h3>
         <p>Ένα πτυσσόμενο τούνελ διπλής διόδου, ένα καλάμι-δόλωμα, ένα παιχνίδι με πούπουλα, ένα χνουδωτό ποντίκι, μπάλες που θροΐζουν και ελατήρια σε ένα σετ.</p>
         <p class="pick-note">Επιβλέπετε το παιχνίδι και αντικαταστήστε άμεσα τα φθαρμένα παιχνίδια.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Σετ 24 τεμαχίων με πτυσσόμενο τούνελ, ράβδο και μπάλες για να δείτε τι προτιμά το γατάκι.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Επιβλέπετε το παιχνίδι με μικρά κομμάτια και απομακρύνετε όσα φθείρονται.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B077B9PHKD?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -489,6 +680,10 @@
         <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
         <p>Ένα καλάμι 36 ιντσών (περίπου 91 εκ.) δύο τμημάτων με περιστρεφόμενο δόλωμα από πούπουλα που κινείται σαν πουλί εν πτήσει, για διαδραστικό παιχνίδι.</p>
         <p class="pick-note">Φυλάξτε το όταν τελειώσει η ώρα του παιχνιδιού.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Ράβδος 36″ με περιστρεφόμενο φτερό που μιμείται πουλί και κρατά τα νύχια μακριά από τα χέρια.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Φυλάξτε τη μακριά από το γατάκι μετά το παιχνίδι για να μη μασήσει το κορδόνι.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -499,6 +694,10 @@
         <h3>Catstages Tower of Tracks Interactive Cat Toy</h3>
         <p>Τρεις όροφοι με πίστες και έξι περιστρεφόμενες μπάλες για χτυπήματα και κυνηγητό, σε αντιολισθητική βάση για μοναχικό παιχνίδι.</p>
         <p class="pick-note">Ο κατασκευαστής δεν το συνιστά για γατάκια κάτω των 12 εβδομάδων.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Τρία επίπεδα με έξι μπάλες σε αντιολισθητική βάση για ασφαλές αυτόνομο παιχνίδι.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Ο κατασκευαστής δεν το συνιστά για γατάκια κάτω των 12 εβδομάδων.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -513,6 +712,10 @@
       <div>
         <h3>FurHaven ThermaNAP Self-Warming Cat Mat</h3>
         <p>Ένας πυρήνας Mylar που δεν χρειάζεται ρεύμα αντανακλά τη θερμότητα του ίδιου του σώματος της γάτας κάτω από βελούδινη συνθετική γούνα. Ελαφρύ και πλενόμενο στο πλυντήριο.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Πυρήνας Mylar χωρίς ρεύμα που αντανακλά τη θερμότητα του σώματος· ελαφρύ και πλενόμενο.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Επίπεδο στρωματάκι χωρίς πλαϊνά μαξιλάρια· ταιριάζει τέλεια σε κλουβί μεταφοράς ή καναπέ.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -523,6 +726,10 @@
         <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
         <p>Ένα κρεβάτι ντόνατ στο πάνω μέρος με παράθυρο για κρυφοκοίταγμα, ένα τούνελ από κάτω, μια σκεπαστή σπηλιά και μια επιφάνεια από τσόχα για ξύσιμο. Δεν χρειάζονται εργαλεία.</p>
         <p class="pick-note">Αυτό είναι το μέγεθος Extra Large, οπότε ταιριάζει σε ένα γατάκι που μεγαλώνει.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Συνδυάζει κρεβάτι, σπηλιά, τούνελ και επιφάνεια τσόχας χωρίς εργαλεία σε μέγεθος XL.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Το μέγεθος Extra Large καταλαμβάνει περισσότερο χώρο από ένα απλό στρογγυλό κρεβάτι.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -537,6 +744,10 @@
         <h3>Sherpa Original Deluxe Pet Carrier (Small, Black)</h3>
         <p>Ένας μαλακός μεταφορέας εγκεκριμένος από αεροπορικές εταιρείες, 15 × 10 × 8,5 ίντσες (περίπου 38 × 25 × 22 εκ.), με αεριζόμενο πλέγμα, φερμουάρ με κλείδωμα, πλενόμενη επένδυση και λουρί ώμου.</p>
         <p class="pick-note">Συγκρίνετε τον οδηγό μεγεθών της καταχώρισης με το μέγεθος που θα έχει το γατάκι σας ως ενήλικο.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Μαλακό κλουβί μεταφοράς με δίχτυ αερισμού, φερμουάρ ασφαλείας και πλενόμενη επένδυση.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Μέγεθος Small (15×10×8,5″)· ελέγξτε τον οδηγό μεγεθών για το ενήλικο μέγεθος της γάτας σας.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00063433G?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -551,6 +762,10 @@
       <div>
         <h3>Swihauk Self-Cleaning Slicker Brush</h3>
         <p>Προστατευτικές τρίχες με στρογγυλεμένες άκρες και απελευθέρωση των τριχών με ένα κουμπί, για σκύλους και γάτες με μακρύ ή κοντό τρίχωμα.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Στρογγυλεμένα δοντάκια για καθημερινό ξεμπέρδεμα και κουμπί απομάκρυνσης τριχών.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Κατάλληλη για καθημερινό βούρτσισμα, όχι για βαθύ αφαίρεση εποχικού υποστρώματος.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -566,6 +781,10 @@
         <h3>Alex Tech 10 ft Split Cord Protector (1/2&quot;, Black)</h3>
         <p>Ένα σχιστό περίβλημα που κλείνει γύρω από καλώδια ρεύματος, USB και AV, κόβεται στο μήκος που θέλετε και διατίθεται με στόχο να εμποδίζει τις γάτες να μασούν καλώδια.</p>
         <p class="pick-note">Κρύψτε πάντως τα καλώδια μακριά από τη γάτα όπου μπορείτε.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Γιατί ξεχωρίζει:</strong> Κάλυμμα 10 ποδιών που κλείνει γύρω από καλώδια ρεύματος/USB και κόβεται στο επιθυμητό μήκος.</div>
+          <div class="pw-con"><strong>Τι να προσέξετε:</strong> Προσθέτει προστασία, αλλά εξακολουθεί να βοηθά να κρύβετε τα καλώδια όπου γίνεται.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07FW3GTXB?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Δείτε στην Amazon</a>
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
@@ -652,6 +871,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-22" hidden>2026-12-22</time>
+  <time datetime="2026-12-23" hidden>2026-12-23</time>
 </body>
 </html>

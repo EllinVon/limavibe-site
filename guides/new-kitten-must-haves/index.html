@@ -363,6 +363,97 @@
     .guide-card p { margin: 0; color: var(--muted); }
     .guide-card .more { display: inline-block; margin-top: .8rem; font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 650; color: var(--accent); }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Must-Haves for a New Kitten: A First-Week Shopping Guide", "description": "New kitten starter guide: litter setup, bowls, scratchers, toys, cozy beds, carrier, grooming, and kitten-proofing with checklist and FAQ.", "image": ["https://limavibe.com/guides/new-kitten-must-haves/img/og.svg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/guides/new-kitten-must-haves/"}, "inLanguage": "en"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do I need to buy before bringing a kitten home?", "acceptedAnswer": {"@type": "Answer", "text": "Litter box and litter, food and water bowls, a scratcher, a few toys, a bed or hideout, and a carrier for the vet trip. Ask the breeder or shelter what food your kitten is on, and ask your vet for feeding advice."}}, {"@type": "Question", "name": "What kind of litter box is best for a kitten?", "acceptedAnswer": {"@type": "Answer", "text": "Look for low sides your kitten can climb over easily, and keep it in a quiet spot. Small kittens can struggle with tall sides. Once your kitten grows, you can switch to a larger box."}}, {"@type": "Question", "name": "How do I stop my kitten from scratching the furniture?", "acceptedAnswer": {"@type": "Answer", "text": "Give them a sturdy scratching post near their favorite spots, praise them for using it and keep their nails trimmed as your vet shows you. Scratching is normal, so redirect it instead of scolding."}}, {"@type": "Question", "name": "How many toys does a kitten need?", "acceptedAnswer": {"@type": "Answer", "text": "A handful is enough, as long as you rotate them. Include one interactive wand for play together, and a few small toys for solo play. Check toys regularly for loose parts."}}, {"@type": "Question", "name": "When can kittens use cat tracks and ball toys?", "acceptedAnswer": {"@type": "Answer", "text": "Follow the maker's guidance on each toy. For example, the Catstages Tower of Tracks listing says it is not recommended for kittens under 12 weeks."}}, {"@type": "Question", "name": "Are the product links affiliate links?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. We describe only what the listing states."}}]}</script>
@@ -400,7 +491,7 @@
       <p class="kicker">Pet-type guide</p>
       <h1>Must-Haves for a New Kitten</h1>
       <p class="lede">A kitten needs surprisingly little to feel at home. Here is a calm, need-by-need shopping list for the first week, with a short kitten-proofing walk-through.</p>
-      <p class="byline">By LimaVibe · Updated 22 December 2026 · 6 min read</p>
+      <p class="byline">By LimaVibe · Updated 23 December 2026 · 6 min read</p>
     </div>
     <figure class="guide-hero">
       <img src="img/hero.svg" alt="A small ginger and white kitten pouncing on a feather wand toy on a cream rug in a bright living room." width="1280" height="720" style="object-position: 50% 50%">
@@ -410,6 +501,90 @@
         <p class="main">As an Amazon Associate I earn from qualifying purchases.</p>
         <p class="sub">Product links on this page are affiliate links (#ad). We may earn a commission if you buy through them, at no extra cost to you. Product details come from the Amazon listings, and we do not invent reviews, ratings or prices. General care tips are not veterinary advice; ask your vet about your pet&#x27;s health.</p>
       </aside>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Top 3 Picks at a Glance</h2>
+      <p class="tpk-sub">Short on time? Start with our three core essentials before reading the full breakdown below.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Best Overall</span>
+          <div class="tpk-media">
+            <img src="../../picks/img/B07W865K8N.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
+          </div>
+          <p class="tpk-why">Full 32-inch woven-sisal scratching post on a wide 16-inch base so your kitten never outgrows a full vertical stretch.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            <a class="tpk-jump" href="#p-B07W865K8N">Read details</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Best Everyday Essential</span>
+          <div class="tpk-media">
+            <img src="../../picks/img/B0BYDT4H99.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
+          </div>
+          <p class="tpk-why">4-in-1 donut bed, tunnel, cave and scratchable felt surface in an Extra Large size built for a growing kitten.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            <a class="tpk-jump" href="#p-B0BYDT4H99">Read details</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Best for Interactive Play</span>
+          <div class="tpk-media">
+            <img src="../../picks/img/B00DOZJZD6.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
+          </div>
+          <p class="tpk-why">36-inch two-piece wand with a swivel-mounted feather lure that mimics bird flight and keeps tiny claws away from hands.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            <a class="tpk-jump" href="#p-B00DOZJZD6">Read details</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Quick Comparison Table</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Product</th><th>Best For</th><th>Pet Size / Stage</th><th>Key Feature</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">SmartCat Ultimate Scratching Post (32&quot;, Gray)</span></td>
+              <td>Vertical scratching</td><td>Kitten through adult</td><td>32″ woven sisal + 16″ base</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a><a class="cmp-jump" href="#p-B07W865K8N">Read details</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</span></td>
+              <td>Hiding, napping &amp; play</td><td>Growing kittens (XL)</td><td>4-in-1 donut cave &amp; tunnel</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a><a class="cmp-jump" href="#p-B0BYDT4H99">Read details</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</span></td>
+              <td>Guided wand play</td><td>All kittens &amp; cats</td><td>36″ pull-apart rod + swivel feather</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a><a class="cmp-jump" href="#p-B00DOZJZD6">Read details</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Catstages Tower of Tracks Interactive Cat Toy</span></td>
+              <td>Independent solo play</td><td>Kittens 12+ weeks</td><td>3-tier track + 6 spinning balls</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a><a class="cmp-jump" href="#p-B00DT2WL26">Read details</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">FurHaven ThermaNAP Self-Warming Cat Mat</span></td>
+              <td>Warm, cozy naps</td><td>All ages</td><td>Electricity-free Mylar + washable</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a><a class="cmp-jump" href="#p-B06XF4YD9Y">Read details</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Youngever 24-Piece Kitten Toy Assortment</span></td>
+              <td>Testing toy styles</td><td>New kittens</td><td>24-piece set + collapsible tunnel</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B077B9PHKD?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a><a class="cmp-jump" href="#p-B077B9PHKD">Read details</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Affiliate links (#ad): clicking opens Amazon US with no extra cost to you. Details come from the product listings; no prices are listed.</p>
+    </section>
       <p>Bringing a kitten home is mostly about a safe room, a good litter spot and things to scratch, climb and chase. Kittens are curious, quick and small enough to squeeze into places you did not know existed, so it helps to set up before they arrive.</p>
       <p>This guide follows the order most people need things: litter, bowls, scratching, play, rest, travel, grooming and kitten-proofing. Start in one small room and add more space as your kitten gains confidence.</p>
       <p>We choose products by reading Amazon listings and describe only what each listing says. We have not tested every item ourselves. For anything about health, vaccinations or feeding, your vet is the right person to ask.</p>
@@ -437,6 +612,10 @@
         <h3>Van Ness Extra Small Open Litter Box (Kitten/Rabbit Size)</h3>
         <p>A compact open pan with low sides for easy entry, sold in a kitten and rabbit size.</p>
         <p class="pick-note">It is small, so most kittens outgrow it quickly.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> Low-sided compact open pan makes stepping in easy for tiny kittens learning litter habits.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Kittens outgrow it quickly—plan to upgrade to a full-size box within a few months.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0002ASCEO?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -450,6 +629,10 @@
       <div>
         <h3>Necoichi Raised Stress-Free Cat Food Bowl</h3>
         <p>A raised porcelain bowl with a non-slip silicone ring, dishwasher and microwave safe, and listed as lead and cadmium free.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> Raised lead- and cadmium-free porcelain with a non-slip ring; dishwasher and microwave safe.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Porcelain can chip if dropped on tile—hand-carry carefully when washing.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B06ZZNTF5F?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -464,6 +647,10 @@
       <div>
         <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
         <p>A tall woven-sisal post on a wide 16-inch base, described as suitable for cats of all sizes.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> 32-inch woven-sisal height on a heavy 16-inch base gives room for a full vertical stretch.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Simple upright post only—pair with a separate perch or cave if your cat likes elevated naps.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -479,6 +666,10 @@
         <h3>Youngever 24-Piece Kitten Toy Assortment</h3>
         <p>A collapsible two-way tunnel, teaser wand, feather toy, fluffy mouse, crinkle balls and springs in one set.</p>
         <p class="pick-note">Supervise play and replace damaged toys promptly.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> 24-piece mix including a collapsible tunnel, wand, springs and crinkle balls to test preferences.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Supervise play with small pieces and retire any toy once it starts to fray.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B077B9PHKD?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -489,6 +680,10 @@
         <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
         <p>A 36-inch two-piece wand with a swivel-mounted feather lure that moves like a bird in flight, for interactive play.</p>
         <p class="pick-note">Put it away when playtime is over.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> 36-inch wand with swivel feather lure moves like a bird and keeps playful claws away from hands.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Always store the wand out of reach after playtime so string and feathers aren&#x27;t chewed.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -499,6 +694,10 @@
         <h3>Catstages Tower of Tracks Interactive Cat Toy</h3>
         <p>Three tiers of tracks with six spinning balls to bat and chase, on a non-slip base for solo play.</p>
         <p class="pick-note">The maker does not recommend it for kittens under 12 weeks.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> Three tiers with six spinning balls on a non-slip base keep cats entertained solo.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Not recommended by the maker for kittens under 12 weeks old.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -513,6 +712,10 @@
       <div>
         <h3>FurHaven ThermaNAP Self-Warming Cat Mat</h3>
         <p>An electricity-free Mylar core reflects your cat&#x27;s own body heat under plush faux fur. Lightweight and machine washable.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> Electricity-free Mylar core reflects body heat under soft faux fur; lightweight and machine washable.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Flat mat design without raised bolsters—great inside a carrier or on a favorite sofa spot.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -523,6 +726,10 @@
         <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
         <p>A donut bed on top with a peekaboo window, a tunnel below, a covered cave and a scratchable felt surface. No tools needed.</p>
         <p class="pick-note">This is the Extra Large size, so it suits a growing kitten.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> Combines donut bed, cave, tunnel and scratchable felt in one tool-free Extra Large unit.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Extra Large footprint takes more floor space than a standard round cat bed.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -537,6 +744,10 @@
         <h3>Sherpa Original Deluxe Pet Carrier (Small, Black)</h3>
         <p>An airline-approved soft carrier, 15 × 10 × 8.5 inches, with mesh ventilation, locking zippers, a washable liner and a shoulder strap.</p>
         <p class="pick-note">Compare the listing&#x27;s size guide with your kitten&#x27;s adult size.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> Airline-approved soft carrier with mesh ventilation, locking zippers and a washable liner.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Small size (15×10×8.5 in)—check the listing&#x27;s size guide against your cat&#x27;s expected adult size.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00063433G?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -551,6 +762,10 @@
       <div>
         <h3>Swihauk Self-Cleaning Slicker Brush</h3>
         <p>Round-head protective bristles and a one-button fur release, for long- or short-haired dogs and cats.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> Round-head bristles for everyday detangling plus one-button fur release.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Made for daily surface grooming rather than deep seasonal undercoat stripping.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -566,6 +781,10 @@
         <h3>Alex Tech 10 ft Split Cord Protector (1/2&quot;, Black)</h3>
         <p>A split sleeve that closes around power, USB and AV cables, can be cut to length, and is marketed to keep cats from chewing cords.</p>
         <p class="pick-note">Still tuck cords out of reach where you can.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Why it works:</strong> 10 ft split sleeve closes cleanly around power and USB cables and trims easily to length.</div>
+          <div class="pw-con"><strong>Watch out:</strong> Adds a protective layer, but still tuck loose cords out of reach wherever possible.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07FW3GTXB?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
         <p class="ad-note">#ad · Affiliate link</p>
       </div>
@@ -652,6 +871,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-22" hidden>2026-12-22</time>
+  <time datetime="2026-12-23" hidden>2026-12-23</time>
 </body>
 </html>

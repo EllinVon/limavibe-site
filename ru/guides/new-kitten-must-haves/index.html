@@ -363,6 +363,97 @@
     .guide-card p { margin: 0; color: var(--muted); }
     .guide-card .more { display: inline-block; margin-top: .8rem; font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 650; color: var(--accent); }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Самое необходимое для нового котёнка: гид по покупкам на первую неделю", "description": "Стартовый гид для котёнка: лоток, миски, когтеточки, игрушки, лежанки, переноска, груминг и подготовка дома с чек-листом и FAQ.", "image": ["https://limavibe.com/guides/new-kitten-must-haves/img/og.svg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/ru/guides/new-kitten-must-haves/"}, "inLanguage": "ru"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что нужно купить до того, как привезти котёнка домой?", "acceptedAnswer": {"@type": "Answer", "text": "Лоток и наполнитель, миски для еды и воды, когтеточку, несколько игрушек, лежанку или укрытие и переноску для поездки к ветеринару. Спросите у заводчика или в приюте, какой корм ест котёнок, а советы по кормлению попросите у ветеринара."}}, {"@type": "Question", "name": "Какой лоток лучше всего подходит котёнку?", "acceptedAnswer": {"@type": "Answer", "text": "Ищите лоток с низкими бортами, через которые котёнок легко перелезет, и поставьте его в тихое место. Маленькие котята могут не справиться с высокими бортами. Когда котёнок подрастёт, можно перейти на лоток побольше."}}, {"@type": "Question", "name": "Как отучить котёнка царапать мебель?", "acceptedAnswer": {"@type": "Answer", "text": "Дайте ему прочную когтеточку рядом с любимыми местами, хвалите, когда он ею пользуется, и подстригайте когти так, как покажет ветеринар. Царапанье — это нормально, поэтому перенаправляйте его, а не ругайте."}}, {"@type": "Question", "name": "Сколько игрушек нужно котёнку?", "acceptedAnswer": {"@type": "Answer", "text": "Хватит нескольких, если менять их по очереди. Включите одну интерактивную удочку для совместной игры и несколько небольших игрушек для игры в одиночку. Регулярно проверяйте игрушки на отрывающиеся детали."}}, {"@type": "Question", "name": "Когда котятам можно играть с игрушками-дорожками и шариками?", "acceptedAnswer": {"@type": "Answer", "text": "Следуйте рекомендациям производителя для каждой игрушки. Например, в карточке Catstages Tower of Tracks сказано, что она не рекомендуется котятам младше 12 недель."}}, {"@type": "Question", "name": "Являются ли ссылки на товары партнёрскими?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Как участники программы Amazon Associates, мы получаем комиссию с соответствующих покупок, и для вас это не повлечёт дополнительных расходов. Мы описываем только то, что указано в карточке товара."}}]}</script>
@@ -400,7 +491,7 @@
       <p class="kicker">Гид по виду питомца</p>
       <h1>Самое необходимое для нового котёнка</h1>
       <p class="lede">Котёнку нужно на удивление немного, чтобы почувствовать себя дома. Вот спокойный список покупок по потребностям на первую неделю и короткий обход дома с точки зрения безопасности для котёнка.</p>
-      <p class="byline">Автор: LimaVibe · Обновлено 22 декабря 2026 · 6 мин чтения</p>
+      <p class="byline">Автор: LimaVibe · Обновлено 23 декабря 2026 · 6 мин чтения</p>
     </div>
     <figure class="guide-hero">
       <img src="../../../guides/new-kitten-must-haves/img/hero.svg" alt="Маленький рыжий с белым котёнок прыгает на игрушку-удочку с перьями на кремовом ковре в светлой гостиной." width="1280" height="720" style="object-position: 50% 50%">
@@ -410,6 +501,90 @@
         <p class="main">Как участник программы Amazon Associates, я получаю комиссию с соответствующих покупок.</p>
         <p class="sub">Ссылки на товары на этой странице являются партнёрскими (#ad). Мы можем получить комиссию, если вы совершите покупку по ним, — для вас это не повлечёт дополнительных расходов. Сведения о товарах взяты из карточек Amazon, а отзывы, рейтинги и цены мы не придумываем. Общие советы по уходу не заменяют консультацию ветеринара; о здоровье питомца спрашивайте своего ветеринара. Оригинальная формулировка: «As an Amazon Associate I earn from qualifying purchases.» Страницы Amazon открываются на английском языке и ведут в американский магазин (amazon.com).</p>
       </aside>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Топ-3 выбора с первого взгляда</h2>
+      <p class="tpk-sub">Мало времени? Начните с трёх ключевых товаров, прежде чем переходить к подробному разбору ниже.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Лучший выбор</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B07W865K8N.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
+          </div>
+          <p class="tpk-why">Высокая когтеточка 32 дюйма из тканого сизаля на широкой базе 16 дюймов — хватит на вырост для полного потягивания.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
+            <a class="tpk-jump" href="#p-B07W865K8N">Подробнее в гайде</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">На каждый день</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B0BYDT4H99.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
+          </div>
+          <p class="tpk-why">Лежанка 4-в-1 с тоннелем, домиком и фетровой поверхностью в размере XL — подойдёт растущему котёнку.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
+            <a class="tpk-jump" href="#p-B0BYDT4H99">Подробнее в гайде</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Для активных игр</span>
+          <div class="tpk-media">
+            <img src="../../../picks/img/B00DOZJZD6.svg" alt="" width="54" height="81" loading="lazy">
+            <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
+          </div>
+          <p class="tpk-why">Разборная удочка 36 дюймов с вращающимся пером, имитирующим полёт птицы, чтобы отучить играть с руками.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
+            <a class="tpk-jump" href="#p-B00DOZJZD6">Подробнее в гайде</a>
+            <p class="tpk-ad">#ad · Amazon US</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Быстрая таблица сравнения</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Товар</th><th>Лучше всего для</th><th>Размер / Возраст</th><th>Ключевая особенность</th><th>Действие</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">SmartCat Ultimate Scratching Post (32&quot;, Gray)</span></td>
+              <td>Вертикальная точка когтей</td><td>От котёнка до взрослой кошки</td><td>Сизаль 32″ + база 16″</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a><a class="cmp-jump" href="#p-B07W865K8N">Подробнее в гайде</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</span></td>
+              <td>Укрытие, сон и игры</td><td>Растущие котята (XL)</td><td>4-в-1: домик, тоннель и лежанка</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a><a class="cmp-jump" href="#p-B0BYDT4H99">Подробнее в гайде</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</span></td>
+              <td>Совместная охота с удочкой</td><td>Все котята и кошки</td><td>Удочка 36″ + вращающееся перо</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a><a class="cmp-jump" href="#p-B00DOZJZD6">Подробнее в гайде</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Catstages Tower of Tracks Interactive Cat Toy</span></td>
+              <td>Самостоятельная игра</td><td>Котята от 12 недель</td><td>3 яруса + 6 шариков</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a><a class="cmp-jump" href="#p-B00DT2WL26">Подробнее в гайде</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">FurHaven ThermaNAP Self-Warming Cat Mat</span></td>
+              <td>Тёплый уютный сон</td><td>Любой возраст</td><td>Mylar без электричества + стирка</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a><a class="cmp-jump" href="#p-B06XF4YD9Y">Подробнее в гайде</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Youngever 24-Piece Kitten Toy Assortment</span></td>
+              <td>Подбор любимых игрушек</td><td>Новые котята</td><td>Набор из 24 шт. + складной тоннель</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.amazon.com/dp/B077B9PHKD?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a><a class="cmp-jump" href="#p-B077B9PHKD">Подробнее в гайде</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Партнёрские ссылки (#ad): ведут на Amazon US без доплаты для вас. Характеристики взяты из карточек товаров; цены не указываются.</p>
+    </section>
       <p>Появление котёнка в доме — это в основном безопасная комната, хорошее место для лотка и вещи, чтобы царапать, лазать и гоняться. Котята любопытны, быстры и достаточно малы, чтобы протиснуться в такие места, о существовании которых вы не подозревали, поэтому лучше подготовиться заранее.</p>
       <p>Гид следует порядку, в котором большинству людей нужны вещи: лоток, миски, когтеточка, игры, отдых, перевозка, груминг и безопасность дома. Начните с одной небольшой комнаты и расширяйте пространство по мере того, как котёнок осваивается.</p>
       <p>Мы выбираем товары, читая карточки на Amazon, и описываем только то, что в них сказано. Мы не пробовали каждый товар сами. По любым вопросам о здоровье, прививках или кормлении лучше всего обратиться к ветеринару.</p>
@@ -437,6 +612,10 @@
         <h3>Van Ness Extra Small Open Litter Box (Kitten/Rabbit Size)</h3>
         <p>Компактный открытый лоток с низкими бортами для лёгкого входа, размер для котят и кроликов.</p>
         <p class="pick-note">Он маленький, поэтому большинство котят быстро из него вырастают.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Низкие бортики и компактный размер упрощают приучение самых маленьких котят.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Котята быстро из него вырастают — через пару месяцев понадобится полноразмерный лоток.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0002ASCEO?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -450,6 +629,10 @@
       <div>
         <h3>Necoichi Raised Stress-Free Cat Food Bowl</h3>
         <p>Приподнятая фарфоровая миска с нескользящим силиконовым кольцом, подходит для посудомоечной машины и микроволновки; в карточке указано, что она не содержит свинца и кадмия.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Приподнятый фарфор без свинца и кадмия с нескользящим кольцом; подходит для посудомойки.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Фарфор может разбиться при падении на плитку — осторожнее при мытье.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B06ZZNTF5F?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -464,6 +647,10 @@
       <div>
         <h3>SmartCat Ultimate Scratching Post (32&quot;, Gray)</h3>
         <p>Высокая когтеточка из плетёного сизаля на широком основании 16 дюймов (около 41 см), по описанию подходит кошкам любого размера.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Высота 32 дюйма из тканого сизаля на устойчивой базе 16 дюймов для полноценного потягивания.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Это только столбик для когтей — для сна на высоте понадобится отдельная лежанка или домик.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07W865K8N?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -479,6 +666,10 @@
         <h3>Youngever 24-Piece Kitten Toy Assortment</h3>
         <p>Складной двусторонний тоннель, дразнилка-удочка, игрушка с перьями, пушистая мышка, шуршащие шарики и пружинки в одном наборе.</p>
         <p class="pick-note">Присматривайте за игрой и сразу заменяйте повреждённые игрушки.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Набор из 24 игрушек со складным тоннелем, удочкой и пружинками — легко понять предпочтения котёнка.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Присматривайте за игрой с мелкими деталями и сразу убирайте повреждённые игрушки.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B077B9PHKD?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -489,6 +680,10 @@
         <h3>GoCat Da Bird Pull-Apart Rod and Feather Teaser (36&quot;)</h3>
         <p>Двухсекционная удочка длиной 36 дюймов (около 91 см) с вращающейся приманкой из перьев, которая движется, как птица в полёте, — для интерактивной игры.</p>
         <p class="pick-note">Убирайте её, когда игра закончена.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Удочка 36 дюймов с вращающимся пером имитирует птицу и бережёт руки от когтей.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> После игры всегда убирайте удочку, чтобы котёнок не грыз шнур и перья.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00DOZJZD6?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -499,6 +694,10 @@
         <h3>Catstages Tower of Tracks Interactive Cat Toy</h3>
         <p>Три яруса дорожек и шесть вращающихся шариков, чтобы бить по ним лапой и гоняться за ними, на нескользящем основании для игры в одиночку.</p>
         <p class="pick-note">Производитель не рекомендует её котятам младше 12 недель.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Три яруса с шестью шариками на нескользящем основании для самостоятельной игры.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Производитель не рекомендует игрушку для котят младше 12 недель.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00DT2WL26?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -513,6 +712,10 @@
       <div>
         <h3>FurHaven ThermaNAP Self-Warming Cat Mat</h3>
         <p>Ядро из майлара без электричества отражает тепло тела самой кошки под плюшевым искусственным мехом. Лёгкий коврик, стирается в машине.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Слой Mylar без электричества отражает тепло тела; лёгкий коврик, можно стирать в машине.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Плоский коврик без бортиков — удобно класть в переноску или на любимое место на диване.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B06XF4YD9Y?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -523,6 +726,10 @@
         <h3>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h3>
         <p>Сверху лежанка-пончик с окошком для подглядывания, ниже тоннель, закрытая пещерка и войлочная поверхность, которую можно царапать. Инструменты не нужны.</p>
         <p class="pick-note">Это размер Extra Large, так что он подойдёт растущему котёнку.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Объединяет лежанку, домик, тоннель и фетр в размере XL — собирается без инструментов.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Размер XL занимает больше места на полу, чем обычная компактная лежанка.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0BYDT4H99?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -537,6 +744,10 @@
         <h3>Sherpa Original Deluxe Pet Carrier (Small, Black)</h3>
         <p>Мягкая переноска, одобренная авиакомпаниями, 15 × 10 × 8,5 дюйма (около 38 × 25 × 22 см), с сетчатой вентиляцией, замками на молниях, стирающейся подкладкой и плечевым ремнём.</p>
         <p class="pick-note">Сверьте таблицу размеров из карточки с размером, который котёнок будет иметь во взрослом возрасте.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Мягкая переноска с вентиляционной сеткой, фиксируемыми молниями и съёмной подстилкой.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Размер Small (15×10×8,5 дюйма) — сверьтесь с таблицей размеров для взрослой кошки.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B00063433G?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -551,6 +762,10 @@
       <div>
         <h3>Swihauk Self-Cleaning Slicker Brush</h3>
         <p>Защитные щетинки с закруглёнными кончиками и сброс шерсти одной кнопкой — для собак и кошек с длинной и короткой шерстью.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Закруглённые зубцы для ежедневного расчёсывания и кнопка сброса шерсти.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Подходит для ежедневного ухода, но не заменит инструмент для густого подшёрстка.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B0CLLRBHQL?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -566,6 +781,10 @@
         <h3>Alex Tech 10 ft Split Cord Protector (1/2&quot;, Black)</h3>
         <p>Разрезная трубка, которая смыкается вокруг силовых, USB- и AV-кабелей, режется по нужной длине и позиционируется как защита кабелей от кошачьих зубов.</p>
         <p class="pick-note">Всё равно по возможности прячьте провода подальше от кошки.</p>
+        <div class="pick-pw">
+          <div class="pw-pro"><strong>Плюс:</strong> Разрезная оплётка 10 футов легко надевается на кабели питания и USB и обрезается по длине.</div>
+          <div class="pw-con"><strong>Обратите внимание:</strong> Дополнительно защищает провода, но свободные кабели всё равно лучше прятать.</div>
+        </div>
         <a class="btn" href="https://www.amazon.com/dp/B07FW3GTXB?tag=skyandmocha-20" rel="sponsored nofollow noopener" target="_blank">Смотреть на Amazon</a>
         <p class="ad-note">#ad · Партнёрская ссылка</p>
       </div>
@@ -652,6 +871,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-22" hidden>2026-12-22</time>
+  <time datetime="2026-12-23" hidden>2026-12-23</time>
 </body>
 </html>
