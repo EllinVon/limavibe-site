@@ -439,6 +439,97 @@
     .tp-ad { font-weight: 400; color: var(--muted); font-size: .78rem; }
     .tp-disc { margin: .8rem 0 0; font-size: .85rem; color: var(--muted); }
 
+    .tpk-sec { margin: 1.5rem 0 2rem; }
+    .tpk-sec h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin: 0 0 .35rem; color: var(--forest); }
+    .tpk-sub { margin: 0 0 1rem; color: var(--muted); font-size: .96rem; }
+    .tpk-grid { display: grid; gap: .95rem; grid-template-columns: 1fr; margin: 0 0 1.45rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 1rem 1.05rem 1.1rem;
+      box-shadow: 0 4px 14px rgba(28,25,21,.04);
+    }
+    .tpk-card.tpk-featured { border-top-color: var(--forest); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .7rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+      padding: .24rem .62rem; border-radius: 999px;
+      background: var(--disclose); color: var(--forest); margin: 0 0 .65rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--forest); color: #fff; }
+    .tpk-media { display: flex; align-items: center; gap: .75rem; margin: 0 0 .55rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 10px; background: #e8dfd2; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.05rem; line-height: 1.28; margin: 0 0 .45rem; color: var(--forest); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .92rem; line-height: 1.46; color: var(--muted); margin: 0 0 .9rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .38rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.35rem; padding: .5rem .85rem; font-size: .9rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .8rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .76rem; color: var(--muted); text-align: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-h { font-size: clamp(1.18rem, 2.6vw, 1.4rem); margin: 0 0 .55rem; color: var(--forest); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      margin: 0 0 .7rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .92rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--forest);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(246, 241, 232, .55); }
+    .cmp-name { font-weight: 650; color: var(--ink); display: block; line-height: 1.3; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #fff; text-decoration: none;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: .82rem; font-weight: 650; padding: .42rem .78rem; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #fff; }
+    .cmp-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .28rem; font-size: .75rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .84rem; color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw {
+      display: grid; gap: .3rem; margin: .45rem 0 .7rem; padding: .58rem .78rem;
+      background: var(--disclose); border-radius: 10px;
+      font-size: .88rem; line-height: 1.38;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pick-pw .pw-pro strong { color: var(--forest); }
+    .pick-pw .pw-con strong { color: var(--accent); }
+
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Wynajem auta na lotniskach w Larnace i Pafos: co warto wiedzieć (2026)", "description": "Odbiór auta na lotnisku w Larnace (LCA) lub Pafos (PFO): stanowiska, busy shuttle, nocne przyloty, kaucje, paliwo i foteliki dziecięce.", "image": ["https://limavibe.com/guides/car-rental-larnaca-paphos-airport/img/og.svg"], "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "publisher": {"@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://limavibe.com/pl/guides/car-rental-larnaca-paphos-airport/"}, "inLanguage": "pl"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/pl/"}, {"@type": "ListItem", "position": 2, "name": "Poradniki", "item": "https://limavibe.com/pl/guides/"}, {"@type": "ListItem", "position": 3, "name": "Wynajem auta na lotniskach w Larnace i Pafos", "item": "https://limavibe.com/pl/guides/car-rental-larnaca-paphos-airport/"}]}</script>
@@ -494,6 +585,69 @@
         <p class="main">Informacja o linkach partnerskich</p>
         <p class="sub">Ten przewodnik zawiera linki partnerskie. Jeśli dokonasz rezerwacji za ich pośrednictwem, LimaVibe może otrzymać prowizję bez dodatkowych kosztów dla Ciebie.</p>
       </aside>
+    <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
+      <h2 id="top-picks-h">Top 3 Wybory na Przylot i Wynajem Auta na Cyprze</h2>
+      <p class="tpk-sub">Lądujesz w Larnace lub Pafos? Sprawdź najszybszy sposób na odbiór auta, transfer z lotniska i internet mobilny.</p>
+      <div class="tpk-grid">
+        <article class="tpk-card tpk-featured">
+          <span class="tpk-badge">Najlepszy na Zwiedzanie</span>
+          <h3>DiscoverCars Cyprus</h3>
+          <p class="tpk-why">Porównaj wypożyczalnie na lotniskach w Larnace i Pafos z przejrzystymi zasadami kaucji i paliwa.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://www.discovercars.com/cyprus?a_aid=ellint" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="car-car-rental-larnaca-paphos-airport" data-placement="top-picks-car">Porównaj auta na Cyprze</a>
+            <p class="tpk-ad">#ad</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Najlepszy na Transfer</span>
+          <h3>Welcome Pickups</h3>
+          <p class="tpk-why">Wygodny odbiór po nocnym locie z wcześniej zarezerwowanym kierowcą śledzącym przylot.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://tpm.lv/S9NS7wM0" target="_blank" rel="sponsored noopener" data-tp-brand="welcomepickups" data-placement="car-car-rental-larnaca-paphos-airport-top-picks" data-ga-event="travelpayouts_click">Zarezerwuj transfer</a>
+            <p class="tpk-ad">#ad</p>
+          </div>
+        </article>
+        <article class="tpk-card">
+          <span class="tpk-badge">Najlepszy Internet</span>
+          <h3>Yesim eSIM</h3>
+          <p class="tpk-why">Miej nawigację GPS i potwierdzenia rezerwacji online od razu po lądowaniu na Cyprze.</p>
+          <div class="tpk-actions">
+            <a class="btn" href="https://yesim.tpm.lv/41dQ5Ave" target="_blank" rel="sponsored noopener" data-tp-brand="yesim" data-placement="car-car-rental-larnaca-paphos-airport-top-picks" data-ga-event="travelpayouts_click">Sprawdź eSIM Cypr</a>
+            <p class="tpk-ad">#ad</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="cmp-h">Szybkie Porównanie Opcji na Przylot</h3>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead><tr><th>Opcja</th><th>Najlepsza do</th><th>Kiedy rezerwować</th><th>Akcja</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="cmp-name">DiscoverCars</span></td>
+              <td>Plaże, góry Troodos i objazd wyspy</td><td>Z wyprzedzeniem (szczególnie latem)</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://www.discovercars.com/cyprus?a_aid=ellint" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="car-car-rental-larnaca-paphos-airport" data-placement="cmp-car">Porównaj</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Welcome Pickups</span></td>
+              <td>Późne przyloty i dojazd pod hotel</td><td>Min. 24 godziny przed przylotem</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://tpm.lv/S9NS7wM0" target="_blank" rel="sponsored noopener" data-tp-brand="welcomepickups" data-placement="car-car-rental-larnaca-paphos-airport-cmp" data-ga-event="travelpayouts_click">Transfer</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">Yesim eSIM</span></td>
+              <td>Nawigacja GPS i internet po przylocie</td><td>Przed wylotem na domowym Wi-Fi</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://yesim.tpm.lv/41dQ5Ave" target="_blank" rel="sponsored noopener" data-tp-brand="yesim" data-placement="car-car-rental-larnaca-paphos-airport-cmp" data-ga-event="travelpayouts_click">Zobacz eSIM</a></td>
+            </tr>
+            <tr>
+              <td><span class="cmp-name">AirHelp</span></td>
+              <td>Odszkodowania za opóźniony lot UE</td><td>Po zakłóconym locie</td>
+              <td class="cmp-act"><a class="cmp-btn" href="https://airhelp.tpm.lv/677t06tl" target="_blank" rel="sponsored noopener" data-tp-brand="airhelp" data-placement="car-car-rental-larnaca-paphos-airport-cmp" data-ga-event="travelpayouts_click">Sprawdź lot</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tpk-disc" role="note">Linki partnerskie (#ad): rezerwacja przez te linki wspiera LimaVibe bez żadnych dodatkowych kosztów.</p>
+    </section>
+
       <p>Mieszkam w Limassol, pomiędzy obydwoma lotniskami. Larnaka (LCA) to port, na którym ląduje większość lotów, a Pafos (PFO) to wygodny wybór na zachód wyspy. Oba lotniska są niewielkie i proste, ale pierwszy odbiór wynajętego auta bywa mylący, ponieważ część firm ma biuro w terminalu, a inne wysyłają busa shuttle. Oto czego się spodziewać na podstawie informacji samych lotnisk oraz instrukcji odbioru publikowanych przez wypożyczalnie.</p>
       <div class="guide-cta">
         <p><strong>Porównaj odbiory na lotniskach w Larnace i Pafos:</strong></p>
