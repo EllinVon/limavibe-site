@@ -331,6 +331,11 @@
     .tool-card .ext-note { margin: .45rem 0 0; font-size: .85rem; color: var(--muted); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
     .tools-fine { max-width: 46rem; color: var(--muted); font-size: .95rem; }
     .tools-fine p { margin: 0 0 .6rem; }
+    .tv-banner { display: grid; gap: 1rem; align-items: center; grid-template-columns: 1fr; background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--forest); border-radius: 16px; padding: 1.15rem 1.25rem; margin: 0 0 1.5rem; }
+    @media (min-width: 760px) { .tv-banner { grid-template-columns: 1.6fr 1fr; } }
+    .tv-banner h2 { font-size: 1.3rem; margin: 0 0 .4rem; color: var(--forest); }
+    .tv-banner p { margin: 0; color: var(--muted); }
+    .tv-cta .tv-disc { margin: .5rem 0 0; font-size: .85rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
 
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Торговые инструменты", "url": "https://limavibe.com/ru/trading-tools/", "inLanguage": "ru", "description": "Четыре инструмента MetaTrader 5 для золота и серебра в MQL5 Market: GoldSilver Edge, GoldSilver Context, EA Fleet Guard и R Multiple.", "hasPart": [{"@type": "WebPage", "name": "GoldSilver Edge", "url": "https://www.mql5.com/en/market/product/207206"}, {"@type": "WebPage", "name": "GoldSilver Context", "url": "https://www.mql5.com/en/market/product/207745"}, {"@type": "WebPage", "name": "EA Fleet Guard MT5", "url": "https://www.mql5.com/en/market/product/207807"}, {"@type": "WebPage", "name": "R Multiple Trade Manager MT5", "url": "https://www.mql5.com/en/market/product/207947"}]}</script>
@@ -423,6 +428,17 @@
           <p class="ext-note">Откроется в новой вкладке на mql5.com</p>
         </article>
     </div>
+    <section class="tv-banner" aria-labelledby="tv-h">
+      <div class="tv-text">
+        <span class="tool-type">Спутник для графиков</span>
+        <h2 id="tv-h">Планируйте сделки в TradingView</h2>
+        <p>Дополните инструменты MetaTrader 5 выше платформой TradingView: графики на разных таймфреймах, инструменты рисования, оповещения и скринеры рынка прямо в браузере.</p>
+      </div>
+      <div class="tv-cta">
+        <a class="btn" href="https://www.tradingview.com/?aff_id=150856&amp;aff_sub=ru&amp;source=limavibe-trading-tools" target="_blank" rel="sponsored noopener" data-ga-event="tradingview_click">Открыть TradingView</a>
+        <p class="tv-disc">Партнёрская ссылка: мы можем получить комиссию, если вы перейдёте на платный план, без дополнительных затрат для вас.</p>
+      </div>
+    </section>
     <div class="tools-fine">
       <p>Платформа и покупка: покупки и загрузки проходят через MQL5 Market, а не через LimaVibe. Нужны терминал MetaTrader 5 и счёт у брокера.</p>
       <p>MetaTrader и MQL5 — названия, принадлежащие их владельцам. LimaVibe не связан с MetaQuotes и не одобрен ею.</p>
@@ -456,6 +472,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-22" hidden>2026-12-22</time>
+  <time datetime="2026-12-23" hidden>2026-12-23</time>
 </body>
 </html>
