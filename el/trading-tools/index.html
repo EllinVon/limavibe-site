@@ -319,7 +319,12 @@
     }
     .risk-note h2 { margin: 0 0 .3rem; font-size: 1.05rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
     .risk-note p { margin: 0; }
-    .tools-grid { display: grid; gap: 1.1rem; grid-template-columns: 1fr; margin: 0 0 1.5rem; }
+    .tools-hero { margin: 0 0 1.65rem; border-radius: 18px; overflow: hidden; box-shadow: 0 14px 36px rgba(14,18,26,.16); background: #0e121a; }
+    .tools-hero img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 360px; object-fit: cover; }
+    .tools-grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; margin: 0 0 1.5rem; }
+    .tool-shot { display: block; margin: 0 0 .95rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(44,74,62,.16); background: #0e121a; box-shadow: 0 6px 18px rgba(14,18,26,.12); }
+    .tool-shot img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; transition: transform .25s ease; }
+    .tool-shot:hover img { transform: scale(1.02); }
     @media (min-width: 760px) { .tools-grid { grid-template-columns: 1fr 1fr; } }
     .tool-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.15rem 1.2rem 1.25rem; }
     .tool-top { display: flex; align-items: center; gap: .9rem; margin: 0 0 .7rem; }
@@ -469,6 +474,9 @@
         <p>Οι συναλλαγές ενέχουν κίνδυνο και μπορεί να χάσετε χρήματα. Τα εργαλεία αυτά δεν εγγυώνται κέρδη και δεν αποτελούν επενδυτική συμβουλή. Δοκιμάστε πρώτα σε demo λογαριασμό και μην ρισκάρετε ποτέ χρήματα που δεν αντέχετε να χάσετε. Οι προηγούμενες επιδόσεις δεν εγγυώνται μελλοντικά αποτελέσματα.</p>
       </aside>
     </div>
+    <figure class="tools-hero">
+      <img src="../../trading-tools/img/hero.svg" alt="Σκοτεινό γραφείο συναλλαγών με δύο οθόνες διαγραμμάτων το σούρουπο" width="1200" height="675" fetchpriority="high" decoding="async">
+    </figure>
     <section class="tpk-sec" id="top-picks" aria-labelledby="top-picks-h">
       <h2 id="top-picks-h">Τα 3 Κορυφαία Εργαλεία Trading με μια Ματιά</h2>
       <p class="tpk-sub">Επιλέξτε το κατάλληλο εργαλείο MetaTrader 5 ή πλατφόρμα διαγραμμάτων για τη ροή εργασίας σας και συγκρίνετε και τα πέντε παρακάτω.</p>
@@ -538,6 +546,9 @@
     </section>
     <div class="tools-grid">
         <article class="tool-card">
+          <a class="tool-shot" href="https://www.mql5.com/en/market/product/207206" target="_blank" rel="noopener" data-product="207206">
+            <img src="../../trading-tools/img/207206.svg" alt="Διάγραμμα GoldSilver Edge EA με φίλτρο τάσης, είσοδο σε διόρθωση και ATR stop-loss στο MetaTrader 5" width="900" height="540" loading="lazy" decoding="async">
+          </a>
           <div class="tool-top">
             <svg class="tool-icon" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#2c4a3e"/><path d="M10 46 L22 34 L30 40 L40 24 L46 30 L55 17" fill="none" stroke="#f6f1e8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="55" cy="17" r="4" fill="#c9a24a"/><path d="M10 52h44" stroke="#8b3d24" stroke-width="2.4" stroke-dasharray="3 4" stroke-linecap="round"/></svg>
             <div>
@@ -550,6 +561,9 @@
           <p class="ext-note">Ανοίγει σε νέα καρτέλα στο mql5.com</p>
         </article>
         <article class="tool-card">
+          <a class="tool-shot" href="https://www.mql5.com/en/market/product/207745" target="_blank" rel="noopener" data-product="207745">
+            <img src="../../trading-tools/img/207745.svg" alt="Ζωντανό διάγραμμα MetaTrader 5 του GoldSilver Context με ζώνες συνεδριών και πίνακα κατάστασης" width="900" height="540" loading="lazy" decoding="async">
+          </a>
           <div class="tool-top">
             <svg class="tool-icon" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#2c4a3e"/><circle cx="26" cy="32" r="15" fill="#c9a24a"/><circle cx="40" cy="32" r="15" fill="#c3c7c2" fill-opacity=".92"/><path d="M33 19.4a15 15 0 0 1 0 25.2a15 15 0 0 1 0-25.2z" fill="#f6f1e8" fill-opacity=".55"/></svg>
             <div>
@@ -562,6 +576,9 @@
           <p class="ext-note">Ανοίγει σε νέα καρτέλα στο mql5.com</p>
         </article>
         <article class="tool-card">
+          <a class="tool-shot" href="https://www.mql5.com/en/market/product/207807" target="_blank" rel="noopener" data-product="207807">
+            <img src="../../trading-tools/img/207807.svg" alt="Ζωντανό διάγραμμα MetaTrader 5 του EA Fleet Guard MT5 με πίνακα κινδύνου λογαριασμού" width="900" height="540" loading="lazy" decoding="async">
+          </a>
           <div class="tool-top">
             <svg class="tool-icon" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#2c4a3e"/><path d="M32 10 L50 17 V31 C50 43 42 51 32 55 C22 51 14 43 14 31 V17 Z" fill="#f6f1e8"/><path d="M23.5 32.5 L30 39 L41 25" fill="none" stroke="#8b3d24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <div>
@@ -574,6 +591,9 @@
           <p class="ext-note">Ανοίγει σε νέα καρτέλα στο mql5.com</p>
         </article>
         <article class="tool-card">
+          <a class="tool-shot" href="https://www.mql5.com/en/market/product/207947" target="_blank" rel="noopener" data-product="207947">
+            <img src="../../trading-tools/img/207947.svg" alt="Ζωντανό διάγραμμα MetaTrader 5 του R Multiple Trade Manager MT5 με υπολογισμό lot και γραμμές SL/TP" width="900" height="540" loading="lazy" decoding="async">
+          </a>
           <div class="tool-top">
             <svg class="tool-icon" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#2c4a3e"/><path d="M12 48h40" stroke="#f6f1e8" stroke-width="3" stroke-linecap="round"/><path d="M16 48V38M26 48V32M36 48V24M46 48V16" stroke="#c9a24a" stroke-width="4" stroke-linecap="round"/><path d="M12 38h8" stroke="#8b3d24" stroke-width="2.4" stroke-linecap="round"/></svg>
             <div>
