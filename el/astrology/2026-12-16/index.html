@@ -8,6 +8,18 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('lv_cookie_consent') === 'analytics') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-F0KEN3M4F1', { page_language: 'el' });
     document.addEventListener('click', function (e) {
@@ -27,6 +39,7 @@
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
     }, true);
   </script>
+  <script src="../../../assets/consent.js" defer></script>
   <title>Κεριά και ιστορίες κάτω από έναν… (16 Δεκ 2026) | LimaVibe</title>
   <meta name="description" content="Η κοσμική διάθεση της ημέρας είναι μια κρυμμένη γωνιά διαβάσματος: ψηλά ράφια γεμάτα αγαπημένα βιβλία, μια απαλή λάμψη στη γωνία και ένα ταβάνι…">
   <link rel="canonical" href="https://limavibe.com/el/astrology/2026-12-16/">
@@ -746,6 +759,17 @@
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p class="foot-legal">
+        <a href="../../about/">Σχετικά</a>
+        ·
+        <a href="../../contact/">Επικοινωνία</a>
+        ·
+        <a href="../../privacy/">Απόρρητο</a>
+        ·
+        <a href="../../disclosure/">Δήλωση Συνεργασιών</a>
+        ·
+        <button type="button" class="foot-cookie-btn" onclick="window.lvOpenCookieSettings&&window.lvOpenCookieSettings()">Ρυθμίσεις cookies</button>
       </p>
       <p>Ως συνεργάτης της Amazon (Amazon Associate) κερδίζω από πωλήσεις που πληρούν τις προϋποθέσεις. #ad</p>
       <p class="fine">Οι σύνδεσμοι προϊόντων σε αυτή τη σελίδα είναι σύνδεσμοι συνεργάτη (affiliate, #ad). Ενδέχεται να κερδίσω προμήθεια αν αγοράσετε μέσω αυτών, χωρίς επιπλέον κόστος για εσάς. Τα ονόματα, τα χαρακτηριστικά και οι περιγραφές προέρχονται από την καταχώριση του προϊόντος και από τα δημοσιευμένα κείμενα των pins μας. Δεν επινοώ κριτικές, βαθμολογίες ή τιμές. Πρωτότυπη διατύπωση της δήλωσης: «As an Amazon Associate I earn from qualifying purchases.» Οι σελίδες της Amazon είναι στα αγγλικά και οδηγούν στο αμερικανικό κατάστημα (amazon.com).</p>
