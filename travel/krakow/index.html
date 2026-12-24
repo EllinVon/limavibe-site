@@ -481,6 +481,17 @@
     .tp-ad { font-weight: 400; color: var(--muted); font-size: .74rem; }
     .tp-disc { margin: .9rem 0 0; font-size: .82rem; color: var(--muted); }
 
+
+    .more-dest { margin: 2.5rem 0 1.75rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+    .more-dest h2 { font-size: clamp(1.5rem, 3vw, 1.95rem); margin: 0 0 1.15rem; color: var(--ink); }
+    .more-dest-grid { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+    @media (min-width: 640px) { .more-dest-grid { grid-template-columns: 1fr 1fr; } }
+    .more-dest-card { display: flex; align-items: center; gap: .95rem; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: .75rem; box-shadow: var(--shadow-card); transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+    .more-dest-card:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-hover); color: var(--ink); }
+    .more-dest-card img { width: 108px; height: 68px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: #EAE4D9; }
+    .more-dest-meta { display: flex; flex-direction: column; gap: .18rem; min-width: 0; }
+    .more-dest-meta strong { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; line-height: 1.15; color: var(--ink); }
+    .more-dest-meta span { font-size: .86rem; color: var(--muted); }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Kraków, Poland Travel Guide | LimaVibe","description":"A practical editorial guide to Kraków: best seasons, neighbourhoods to stay, Wawel, Kazimierz, Wieliczka Salt Mine, a 3-day itinerary and day-trip tips.","inLanguage":"en","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"LimaVibe","url":"https://limavibe.com/"},"publisher":{"@type":"Organization","name":"LimaVibe","url":"https://limavibe.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://limavibe.com/travel/krakow/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LimaVibe","item":"https://limavibe.com/"},{"@type":"ListItem","position":2,"name":"Travel","item":"https://limavibe.com/travel/"},{"@type":"ListItem","position":3,"name":"Kraków, Poland","item":"https://limavibe.com/travel/krakow/"}]}</script>
@@ -617,6 +628,15 @@
       <script>document.currentScript.parentNode.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-tp-brand]');if(a&&typeof gtag==='function')gtag('event','travelpayouts_click',{brand:a.getAttribute('data-tp-brand'),placement:a.getAttribute('data-placement')||'',page_language:'en'});});</script>
     </section>
     <p class="tr-note">Opening hours, entry rules and transport timetables change. Check official sources before you travel.</p>
+        <section class="more-dest" aria-labelledby="more-dest-heading">
+      <h2 id="more-dest-heading">More destinations</h2>
+      <div class="more-dest-grid">
+        <a class="more-dest-card" href="../vienna/"><img src="../img/vienna.svg" alt="Vienna, Austria" width="216" height="136" loading="lazy" decoding="async"><span class="more-dest-meta"><strong>Vienna, Austria</strong><span>Palaces &amp; culture</span></span></a>
+        <a class="more-dest-card" href="../hallstatt/"><img src="../img/hallstatt.svg" alt="Hallstatt, Austria" width="216" height="136" loading="lazy" decoding="async"><span class="more-dest-meta"><strong>Hallstatt, Austria</strong><span>Alpine lake &amp; mountains</span></span></a>
+        <a class="more-dest-card" href="../paris/"><img src="../img/paris.svg" alt="Paris, France" width="216" height="136" loading="lazy" decoding="async"><span class="more-dest-meta"><strong>Paris, France</strong><span>City &amp; architecture</span></span></a>
+        <a class="more-dest-card" href="../london-uk/"><img src="../img/london-uk.svg" alt="London, UK" width="216" height="136" loading="lazy" decoding="async"><span class="more-dest-meta"><strong>London, UK</strong><span>Thames &amp; museums</span></span></a>
+      </div>
+    </section>
     <a class="tr-back" href="../">← All travel guides</a>
     </div>
     </article>
