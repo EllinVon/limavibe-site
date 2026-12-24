@@ -8,6 +8,18 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('lv_cookie_consent') === 'analytics') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-F0KEN3M4F1', { page_language: 'pl' });
     document.addEventListener('click', function (e) {
@@ -27,6 +39,7 @@
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'pl' });
     }, true);
   </script>
+  <script src="../../../assets/consent.js" defer></script>
   <title>Blask świec i opowieści pod… (16 gru 2026) | LimaVibe</title>
   <meta name="description" content="Dzisiejszy kosmiczny klimat to ukryty kącik do czytania: wysokie półki pełne ukochanych książek, łagodny blask w rogu i sufit pomalowany sierpem księżyca…">
   <link rel="canonical" href="https://limavibe.com/pl/astrology/2026-12-16/">
@@ -746,6 +759,17 @@
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p class="foot-legal">
+        <a href="../../about/">O stronie</a>
+        ·
+        <a href="../../contact/">Kontakt</a>
+        ·
+        <a href="../../privacy/">Prywatność</a>
+        ·
+        <a href="../../disclosure/">Ujawnienie partnerskie</a>
+        ·
+        <button type="button" class="foot-cookie-btn" onclick="window.lvOpenCookieSettings&&window.lvOpenCookieSettings()">Ustawienia plików cookie</button>
       </p>
       <p>Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach. #ad</p>
       <p class="fine">Linki do produktów na tej stronie są linkami afiliacyjnymi (#ad). Mogę otrzymać prowizję, jeśli dokonasz zakupu za ich pośrednictwem, bez dodatkowych kosztów dla Ciebie. Nazwy, cechy i opisy pochodzą z ofert produktów oraz z naszych opublikowanych opisów pinów. Nie wymyślam opinii, ocen ani cen. Oryginalne sformułowanie: „As an Amazon Associate I earn from qualifying purchases.” Strony Amazon są w języku angielskim i prowadzą do sklepu w USA (amazon.com).</p>
