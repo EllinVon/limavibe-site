@@ -8,6 +8,18 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('lv_cookie_consent') === 'analytics') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-F0KEN3M4F1', { page_language: 'ru' });
     document.addEventListener('click', function (e) {
@@ -27,6 +39,7 @@
       else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'ru' });
     }, true);
   </script>
+  <script src="../../../assets/consent.js" defer></script>
   <title>Отблески камина и окно зодиака (14 дек 2026) | LimaVibe</title>
   <meta name="description" content="Космическое настроение дня — зимний камин, сияющий, как шкатулка с драгоценностями: отблески огня танцуют на бархатном ковре, на каминной полке…">
   <link rel="canonical" href="https://limavibe.com/ru/astrology/2026-12-14/">
@@ -746,6 +759,17 @@
         <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Бесплатный гид</a>
         ·
         <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p class="foot-legal">
+        <a href="../../about/">О сайте</a>
+        ·
+        <a href="../../contact/">Контакты</a>
+        ·
+        <a href="../../privacy/">Конфиденциальность</a>
+        ·
+        <a href="../../disclosure/">Раскрытие партнёрств</a>
+        ·
+        <button type="button" class="foot-cookie-btn" onclick="window.lvOpenCookieSettings&&window.lvOpenCookieSettings()">Настройки cookie</button>
       </p>
       <p>Как участник программы Amazon Associates, я получаю комиссию с соответствующих покупок. #ad</p>
       <p class="fine">Ссылки на товары на этой странице являются партнёрскими (#ad). Я могу получить комиссию, если вы совершите покупку по ним, — для вас это не повлечёт дополнительных расходов. Названия, характеристики и описания взяты из карточек товаров и наших опубликованных текстов для пинов. Я не придумываю отзывы, рейтинги и цены. Оригинальная формулировка: «As an Amazon Associate I earn from qualifying purchases.» Страницы Amazon открываются на английском языке и ведут в американский магазин (amazon.com).</p>
