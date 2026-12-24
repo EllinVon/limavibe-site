@@ -40,8 +40,8 @@
     }, true);
   </script>
   <script src="../assets/consent.js" defer></script>
-  <title>LimaVibe — Planery, Przewodniki i Produkty dla Zwierząt</title>
-  <meta name="description" content="LimaVibe: cyfrowe planery, przewodniki po Cyprze i miastach oraz polecane akcesoria dla psów i kotów. Zawiera linki partnerskie.">
+  <title>LimaVibe — Produkty dla Zwierząt, Przewodniki po Europie i Narzędzia MT5</title>
+  <meta name="description" content="Niezależne akcesoria dla psów i kotów, przewodniki po Cyprze i Europie oraz narzędzia MetaTrader 5 od LimaVibe.">
   <link rel="canonical" href="https://limavibe.com/pl/">
   <link rel="alternate" hreflang="en" href="https://limavibe.com/">
   <link rel="alternate" hreflang="el" href="https://limavibe.com/el/">
@@ -61,15 +61,15 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="el_GR">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="LimaVibe — Planery, Przewodniki i Produkty dla Zwierząt">
-  <meta property="og:description" content="LimaVibe: cyfrowe planery, przewodniki po Cyprze i miastach oraz polecane akcesoria dla psów i kotów. Zawiera linki partnerskie.">
+  <meta property="og:title" content="LimaVibe — Produkty dla Zwierząt, Przewodniki po Europie i Narzędzia MT5">
+  <meta property="og:description" content="Niezależne akcesoria dla psów i kotów, przewodniki po Cyprze i Europie oraz narzędzia MetaTrader 5 od LimaVibe.">
   <meta property="og:url" content="https://limavibe.com/pl/">
   <meta property="og:image" content="https://limavibe.com/img/og.svg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LimaVibe — Planery, Przewodniki i Produkty dla Zwierząt">
-  <meta name="twitter:description" content="LimaVibe: cyfrowe planery, przewodniki po Cyprze i miastach oraz polecane akcesoria dla psów i kotów. Zawiera linki partnerskie.">
+  <meta name="twitter:title" content="LimaVibe — Produkty dla Zwierząt, Przewodniki po Europie i Narzędzia MT5">
+  <meta name="twitter:description" content="Niezależne akcesoria dla psów i kotów, przewodniki po Cyprze i Europie oraz narzędzia MetaTrader 5 od LimaVibe.">
   <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
   <script>
     document.addEventListener('DOMContentLoaded', function () {
@@ -526,8 +526,18 @@
       .tools-banner-photo { width: 100%; height: auto; aspect-ratio: 16 / 9; }
     }
 
+
+    .home-travel-grid { display: grid; gap: 1.15rem; grid-template-columns: 1fr; }
+    @media (min-width: 640px) { .home-travel-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 960px) { .home-travel-grid { grid-template-columns: repeat(3, 1fr); } }
+    .home-city-card { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-card); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .home-city-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); color: var(--ink); }
+    .home-city-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #EAE4D9; }
+    .home-city-body { padding: .95rem 1.1rem 1.1rem; display: flex; flex-direction: column; gap: .2rem; }
+    .home-city-body strong { font-family: var(--font-display); font-size: 1.38rem; font-weight: 600; line-height: 1.15; color: var(--ink); }
+    .home-city-body span { font-size: .88rem; color: var(--muted); }
   </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "LimaVibe", "url": "https://limavibe.com/pl/", "inLanguage": "pl", "description": "LimaVibe: cyfrowe planery, przewodniki po Cyprze i miastach oraz polecane akcesoria dla psów i kotów. Zawiera linki partnerskie."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "LimaVibe", "url": "https://limavibe.com/pl/", "inLanguage": "pl", "description": "Niezależne akcesoria dla psów i kotów, przewodniki po Cyprze i Europie oraz narzędzia MetaTrader 5 od LimaVibe."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/", "logo": "https://limavibe.com/favicon.svg"}</script>
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
   (function () {
@@ -570,7 +580,7 @@
       <div class="hero-copy">
         <p class="kicker">Witaj</p>
         <h1>LimaVibe</h1>
-        <p class="lede">Cyfrowe planery i dzienniki oraz starannie wybrana lista praktycznych produktów dla psów i kotów.</p>
+        <p class="lede">Wybrane akcesoria dla psów i kotów, niezależne przewodniki po Cyprze i Europie oraz narzędzia MetaTrader 5.</p>
       </div>
     </div>
   </header>
@@ -698,6 +708,40 @@
           </div>
           <a class="btn" href="trading-tools/" data-ga-event="tools_banner_click">Zobacz narzędzia</a>
         </div>
+      </div>
+    </section>
+
+    <section class="band home-travel-band" aria-labelledby="featured-travel-heading">
+      <div class="wrap">
+        <h2 id="featured-travel-heading">Polecane przewodniki podróżnicze</h2>
+        <p class="note">Niezależne przewodniki po miastach Cypru i Europy z prawdziwymi zdjęciami, logistyką i praktycznymi linkami.</p>
+        <div class="home-travel-grid">
+          <a class="home-city-card" href="travel/limassol-cyprus/">
+            <img src="../travel/img/limassol-cyprus.svg" alt="Limassol, Cypr" width="640" height="400" loading="lazy" decoding="async">
+            <span class="home-city-body"><strong>Limassol, Cypr</strong><span>Wybrzeże Morza Śródziemnego</span></span>
+          </a>
+          <a class="home-city-card" href="travel/paris/">
+            <img src="../travel/img/paris.svg" alt="Paryż, Francja" width="640" height="400" loading="lazy" decoding="async">
+            <span class="home-city-body"><strong>Paryż, Francja</strong><span>Miasto i architektura</span></span>
+          </a>
+          <a class="home-city-card" href="travel/vienna/">
+            <img src="../travel/img/vienna.svg" alt="Wiedeń, Austria" width="640" height="400" loading="lazy" decoding="async">
+            <span class="home-city-body"><strong>Wiedeń, Austria</strong><span>Pałace i kultura</span></span>
+          </a>
+          <a class="home-city-card" href="travel/hallstatt/">
+            <img src="../travel/img/hallstatt.svg" alt="Hallstatt, Austria" width="640" height="400" loading="lazy" decoding="async">
+            <span class="home-city-body"><strong>Hallstatt, Austria</strong><span>Alpejskie jezioro i góry</span></span>
+          </a>
+          <a class="home-city-card" href="travel/krakow/">
+            <img src="../travel/img/krakow.svg" alt="Kraków, Polska" width="640" height="400" loading="lazy" decoding="async">
+            <span class="home-city-body"><strong>Kraków, Polska</strong><span>Stare Miasto i historia</span></span>
+          </a>
+          <a class="home-city-card" href="travel/athens-greece/">
+            <img src="../travel/img/athens-greece.svg" alt="Ateny, Grecja" width="640" height="400" loading="lazy" decoding="async">
+            <span class="home-city-body"><strong>Ateny, Grecja</strong><span>Akropol i wyspy</span></span>
+          </a>
+        </div>
+        <p class="see-all"><a class="btn" href="travel/">Zobacz wszystkie 8 przewodników</a></p>
       </div>
     </section>
 
