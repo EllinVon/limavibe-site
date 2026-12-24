@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('lv_cookie_consent') === 'analytics') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'el' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'el' });
+    }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'el' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'el' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
+    }, true);
+  </script>
+  <script src="../../assets/consent.js" defer></script>
+  <title>Επικοινωνία με το LimaVibe — Ερωτήσεις, Διορθώσεις &amp; GDPR</title>
+  <meta name="description" content="Επικοινωνήστε με τον Ellin Tsantidis στο LimaVibe για ερωτήσεις, διορθώσεις οδηγών, συνεργασίες ή αιτήματα απορρήτου GDPR.">
+  <link rel="canonical" href="https://limavibe.com/el/contact/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/contact/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/contact/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/contact/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/contact/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/contact/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#151412">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:title" content="Επικοινωνία με το LimaVibe — Ερωτήσεις, Διορθώσεις &amp; GDPR">
+  <meta property="og:description" content="Επικοινωνήστε με τον Ellin Tsantidis στο LimaVibe για ερωτήσεις, διορθώσεις οδηγών, συνεργασίες ή αιτήματα απορρήτου GDPR.">
+  <meta property="og:url" content="https://limavibe.com/el/contact/">
+  <meta property="og:image" content="https://limavibe.com/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Επικοινωνία με το LimaVibe — Ερωτήσεις, Διορθώσεις &amp; GDPR">
+  <meta name="twitter:description" content="Επικοινωνήστε με τον Ellin Tsantidis στο LimaVibe για ερωτήσεις, διορθώσεις οδηγών, συνεργασίες ή αιτήματα απορρήτου GDPR.">
+  <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #FAF8F4;
+      --ink: #151412;
+      --muted: #59544C;
+      --card: #FFFFFF;
+      --line: rgba(182, 145, 84, 0.24);
+      --line-strong: rgba(182, 145, 84, 0.48);
+      --gold: #B69154;
+      --gold-text: #8C6A32;
+      --accent: #8C6A32;
+      --accent-hover: #705222;
+      --forest: #151412;
+      --forest-hover: #2C2924;
+      --disclose: #F3EFE6;
+      --focus: #B69154;
+      --font-display: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --shadow-card: 0 12px 36px rgba(20, 18, 15, 0.05);
+      --shadow-hover: 0 18px 44px rgba(20, 18, 15, 0.09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--line-strong); transition: color .2s ease, border-color .2s ease; }
+    a:hover { color: var(--gold-text); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: var(--card);
+      color: var(--ink);
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 50; }
+    .wrap {
+      width: min(72rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: var(--font-sans);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-text);
+      margin: 0 0 .55rem;
+    }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.012em;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: .95rem 0;
+    }
+    .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      text-decoration: none;
+      color: inherit;
+    }
+    .topnav .wordmark {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .logo-mark { height: 34px; width: 34px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .45rem; vertical-align: middle; font-family: var(--font-display); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 28px; width: 28px; } .topnav .wordmark { font-size: 1.15rem; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .15rem .3rem;
+      font-family: var(--font-sans);
+      font-size: .74rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .42rem .72rem;
+      border-radius: 999px;
+      transition: color .2s ease, background .2s ease, opacity .2s ease;
+    }
+    .nav-links a:hover { color: inherit; opacity: .82; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1.5px 0 var(--gold);
+    }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .82rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--ink); }
+    .site-header .nav-links a:hover { color: var(--gold-text); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: .9rem 1.15rem;
+      margin: 0 0 1.6rem;
+    }
+    .disclose p { margin: 0; font-size: .92rem; }
+    .disclose .main { font-weight: 600; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .88rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--line-strong);
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #EAE4D9;
+    }
+    .card-body {
+      padding: 1.15rem 1.25rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.32rem;
+      line-height: 1.22;
+      margin: 0 0 .5rem;
+      color: var(--ink);
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1.05rem;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.7rem;
+      padding: .68rem 1.35rem;
+      background: var(--forest);
+      color: #FAF8F4;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover { background: var(--forest-hover); color: #FFFFFF; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(20,18,15,.14); }
+    .btn-accent { background: var(--accent); color: #FFFFFF; }
+    .btn-accent:hover { background: var(--accent-hover); color: #FFFFFF; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: var(--font-sans);
+      font-size: .78rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2.25rem 0 3rem;
+      color: var(--muted);
+      font-size: .9rem;
+      margin-top: clamp(3rem, 6vw, 4.5rem);
+    }
+    footer p { margin: 0 0 .65rem; }
+    footer .fine { font-size: .84rem; max-width: 48rem; line-height: 1.6; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .38rem .72rem; border-radius: 999px;
+      border: 1px solid var(--line-strong); line-height: 1.2; display: inline-flex; align-items: center; gap: .38rem;
+      transition: border-color .2s ease;
+    }
+    .lang-switch summary:hover { border-color: var(--gold); }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .38rem; height: .38rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 50; top: calc(100% + .45rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 14px 36px rgba(20,18,15,.16);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .9rem; font-weight: 400; padding: .52rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--gold-text); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 600; color: var(--gold-text); box-shadow: none; }
+    .lang-bar { background: #151412; color: #FAF8F4; font-family: var(--font-sans); font-size: .88rem; padding: .5rem 1rem; text-align: center; border-bottom: 1px solid rgba(201,169,110,.3); }
+    .lang-bar a { color: #C9A96E; font-weight: 600; }
+    .lang-bar button { background: none; border: 0; color: #FAF8F4; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .legal-head { padding: clamp(2.2rem, 5vw, 3.6rem) 0 1.6rem; border-bottom: 1px solid var(--line); }
+    .legal-crumb { font-size: .86rem; color: var(--muted); margin: 0 0 .9rem; }
+    .legal-crumb a { color: var(--muted); text-decoration: none; }
+    .legal-crumb a:hover { color: var(--gold-text); text-decoration: underline; }
+    .legal-head h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); margin: .25rem 0 .7rem; line-height: 1.1; color: var(--ink); }
+    .legal-lede { font-size: 1.08rem; color: var(--muted); max-width: 44rem; margin: 0; line-height: 1.65; }
+    .legal-meta { margin: 1rem 0 0; font-size: .86rem; color: var(--muted); }
+    .legal-body { padding: clamp(2rem, 4.5vw, 3.2rem) 0 1rem; }
+    .legal-article { max-width: 48rem; }
+    .legal-article h2 { font-size: clamp(1.55rem, 3vw, 2rem); margin: 2.1rem 0 .75rem; color: var(--ink); }
+    .legal-article h2:first-child { margin-top: 0; }
+    .legal-article p { margin: 0 0 1rem; color: var(--ink); }
+    .legal-article ul { margin: 0 0 1.15rem; padding-left: 1.3rem; }
+    .legal-article li { margin: 0 0 .5rem; }
+    .legal-article a { color: var(--gold-text); text-underline-offset: 3px; }
+    .legal-article a:hover { color: var(--accent-hover); }
+    .legal-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.35rem 1.5rem; margin: 1.35rem 0; box-shadow: var(--shadow-card); }
+    .legal-card h3 { margin: 0 0 .45rem; font-size: 1.3rem; color: var(--ink); }
+    .legal-card p:last-child, .legal-card ul:last-child { margin-bottom: 0; }
+    .legal-grid { display: grid; gap: 1.15rem; grid-template-columns: 1fr; margin: 1.4rem 0; }
+    @media (min-width: 720px) { .legal-grid { grid-template-columns: repeat(3, 1fr); } }
+    .legal-pillar { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.3rem 1.35rem; box-shadow: var(--shadow-card); display: flex; flex-direction: column; }
+    .legal-pillar h3 { margin: 0 0 .45rem; font-size: 1.35rem; color: var(--ink); }
+    .legal-pillar p { margin: 0 0 .9rem; color: var(--muted); font-size: .95rem; }
+    .legal-pillar a { margin-top: auto; font-weight: 600; font-size: .92rem; text-decoration: none; }
+    .legal-pillar a:hover { text-decoration: underline; }
+    .legal-channels { display: grid; gap: .85rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 1.25rem 0; list-style: none; padding: 0; }
+    .legal-channels li { margin: 0; }
+    .legal-channels a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1.1rem; text-decoration: none; color: var(--ink); box-shadow: var(--shadow-card); transition: border-color .18s ease, transform .18s ease; }
+    .legal-channels a:hover { border-color: var(--line-strong); transform: translateY(-1px); color: var(--gold-text); }
+    .legal-channels strong { display: block; font-size: .98rem; margin-bottom: .15rem; }
+    .legal-channels span { display: block; font-size: .86rem; color: var(--muted); }
+    .legal-callout { background: var(--disclose); border-left: 3px solid var(--gold); border-radius: 0 12px 12px 0; padding: 1.1rem 1.3rem; margin: 1.35rem 0; }
+    .legal-callout p:last-child { margin-bottom: 0; }
+    .legal-actions { margin: 1.25rem 0 1.5rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "name": "Επικοινωνία με το LimaVibe — Ερωτήσεις, Διορθώσεις & GDPR", "description": "Επικοινωνήστε με τον Ellin Tsantidis στο LimaVibe για ερωτήσεις, διορθώσεις οδηγών, συνεργασίες ή αιτήματα απορρήτου GDPR.", "url": "https://limavibe.com/el/contact/", "inLanguage": "el"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://limavibe.com/el/"}, {"@type": "ListItem", "position": 2, "name": "Επικοινωνία", "item": "https://limavibe.com/el/contact/"}]}</script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+    <nav class="topnav" aria-label="Κύρια πλοήγηση">
+      <a class="mark" href="../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span class="wordmark">LimaVibe</span></a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Κατάστημα</a>
+        <a href="../picks/">Επιλογές</a>
+        <a href="../guides/">Οδηγοί</a>
+        <a href="../astrology/">Αστρολογία</a>
+        <a href="../travel/">Ταξίδια</a>
+        <a href="../trading-tools/">Trading</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
+        <details class="lang-switch">
+          <summary aria-label="Γλώσσα: Ελληνικά"><span aria-hidden="true">EL</span></summary>
+      <ul aria-label="Γλώσσα">
+        <li><a href="../../contact/" hreflang="en" lang="en" data-lang="en">English</a></li>
+        <li><a href="./" hreflang="el" lang="el" data-lang="el" aria-current="true">Ελληνικά</a></li>
+        <li><a href="../../ru/contact/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="../../pl/contact/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="legal-head">
+      <div class="wrap">
+        <p class="legal-crumb"><a href="../">Αρχική</a> / Επικοινωνία</p>
+        <p class="kicker">Επικοινωνία</p>
+        <h1>Επικοινωνήστε με το LimaVibe</h1>
+        <p class="legal-lede">Στείλτε μας μήνυμα για ερωτήσεις αναγνωστών, διορθώσεις πληροφοριών, προτάσεις συνεργασίας ή αιτήματα απορρήτου GDPR.</p>
+        <p class="legal-meta">Τελευταία ενημέρωση: 24 Δεκεμβρίου 2026 · Λεμεσός, Κύπρος</p>
+      </div>
+    </section>
+    <section class="legal-body">
+      <div class="wrap">
+        <article class="legal-article">
+
+        <h2>Άμεση επικοινωνία μέσω email</h2>
+        <div class="legal-card">
+          <h3>Συντακτικά θέματα, συνεργασίες &amp; αιτήματα GDPR</h3>
+          <p>Email: <a href="mailto:ellinthegreek@gmail.com"><strong>ellinthegreek@gmail.com</strong></a></p>
+          <p>Έδρα: Λεμεσός, Κύπρος (EET / EEST). Όλα τα μηνύματα διαβάζονται προσωπικά από τον Ellin Tsantidis.</p>
+        </div>
+        <h2>Επίσημα κανάλια</h2>
+        <ul class="legal-channels">
+          <li><a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank"><strong>Pinterest</strong><span>@EllinVonT — For my beloved pets</span></a></li>
+          <li><a href="https://youtube.com/@ellinthegreek" rel="noopener" target="_blank"><strong>YouTube</strong><span>@ellinthegreek</span></a></li>
+          <li><a href="https://instagram.com/sir_gecko" rel="noopener" target="_blank"><strong>Instagram</strong><span>@sir_gecko</span></a></li>
+          <li><a href="https://x.com/ETS11824667" rel="noopener" target="_blank"><strong>X (Twitter)</strong><span>@ETS11824667</span></a></li>
+          <li><a href="https://ko-fi.com/ellint" rel="noopener" target="_blank"><strong>Ko-fi</strong><span>Ψηφιακοί σχεδιαστές &amp; κατάστημα</span></a></li>
+          <li><a href="../trading-tools/"><strong>Εργαλεία MQL5 Market</strong><span>Βοηθητικά MetaTrader 5 (ellinthegreek)</span></a></li>
+        </ul>
+        <div class="legal-callout">
+          <p><strong>Παραγγελίες, κρατήσεις &amp; επιστροφές χρημάτων:</strong> Το LimaVibe είναι ανεξάρτητη συντακτική ιστοσελίδα συνεργασιών. Δεν πωλούμε φυσικά προϊόντα, δεν διαχειριζόμαστε κρατήσεις ξενοδοχείων ή αυτοκινήτων και δεν επεξεργαζόμαστε πληρωμές πελατών. Για παρακολούθηση παραγγελίας, ακυρώσεις ή επιστροφές χρημάτων, επικοινωνήστε απευθείας με τον πάροχο όπου ολοκληρώσατε την αγορά σας (όπως Amazon, GetYourGuide, DiscoverCars, Booking.com ή MQL5 Market).</p>
+        </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a class="foot-mark" href="../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span>LimaVibe</span></a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Κατάστημα Ko-fi</a>
+        ·
+        <a href="../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../guides/">Οδηγοί για κατοικίδια</a>
+        ·
+        <a href="../astrology/">Αστρολογία κατοικιδίων</a>
+        ·
+        <a href="../trading-tools/">Εργαλεία συναλλαγών</a>
+        ·
+        <a href="../travel/">Ταξίδια</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p class="foot-legal">
+        <a href="../about/">Σχετικά</a>
+        ·
+        <a href="../contact/">Επικοινωνία</a>
+        ·
+        <a href="../privacy/">Απόρρητο</a>
+        ·
+        <a href="../disclosure/">Δήλωση Συνεργασιών</a>
+        ·
+        <button type="button" class="foot-cookie-btn" onclick="window.lvOpenCookieSettings&&window.lvOpenCookieSettings()">Ρυθμίσεις cookies</button>
+      </p>
+      <p>Ως συνεργάτης της Amazon (Amazon Associate) κερδίζω από πωλήσεις που πληρούν τις προϋποθέσεις. #ad</p>
+      <p class="fine">Οι σύνδεσμοι προϊόντων σε αυτή τη σελίδα είναι σύνδεσμοι συνεργάτη (affiliate, #ad). Ενδέχεται να κερδίσω προμήθεια αν αγοράσετε μέσω αυτών, χωρίς επιπλέον κόστος για εσάς. Τα ονόματα, τα χαρακτηριστικά και οι περιγραφές προέρχονται από την καταχώριση του προϊόντος και από τα δημοσιευμένα κείμενα των pins μας. Δεν επινοώ κριτικές, βαθμολογίες ή τιμές. Πρωτότυπη διατύπωση της δήλωσης: «As an Amazon Associate I earn from qualifying purchases.» Οι σελίδες της Amazon είναι στα αγγλικά και οδηγούν στο αμερικανικό κατάστημα (amazon.com).</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-24" hidden>2026-12-24</time>
+</body>
+</html>

@@ -1804,4 +1804,180 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://limavibe.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/about/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/about/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/about/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/about/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/contact/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/contact/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/contact/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/contact/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/privacy/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/privacy/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/privacy/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/privacy/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/disclosure/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/disclosure/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/disclosure/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/disclosure/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/disclosure/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/disclosure/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/disclosure/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/disclosure/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
