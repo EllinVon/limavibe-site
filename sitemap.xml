@@ -1716,4 +1716,48 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://limavibe.com/travel/vienna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/vienna/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/travel/vienna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/vienna/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/travel/vienna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/vienna/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/travel/vienna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/vienna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/vienna/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
