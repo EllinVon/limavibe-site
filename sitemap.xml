@@ -1760,4 +1760,48 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://limavibe.com/travel/hallstatt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/hallstatt/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/travel/hallstatt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/hallstatt/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/travel/hallstatt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/hallstatt/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/travel/hallstatt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/hallstatt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/hallstatt/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
