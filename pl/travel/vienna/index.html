@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'pl' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'pl' });
+    }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'pl' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'pl' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'pl' });
+    }, true);
+  </script>
+  <title>Wiedeń, Austria — Przewodnik turystyczny | LimaVibe</title>
+  <meta name="description" content="Praktyczny przewodnik po Wiedniu: kiedy jechać, gdzie nocować, Schönbrunn, Belweder, koncerty muzyki klasycznej, plan na 3 dni, dojazd z lotniska i wycieczki w okolice.">
+  <link rel="canonical" href="https://limavibe.com/pl/travel/vienna/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/travel/vienna/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/vienna/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/vienna/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/vienna/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/vienna/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#151412">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:title" content="Wiedeń, Austria — Przewodnik turystyczny | LimaVibe">
+  <meta property="og:description" content="Praktyczny przewodnik po Wiedniu: kiedy jechać, gdzie nocować, Schönbrunn, Belweder, koncerty muzyki klasycznej, plan na 3 dni, dojazd z lotniska i wycieczki w okolice.">
+  <meta property="og:url" content="https://limavibe.com/pl/travel/vienna/">
+  <meta property="og:image" content="https://limavibe.com/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wiedeń, Austria — Przewodnik turystyczny | LimaVibe">
+  <meta name="twitter:description" content="Praktyczny przewodnik po Wiedniu: kiedy jechać, gdzie nocować, Schönbrunn, Belweder, koncerty muzyki klasycznej, plan na 3 dni, dojazd z lotniska i wycieczki w okolice.">
+  <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #FAF8F4;
+      --ink: #151412;
+      --muted: #59544C;
+      --card: #FFFFFF;
+      --line: rgba(182, 145, 84, 0.24);
+      --line-strong: rgba(182, 145, 84, 0.48);
+      --gold: #B69154;
+      --gold-text: #8C6A32;
+      --accent: #8C6A32;
+      --accent-hover: #705222;
+      --forest: #151412;
+      --forest-hover: #2C2924;
+      --disclose: #F3EFE6;
+      --focus: #B69154;
+      --font-display: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --shadow-card: 0 12px 36px rgba(20, 18, 15, 0.05);
+      --shadow-hover: 0 18px 44px rgba(20, 18, 15, 0.09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--line-strong); transition: color .2s ease, border-color .2s ease; }
+    a:hover { color: var(--gold-text); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: var(--card);
+      color: var(--ink);
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 50; }
+    .wrap {
+      width: min(72rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: var(--font-sans);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-text);
+      margin: 0 0 .55rem;
+    }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.012em;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: .95rem 0;
+    }
+    .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      text-decoration: none;
+      color: inherit;
+    }
+    .topnav .wordmark {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .logo-mark { height: 34px; width: 34px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .45rem; vertical-align: middle; font-family: var(--font-display); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 28px; width: 28px; } .topnav .wordmark { font-size: 1.15rem; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .15rem .3rem;
+      font-family: var(--font-sans);
+      font-size: .74rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .42rem .72rem;
+      border-radius: 999px;
+      transition: color .2s ease, background .2s ease, opacity .2s ease;
+    }
+    .nav-links a:hover { color: inherit; opacity: .82; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1.5px 0 var(--gold);
+    }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .82rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--ink); }
+    .site-header .nav-links a:hover { color: var(--gold-text); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: .9rem 1.15rem;
+      margin: 0 0 1.6rem;
+    }
+    .disclose p { margin: 0; font-size: .92rem; }
+    .disclose .main { font-weight: 600; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .88rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--line-strong);
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #EAE4D9;
+    }
+    .card-body {
+      padding: 1.15rem 1.25rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.32rem;
+      line-height: 1.22;
+      margin: 0 0 .5rem;
+      color: var(--ink);
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1.05rem;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.7rem;
+      padding: .68rem 1.35rem;
+      background: var(--forest);
+      color: #FAF8F4;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover { background: var(--forest-hover); color: #FFFFFF; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(20,18,15,.14); }
+    .btn-accent { background: var(--accent); color: #FFFFFF; }
+    .btn-accent:hover { background: var(--accent-hover); color: #FFFFFF; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: var(--font-sans);
+      font-size: .78rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2.25rem 0 3rem;
+      color: var(--muted);
+      font-size: .9rem;
+      margin-top: clamp(3rem, 6vw, 4.5rem);
+    }
+    footer p { margin: 0 0 .65rem; }
+    footer .fine { font-size: .84rem; max-width: 48rem; line-height: 1.6; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .38rem .72rem; border-radius: 999px;
+      border: 1px solid var(--line-strong); line-height: 1.2; display: inline-flex; align-items: center; gap: .38rem;
+      transition: border-color .2s ease;
+    }
+    .lang-switch summary:hover { border-color: var(--gold); }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .38rem; height: .38rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 50; top: calc(100% + .45rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 14px 36px rgba(20,18,15,.16);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .9rem; font-weight: 400; padding: .52rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--gold-text); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 600; color: var(--gold-text); box-shadow: none; }
+    .lang-bar { background: #151412; color: #FAF8F4; font-family: var(--font-sans); font-size: .88rem; padding: .5rem 1rem; text-align: center; border-bottom: 1px solid rgba(201,169,110,.3); }
+    .lang-bar a { color: #C9A96E; font-weight: 600; }
+    .lang-bar button { background: none; border: 0; color: #FAF8F4; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .tr-head { padding: clamp(2rem, 4vw, 3rem) 0 0; }
+    .tr-head h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin: 0 0 .65rem; }
+    .tr-head .lede { margin: 0 0 1.15rem; color: var(--muted); font-size: 1.08rem; max-width: 44rem; }
+    .byline { font-family: var(--font-sans); font-size: .82rem; letter-spacing: .04em; color: var(--muted); margin: 0 0 1.2rem; }
+    .tr-disclose { max-width: 46rem; margin: 0 0 1.6rem; }
+    .tr-disclose h2 { margin: 0 0 .25rem; font-size: .74rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .tr-hero { margin: 0 0 1.9rem; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 2.2 / 1; background: #EAE4D9; box-shadow: var(--shadow-card); }
+    .tr-hero .tr-art, .tr-card-art .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-hero .tr-photo, .tr-card-art .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-photo-credit { margin: -1.4rem 0 1.6rem; font-size: .76rem; color: var(--muted); text-align: right; }
+    .tr-photo-credit a { color: inherit; }
+    .tr-break { margin: 1.75rem 0 1.9rem; }
+    .tr-break img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); background: #EAE4D9; box-shadow: var(--shadow-card); }
+    .tr-break figcaption { margin: .55rem 0 0; font-size: .82rem; color: var(--muted); font-family: var(--font-sans); }
+    .tr-break figcaption a { color: inherit; }
+    .tr-grid { display: grid; gap: 1.4rem; grid-template-columns: 1fr; margin: 1.4rem 0 1.75rem; }
+    @media (min-width: 760px) { .tr-grid { grid-template-columns: 1fr 1fr; } }
+    .tr-card {
+      display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; overflow: hidden; color: var(--ink); box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tr-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); }
+    .tr-card-art { aspect-ratio: 16 / 9; background: #EAE4D9; }
+    .tr-card .body { padding: 1.15rem 1.25rem 1.35rem; display: flex; flex-direction: column; flex: 1; }
+    .tr-card h3 { font-size: 1.55rem; margin: .1rem 0 .45rem; color: var(--ink); }
+    .tr-card p { margin: 0 0 1rem; color: var(--muted); font-size: .94rem; }
+    .tr-card .btn { margin-top: auto; align-self: flex-start; }
+    .tr-badge { display: inline-block; margin-left: .5rem; padding: .14rem .58rem; border-radius: 999px; background: rgba(182,145,84,.14); border: 1px solid rgba(182,145,84,.3); color: var(--gold-text); font-family: var(--font-sans); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; vertical-align: middle; }
+    .tr-empty { background: var(--card); border: 1px dashed var(--line-strong); border-radius: 14px; padding: 1.5rem; margin: 1.25rem 0 1.5rem; }
+    .tr-empty h3 { margin: 0 0 .3rem; color: var(--ink); }
+    .tr-empty p { margin: 0; color: var(--muted); }
+    .tr-banner-hub { position: relative; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 3.4 / 1; margin: 0 0 1.75rem; box-shadow: var(--shadow-card); }
+    @media (max-width: 640px) { .tr-banner-hub { aspect-ratio: 2.3 / 1; } }
+    .tr-disclose .main { font-weight: 500; }
+    .tr-banner-hub .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-banner-hub .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-hub-credit { margin: -1.1rem 0 1.15rem; }
+    .tr-draft { background: var(--disclose); border: 1px dashed var(--gold); color: var(--gold-text); border-radius: 12px; padding: .8rem 1rem; margin: 0 0 1.5rem; font-family: var(--font-sans); font-weight: 600; font-size: .92rem; max-width: 46rem; }
+    .tr-body { max-width: 46rem; margin: 0 auto; }
+    .tr-body p { margin: 0 0 1.15rem; }
+    .tr-body section { margin: clamp(2.4rem, 4.5vw, 3.4rem) 0 0; scroll-margin-top: 5rem; }
+    .tr-body h2 { font-size: clamp(1.75rem, 3.6vw, 2.2rem); margin: 0 0 .85rem; color: var(--ink); }
+    .tr-body h3 { font-size: 1.32rem; margin: 0 0 .35rem; color: var(--ink); }
+    .toc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.15rem 1.35rem; margin: 1.9rem 0 0; box-shadow: var(--shadow-card); }
+    .tr-body .toc h2 { font-size: .78rem; margin: 0 0 .65rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .toc ol { margin: 0; padding-left: 1.25rem; columns: 1; }
+    @media (min-width: 640px) { .toc ol { columns: 2; column-gap: 2rem; } }
+    .toc li { margin: .3rem 0; break-inside: avoid; font-size: .94rem; }
+    .tr-item {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 1.1rem 1.2rem 1.15rem; margin: 0 0 1rem; box-shadow: var(--shadow-card);
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .tr-item:hover { border-color: var(--line-strong); box-shadow: var(--shadow-hover); }
+    .tr-item p { margin: 0 0 .65rem; color: var(--muted); font-size: .94rem; }
+    .tr-item p:last-child { margin-bottom: 0; }
+    .tr-item .btn, .tr-cta .btn, .tr-plan .btn { min-height: 2.45rem; padding: .52rem 1.15rem; font-size: .86rem; }
+    .tr-ext { display: block; margin: .42rem 0 0; font-size: .78rem; color: var(--muted); font-family: var(--font-sans); }
+    .tr-cta { margin: 1.2rem 0 0; padding: 1.1rem 1.25rem; background: var(--disclose); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 12px; }
+    .tr-cta p { margin: 0 0 .65rem; font-weight: 600; }
+    .tr-plan { margin: 2.8rem 0 0; background: #141416; color: #FAF8F4; border: 1px solid rgba(201,169,110,.3); border-radius: 16px; padding: 1.5rem 1.65rem 1.65rem; box-shadow: 0 18px 46px rgba(14,15,18,.16); }
+    .tr-plan h2 { color: #FAF8F4; margin: 0 0 .45rem; }
+    .tr-plan p { margin: 0 0 1.1rem; color: #C2BCB2; font-size: .95rem; }
+    .tr-plan .tr-ext { color: #9A9389; }
+    .tr-plan-row { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
+    .tr-plan .btn { background: #C9A96E; color: #11100E; font-weight: 600; }
+    .tr-plan .btn:hover { background: #D9BC86; color: #11100E; }
+    .tr-verify { background: var(--disclose); border: 1px dashed var(--gold); border-radius: 14px; padding: 1rem 1.25rem; margin: 2.6rem 0 0; }
+    .tr-verify h2 { color: var(--gold-text); font-size: 1.25rem; margin: 0 0 .5rem; }
+    .tr-verify ul { margin: 0; padding-left: 1.2rem; }
+    .tr-quick { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 14px; padding: 1.15rem 1.3rem; margin: 0 0 1.5rem; box-shadow: var(--shadow-card); }
+    .tr-quick h2 { font-size: .78rem; margin: 0 0 .85rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .tr-quick-list { display: grid; gap: .85rem; }
+    .tr-quick-row { display: grid; gap: .4rem .9rem; align-items: center; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .tr-quick-row:first-child { padding-top: 0; border-top: 0; }
+    @media (min-width: 680px) { .tr-quick-row { grid-template-columns: 1fr auto; } }
+    .tr-quick-row strong { display: block; font-family: var(--font-sans); font-size: .92rem; font-weight: 600; color: var(--ink); margin-bottom: .15rem; }
+    .tr-quick-row p { margin: 0; font-size: .9rem; color: var(--muted); }
+    .tr-quick-act { display: flex; flex-direction: column; align-items: flex-start; }
+    .tr-quick-act .btn { min-height: 2.35rem; padding: .48rem 1rem; font-size: .84rem; white-space: nowrap; }
+    .tr-widget-box { margin: 1.5rem 0 0; }
+    .tr-widget-head { font-size: 1.02rem; margin: 0 0 .65rem; color: var(--ink); font-family: var(--font-sans); font-weight: 600; }
+    .tr-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.1rem 0 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); box-shadow: var(--shadow-card); }
+    .tr-table { width: 100%; border-collapse: collapse; min-width: 540px; font-size: .9rem; }
+    .tr-table th, .tr-table td { text-align: left; padding: .82rem .95rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .tr-table tr:last-child td { border-bottom: 0; }
+    .tr-table th { font-family: var(--font-sans); font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); background: var(--disclose); border-bottom: 1px solid var(--line-strong); }
+    .tr-table td:first-child { font-family: var(--font-sans); font-weight: 600; white-space: nowrap; color: var(--ink); }
+    .tr-table .btn { min-height: 2.15rem; padding: .42rem .85rem; font-size: .82rem; }
+    .tr-note { font-size: .92rem; color: var(--muted); margin: 2rem 0 0; }
+    .tr-back { display: inline-block; margin: 2rem 0 0; font-family: var(--font-sans); font-size: .86rem; letter-spacing: .04em; font-weight: 600; }
+
+    .tp-sec { margin: clamp(2.2rem, 4.5vw, 3.2rem) 0 0; }
+    .tp-sec h2 { margin: 0 0 .4rem; font-size: clamp(1.6rem, 3.2vw, 2.05rem); }
+    .tp-sub { margin: 0 0 1.2rem; color: var(--muted); font-size: .95rem; }
+    .tp-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); }
+    .tp-card {
+      display: flex; flex-direction: column; align-items: flex-start;
+      background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold);
+      border-radius: 14px; padding: 1.05rem 1.15rem 1.15rem; color: var(--ink); text-decoration: none;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tp-card:hover, .tp-card:focus-visible { border-color: var(--gold); color: var(--ink); text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+    .tp-tag { font-family: var(--font-sans); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--gold-text); }
+    .tp-name { font-family: var(--font-display); font-size: 1.32rem; font-weight: 600; margin: .25rem 0 .35rem; color: var(--ink); }
+    .tp-card p { margin: 0 0 .9rem; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+    .tp-cta { margin-top: auto; font-family: var(--font-sans); font-weight: 600; font-size: .84rem; letter-spacing: .04em; color: var(--ink); }
+    .tp-card:hover .tp-cta { color: var(--gold-text); }
+    .tp-ad { font-weight: 400; color: var(--muted); font-size: .74rem; }
+    .tp-disc { margin: .9rem 0 0; font-size: .82rem; color: var(--muted); }
+
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Wiedeń, Austria — Przewodnik turystyczny | LimaVibe","description":"Praktyczny przewodnik po Wiedniu: kiedy jechać, gdzie nocować, Schönbrunn, Belweder, koncerty muzyki klasycznej, plan na 3 dni, dojazd z lotniska i wycieczki w okolice.","inLanguage":"pl","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"LimaVibe","url":"https://limavibe.com/"},"publisher":{"@type":"Organization","name":"LimaVibe","url":"https://limavibe.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://limavibe.com/pl/travel/vienna/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LimaVibe","item":"https://limavibe.com/"},{"@type":"ListItem","position":2,"name":"Podróże","item":"https://limavibe.com/pl/travel/"},{"@type":"ListItem","position":3,"name":"Wiedeń, Austria","item":"https://limavibe.com/pl/travel/vienna/"}]}</script>
+  <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="H5QPZH2"></script>
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldtp.cc/NjIzMTUy.js?t=623152';
+      document.head.appendChild(script);
+  })();
+</script>
+</head>
+<body>
+  <a class="skip" href="#content">Przejdź do przewodnika</a>
+  <header class="site-header">
+    <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja główna">
+      <a class="mark" href="../../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span class="wordmark">LimaVibe</span></a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Sklep</a>
+        <a href="../../picks/">Polecane</a>
+        <a href="../../guides/">Poradniki</a>
+        <a href="../../astrology/">Astrologia</a>
+        <a href="../../travel/" aria-current="page">Podróże</a>
+        <a href="../../trading-tools/">Trading</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
+        <details class="lang-switch">
+          <summary aria-label="Język: Polski"><span aria-hidden="true">PL</span></summary>
+      <ul aria-label="Język">
+        <li><a href="../../../travel/vienna/" hreflang="en" lang="en" data-lang="en">English</a></li>
+        <li><a href="../../../el/travel/vienna/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="../../../ru/travel/vienna/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="./" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <article>
+    <div class="tr-head">
+      <p class="kicker">Austria · Przewodnik turystyczny</p>
+      <h1>Wiedeń, Austria</h1>
+      <p class="lede">Wiedeń łączy cesarskie pałace Habsburgów i okazałe bulwary Ringu z legendarną kulturą kawiarni, najlepszymi salami koncertowymi i spokojnymi wypadami nad Dunaj oraz w Alpy.</p>
+      <p class="byline">LimaVibe · Aktualizacja: 24 grudnia 2026</p>
+      <aside class="disclose tr-disclose" role="note"><p class="main">Część linków to linki partnerskie (afiliacyjne); mogę otrzymać prowizję bez dodatkowych kosztów dla Ciebie. Linki do wynajmu aut prowadzą do DiscoverCars, a linki do wycieczek i biletów (w tym osadzony widżet) do GetYourGuide — oba to linki partnerskie. Do czasu aktywacji naszego identyfikatora w Booking.com linki do Booking.com są zwykłymi linkami. Nie podaję cen, ponieważ często się zmieniają; sprawdź aktualne stawki na stronie rezerwacji.</p></aside>
+    </div>
+    <div class="tr-hero"><img class="tr-photo" src="../../../travel/img/vienna.svg" alt="Żółta fasada pałacu Schönbrunn widziana z brukowanego dziedzińca pod jasnym, zachmurzonym niebem w Wiedniu" width="1100" height="619" fetchpriority="high" decoding="async"></div>
+    <p class="tr-photo-credit">Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:Sch%C3%B6nbrunn_palace.jpg" target="_blank" rel="noopener">Simon Matzinger</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> (kadrowane)</p>
+    <div class="tr-body">
+    <aside class="tr-quick" aria-labelledby="quick-h"><h2 id="quick-h">Szybkie rezerwacje — Wiedeń w pigułce</h2><div class="tr-quick-list">
+      <div class="tr-quick-row"><div><strong>Wynajem auta</strong><p>Po mieście lepiej poruszać się komunikacją miejską; auto przyda się na wypad do doliny Wachau, nad jeziora Salzkammergut i do Hallstatt albo w Alpy.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/austria/vienna?a_aid=ellint&amp;data1=pl-vienna" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="vienna" data-placement="quick-discovercars-1" aria-label="Porównaj wynajem aut w Wiedniu: Wynajem auta">Porównaj wynajem aut w Wiedniu</a><span class="tr-ext">Otwiera DiscoverCars w nowej karcie · Link partnerski</span></div></div>
+      <div class="tr-quick-row"><div><strong>Najchętniej rezerwowana atrakcja</strong><p>Zwiedzanie z przewodnikiem lub audioprzewodnikiem pałacu Schönbrunn i jego ogrodów — dawnej letniej rezydencji Habsburgów.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Sch%C3%B6nbrunn%20Palace%20Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-quick-getyourguide-2" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="quick-getyourguide-2" aria-label="Sprawdź bilety i zwiedzanie Schönbrunn: Najchętniej rezerwowana atrakcja">Sprawdź bilety i zwiedzanie Schönbrunn</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></div></div>
+      <div class="tr-quick-row"><div><strong>Najlepsza baza noclegowa</strong><p>Innere Stadt (I dzielnica) — wszędzie blisko pieszo, katedra św. Szczepana, Hofburg i zabytkowe kawiarnie pod ręką.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Innere%20Stadt%2C%20Vienna%2C%20Austria&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="vienna" data-placement="quick-booking-3" aria-label="Sprawdź noclegi w Innere Stadt: Najlepsza baza noclegowa">Sprawdź noclegi w Innere Stadt</a><span class="tr-ext">Otwiera Booking.com w nowej karcie</span></div></div>
+    </div></aside>
+    <nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">W tym przewodniku</h2><ol><li><a href="#overview">Wiedeń w skrócie</a></li><li><a href="#where-to-stay">Gdzie nocować</a></li><li><a href="#things-to-do">Co zobaczyć i zrobić</a></li><li><a href="#getting-around">Jak się poruszać</a></li><li><a href="#tips">Praktyczne wskazówki</a></li><li><a href="#itinerary">Proponowany plan na 3 dni</a></li></ol></nav>
+    <section id="overview">
+      <h2>Wiedeń w skrócie</h2>
+      <p>Wiedeń wyrósł wokół średniowiecznego centrum, Innere Stadt, otoczonego okazałym bulwarem Ringstraße z operą, muzeami i gmachem parlamentu. Nieco dalej leżą dawne rezydencje cesarskie, takie jak Schönbrunn i Belweder, do których łatwo dojechać metrem (U-Bahn), więc każdego dnia można połączyć zwiedzanie pałacu ze spacerem po dzielnicy.</p>
+      <p>Wiosna (kwiecień–czerwiec) i wczesna jesień (wrzesień–październik) to łagodna pogoda, kwitnące ogrody pałacowe i bogaty kalendarz kulturalny. Od końca listopada place takie jak Rathausplatz i teren przy Schönbrunn wypełniają się jarmarkami bożonarodzeniowymi, a zimowy sezon balowy przynosi uroczyste wieczory w zabytkowych salach całego miasta.</p>
+      <p>Większość samolotów ląduje na międzynarodowym lotnisku Wiedeń (VIE) w Schwechat, na południowy wschód od miasta. City Airport Train (CAT) kursuje bez przesiadek do stacji Wien Mitte, kolej miejska S-Bahn linii S7 to regularne połączenie z centrum, a przy późnych przylotach lub dużym bagażu wygodny jest wcześniej zamówiony transfer.</p>
+    </section>
+    <section id="where-to-stay">
+      <h2>Gdzie nocować</h2>
+      <p>Wybierz dzielnicę w zależności od tego, jakiego klimatu szukasz. Poniżej opisujemy dzielnice, a nie konkretne hotele — aktualną ofertę sprawdzisz na stronie rezerwacyjnej.</p>
+    <div class="tr-item"><h3>Innere Stadt (I dzielnica)</h3><p>Historyczne centrum wokół katedry św. Szczepana, Hofburga i ulicy Graben — najlepsza baza do zwiedzania pieszo, z eleganckimi kawiarniami i wygodnym metrem.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Innere%20Stadt%2C%20Vienna%2C%20Austria&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="vienna" data-placement="stay-innere-stadt" aria-label="Sprawdź noclegi w Innere Stadt: Innere Stadt (I dzielnica)">Sprawdź noclegi w Innere Stadt</a><span class="tr-ext">Otwiera Booking.com w nowej karcie</span></p></div>
+    <div class="tr-item"><h3>Neubau i MuseumsQuartier (VII dzielnica)</h3><p>Kreatywna dzielnica tuż za Ringiem, z MuseumsQuartier, niezależnymi sklepami, kawiarniami i tętniącymi życiem barami.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Neubau%2C%20Vienna%2C%20Austria&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="vienna" data-placement="stay-neubau" aria-label="Sprawdź noclegi w Neubau: Neubau i MuseumsQuartier (VII dzielnica)">Sprawdź noclegi w Neubau</a><span class="tr-ext">Otwiera Booking.com w nowej karcie</span></p></div>
+    <div class="tr-item"><h3>Leopoldstadt (II dzielnica)</h3><p>Po drugiej stronie Kanału Dunaju, z parkiem Prater i jego słynnym diabelskim młynem, nadrzecznymi ścieżkami i dobrą komunikacją.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Leopoldstadt%2C%20Vienna%2C%20Austria&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="vienna" data-placement="stay-leopoldstadt" aria-label="Sprawdź noclegi w Leopoldstadt: Leopoldstadt (II dzielnica)">Sprawdź noclegi w Leopoldstadt</a><span class="tr-ext">Otwiera Booking.com w nowej karcie</span></p></div>
+    <div class="tr-item"><h3>Wieden i Naschmarkt (IV dzielnica)</h3><p>Na południe od centrum, blisko targu Naschmarkt, kościoła Karola (Karlskirche) i Belwederu — w spokojniejszym, lokalnym klimacie.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Wieden%2C%20Vienna%2C%20Austria&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="vienna" data-placement="stay-wieden" aria-label="Sprawdź noclegi w Wieden: Wieden i Naschmarkt (IV dzielnica)">Sprawdź noclegi w Wieden</a><span class="tr-ext">Otwiera Booking.com w nowej karcie</span></p></div>
+    <div class="tr-cta"><p>Noclegi w Wiedniu, Austria</p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Vienna%2C%20Austria&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="vienna" data-placement="stay-general">Porównaj wszystkie noclegi w Wiedniu</a><span class="tr-ext">Otwiera Booking.com w nowej karcie</span></div>
+    </section>
+    <figure class="tr-break">
+      <img src="../../../travel/img/vienna-schonbrunn.svg" alt="Pałac Schönbrunn i jego geometryczne ogrody z klombami i fontanną widziane zza stawu w Wiedniu" width="1100" height="619" loading="lazy" decoding="async">
+      <figcaption>Pałac Schönbrunn widziany z ogrodów — zostaw sobie czas na komnaty i spacer pod Gloriettę. · Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:20110716_Schonbrunn_1850.jpg" target="_blank" rel="noopener">Jakub Hałun</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (kadrowane)</figcaption>
+    </figure>
+    <section id="things-to-do">
+      <h2>Co zobaczyć i zrobić</h2>
+      <p>W Wiedniu warto wcześniej zarezerwować najważniejsze pałace, muzea i koncerty, a między nimi zostawić czas na kawę w kawiarni i spacery po ogrodach. Godziny otwarcia i repertuar koncertów się zmieniają, więc sprawdź je przed wyjściem.</p>
+    <div class="tr-item"><h3>Pałac i ogrody Schönbrunn</h3><p>Dawna letnia rezydencja Habsburgów z bogato zdobionymi komnatami, geometrycznymi ogrodami i Gloriettą na wzgórzu, skąd roztacza się widok na miasto.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Sch%C3%B6nbrunn%20Palace%20guided%20tour%20Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-tours-schonbrunn" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="tours-schonbrunn" aria-label="Sprawdź bilety i zwiedzanie Schönbrunn: Pałac i ogrody Schönbrunn">Sprawdź bilety i zwiedzanie Schönbrunn</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></p></div>
+    <div class="tr-item"><h3>Pałac Belweder</h3><p>Barokowe pałace otoczone ogrodami; w Górnym Belwederze zobaczysz Pocałunek Klimta oraz sztukę austriacką od średniowiecza po współczesność.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Belvedere%20Palace%20Vienna%20tickets&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-tours-belvedere" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="tours-belvedere" aria-label="Sprawdź bilety do Belwederu: Pałac Belweder">Sprawdź bilety do Belwederu</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></p></div>
+    <div class="tr-item"><h3>Koncert muzyki klasycznej</h3><p>Posłuchaj Mozarta, Straussów i innych wiedeńskich klasyków w takich miejscach jak Musikverein, Karlskirche czy Oranżeria w Schönbrunn.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Vienna%20classical%20concert&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-tours-concert" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="tours-concert" aria-label="Przeglądaj koncerty w Wiedniu: Koncert muzyki klasycznej">Przeglądaj koncerty w Wiedniu</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></p></div>
+    <div class="tr-item"><h3>Hofburg, Muzeum Sisi i Hiszpańska Szkoła Jazdy</h3><p>Dawny pałac cesarski w centrum miasta mieści Muzeum Sisi poświęcone cesarzowej Elżbiecie, Apartamenty Cesarskie i Hiszpańską Szkołę Jazdy.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Hofburg%20Sisi%20Museum%20Spanish%20Riding%20School%20Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-tours-hofburg" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="tours-hofburg" aria-label="Sprawdź bilety i zwiedzanie Hofburga: Hofburg, Muzeum Sisi i Hiszpańska Szkoła Jazdy">Sprawdź bilety i zwiedzanie Hofburga</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></p></div>
+    <div class="tr-item"><h3>Wycieczki do Wachau, Hallstatt i Bratysławy</h3><p>Wybierz się w otoczony winnicami odcinek Dunaju w dolinie Wachau, do położonego nad jeziorem Hallstatt w Salzkammergut albo do Bratysławy na Słowacji.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Wachau%20Valley%20Hallstatt%20Bratislava%20day%20trip%20from%20Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-tours-daytrips" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="tours-daytrips" aria-label="Przeglądaj wycieczki z Wiednia: Wycieczki do Wachau, Hallstatt i Bratysławy">Przeglądaj wycieczki z Wiednia</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></p></div>
+    </section>
+    <figure class="tr-break">
+      <img src="../../../travel/img/vienna-belvedere.svg" alt="Górny Belweder odbijający się w stawie, z klombami na pierwszym planie, Wiedeń" width="1100" height="619" loading="lazy" decoding="async">
+      <figcaption>Górny Belweder i jego staw — to tutaj znajduje się Pocałunek Klimta i znakomita kolekcja sztuki austriackiej. · Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Belvedere,_oberes_(1).JPG" target="_blank" rel="noopener">C.Stadler/Bwag</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (kadrowane)</figcaption>
+    </figure>
+    <section id="getting-around">
+      <h2>Jak się poruszać</h2>
+      <p>Po Wiedniu najwygodniej poruszać się metrem (U-Bahn), tramwajami i autobusami, a historyczne centrum bez trudu przejdziesz pieszo. Z lotniska do centrum kursują częste pociągi.</p>
+      <p>W mieście nie ma potrzeby prowadzić auta — parkowanie jest ograniczone, a komunikacja publiczna świetna. Wynajęte auto przydaje się głównie na jednodniowe wypady do doliny Wachau, nad jeziora Salzkammergut i do Hallstatt albo w Alpy, gdzie możesz zwiedzać we własnym tempie.</p>
+    <div class="tr-cta"><p>Wynajem auta na wycieczki z Wiednia</p><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/austria/vienna?a_aid=ellint&amp;data1=pl-vienna" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="vienna" data-placement="car-general">Porównaj wynajem aut w Wiedniu</a><span class="tr-ext">Otwiera DiscoverCars w nowej karcie · Link partnerski</span></div>
+    </section>
+    <section id="tips">
+      <h2>Praktyczne wskazówki</h2>
+    <div class="tr-item"><h3>Rezerwuj pałace i koncerty z wyprzedzeniem</h3><p>W sezonie bilety do Schönbrunn, Belwederu i na popularne wieczorne koncerty szybko się wyprzedają, więc warto kupić je wcześniej.</p></div>
+    <div class="tr-item"><h3>Zatrzymaj się na dłużej w kawiarni</h3><p>Tradycyjne wiedeńskie kawiarnie są po to, by w nich posiedzieć — zamów kawę i ciastko i spokojnie poczytaj gazetę lub porozmawiaj.</p></div>
+    <div class="tr-item"><h3>Sprawdź strój na koncert</h3><p>Na niektóre uroczyste koncerty i spektakle operowe wypada przyjść elegancko, choć wiele koncertów dla turystów ma swobodniejszy charakter.</p></div>
+    <div class="tr-item"><h3>Sprawdź dni zamknięcia muzeów</h3><p>Część wiedeńskich muzeów jest zamknięta w poniedziałki lub ma zmienione godziny w święta — zajrzyj na oficjalne strony.</p></div>
+    </section>
+    <figure class="tr-break">
+      <img src="../../../travel/img/vienna-ringstrasse.svg" alt="Wiedeńska Opera Państwowa przy Ringstraße oświetlona o zmierzchu" width="1100" height="619" loading="lazy" decoding="async">
+      <figcaption>Wiedeńska Opera Państwowa przy Ringstraße o zmierzchu — jeden z najbardziej okazałych budynków bulwaru otaczającego Stare Miasto. · Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:20180109_Vienna_State_Opera_at_blue_hour_850_9387.jpg" target="_blank" rel="noopener">Granada</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (kadrowane)</figcaption>
+    </figure>
+    <section id="itinerary">
+      <h2>Proponowany plan na 3 dni w Wiedniu</h2>
+      <div class="tr-itin-wrap"><table class="tr-itin">
+        <thead><tr><th>Dzień</th><th>Główne punkty</th><th>Najlepsza opcja rezerwacji</th></tr></thead>
+        <tbody>
+          <tr><td>Dzień 1</td><td>Spacer po Innere Stadt, katedra św. Szczepana (Stephansdom), Hofburg z Muzeum Sisi i przerwa w zabytkowej kawiarni</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Hofburg%20Sisi%20Museum%20Spanish%20Riding%20School%20Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-itin-day1" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="itin-day1" aria-label="Sprawdź bilety do Hofburga: Dzień 1">Sprawdź bilety do Hofburga</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></td></tr>
+          <tr><td>Dzień 2</td><td>Rano pałac i ogrody Schönbrunn, po południu Belweder z Pocałunkiem Klimta, a wieczorem koncert muzyki klasycznej</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Sch%C3%B6nbrunn%20Palace%20Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-itin-day2" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="itin-day2" aria-label="Sprawdź bilety do Schönbrunn: Dzień 2">Sprawdź bilety do Schönbrunn</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></td></tr>
+          <tr><td>Dzień 3</td><td>MuseumsQuartier, lunch na targu Naschmarkt i diabelski młyn w Praterze albo jednodniowa wycieczka do doliny Wachau</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Wachau%20Valley%20Hallstatt%20Bratislava%20day%20trip%20from%20Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-itin-day3" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="itin-day3" aria-label="Przeglądaj MuseumsQuartier i wycieczki: Dzień 3">Przeglądaj MuseumsQuartier i wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <div class="tr-gyg-widget" style="margin:1.6rem 0 0"><div data-gyg-widget="auto" data-gyg-partner-id="H5QPZH2"></div></div>
+    <aside class="tr-plan"><h2>Zaplanuj wyjazd</h2><p>Noclegi, wycieczki i auta rezerwujesz bezpośrednio na stronach partnerów, więc nigdy nie widzę szczegółów Twoich rezerwacji.</p><div class="tr-plan-row"><div><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Vienna%2C%20Austria&amp;lang=pl" target="_blank" rel="noopener" data-partner="booking" data-guide="vienna" data-placement="plan-stay">Zarezerwuj nocleg</a><span class="tr-ext">Otwiera Booking.com w nowej karcie</span></div><div><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-vienna-plan-tours" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="vienna" data-placement="plan-tours">Zarezerwuj wycieczki</a><span class="tr-ext">Otwiera GetYourGuide w nowej karcie · Link partnerski</span></div><div><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/austria/vienna?a_aid=ellint&amp;data1=pl-vienna" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="vienna" data-placement="plan-car">Porównaj wynajem aut</a><span class="tr-ext">Otwiera DiscoverCars w nowej karcie · Link partnerski</span></div></div></aside>
+    <section class="tp-sec" aria-labelledby="tp-h-guide-vienna">
+      <h2 id="tp-h-guide-vienna">Niezbędnik podróżnika</h2>
+      <p class="tp-sub">Przydatne usługi na wszystko wokół lotu.</p>
+      <div class="tp-grid">
+<a class="tp-card" href="https://airhelp.tpm.lv/677t06tl" target="_blank" rel="sponsored noopener" data-tp-brand="AirHelp" data-placement="guide-vienna"><span class="tp-tag">Odszkodowanie za lot</span><span class="tp-name">AirHelp</span><p>Opóźniony, odwołany lub przepełniony lot? Sprawdź, czy przysługuje Ci odszkodowanie.</p><span class="tp-cta">Sprawdź lot &rarr; <span class="tp-ad">Reklama</span></span></a>
+<a class="tp-card" href="https://kiwi.tpm.lv/Rkz6hDLq" target="_blank" rel="sponsored noopener" data-tp-brand="Kiwi.com" data-placement="guide-vienna"><span class="tp-tag">Loty</span><span class="tp-name">Kiwi.com</span><p>Wyszukuj i porównuj połączenia lotnicze, także łączone między liniami.</p><span class="tp-cta">Szukaj lotów &rarr; <span class="tp-ad">Reklama</span></span></a>
+<a class="tp-card" href="https://tpm.lv/S9NS7wM0" target="_blank" rel="sponsored noopener" data-tp-brand="Welcome Pickups" data-placement="guide-vienna"><span class="tp-tag">Transfer z lotniska</span><span class="tp-name">Welcome Pickups</span><p>Zarezerwuj kierowcę, który czeka w hali przylotów i zawiezie Cię do noclegu.</p><span class="tp-cta">Zarezerwuj transfer &rarr; <span class="tp-ad">Reklama</span></span></a>
+<a class="tp-card" href="https://yesim.tpm.lv/41dQ5Ave" target="_blank" rel="sponsored noopener" data-tp-brand="Yesim eSIM" data-placement="guide-vienna"><span class="tp-tag">eSIM na podróż</span><span class="tp-name">Yesim eSIM</span><p>Internet mobilny zaraz po przylocie, bez szukania lokalnej karty SIM.</p><span class="tp-cta">Zobacz pakiety Yesim &rarr; <span class="tp-ad">Reklama</span></span></a>
+<a class="tp-card" href="https://airalo.tpm.lv/rDrQleay" target="_blank" rel="sponsored noopener" data-tp-brand="Airalo eSIM" data-placement="guide-vienna"><span class="tp-tag">eSIM na podróż</span><span class="tp-name">Airalo eSIM</span><p>Zainstaluj eSIM z danymi dla celu podróży jeszcze przed lotem.</p><span class="tp-cta">Zobacz eSIM Airalo &rarr; <span class="tp-ad">Reklama</span></span></a>
+      </div>
+      <p class="tp-disc" role="note">Linki partnerskie: jeśli zarezerwujesz przez nie, możemy otrzymać prowizję, bez dodatkowych kosztów dla Ciebie. Strona partnera otworzy się w nowej karcie.</p>
+      <script>document.currentScript.parentNode.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-tp-brand]');if(a&&typeof gtag==='function')gtag('event','travelpayouts_click',{brand:a.getAttribute('data-tp-brand'),placement:a.getAttribute('data-placement')||'',page_language:'pl'});});</script>
+    </section>
+    <p class="tr-note">Godziny otwarcia, zasady wstępu i rozkłady jazdy mogą ulec zmianie. Przed podróżą sprawdź oficjalne źródła.</p>
+    <a class="tr-back" href="../">← Wszystkie przewodniki turystyczne</a>
+    </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a class="foot-mark" href="../../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span>LimaVibe</span></a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Sklep Ko-fi</a>
+        ·
+        <a href="../../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../../guides/">Poradniki o zwierzakach</a>
+        ·
+        <a href="../../astrology/">Astrologia zwierzaków</a>
+        ·
+        <a href="../../trading-tools/">Narzędzia handlowe</a>
+        ·
+        <a href="../../travel/">Podróże</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Darmowy przewodnik</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p>Jako uczestnik programu Amazon Associates zarabiam na kwalifikujących się zakupach. #ad</p>
+      <p class="fine">Linki do produktów na tej stronie są linkami afiliacyjnymi (#ad). Mogę otrzymać prowizję, jeśli dokonasz zakupu za ich pośrednictwem, bez dodatkowych kosztów dla Ciebie. Nazwy, cechy i opisy pochodzą z ofert produktów oraz z naszych opublikowanych opisów pinów. Nie wymyślam opinii, ocen ani cen. Oryginalne sformułowanie: „As an Amazon Associate I earn from qualifying purchases.” Strony Amazon są w języku angielskim i prowadzą do sklepu w USA (amazon.com).</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-24" hidden>2026-12-24</time>
+</body>
+</html>
