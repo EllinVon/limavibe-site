@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'en' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'en' });
+    }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'en' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'en' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'en' });
+    }, true);
+  </script>
+  <title>Hallstatt, Austria Travel Guide | LimaVibe</title>
+  <meta name="description" content="A practical editorial guide to Hallstatt: the UNESCO Salzkammergut landscape, best seasons, where to stay, the salt mine and Skywalk, lake boats, Dachstein, a 2–3-day itinerary and how to get there.">
+  <link rel="canonical" href="https://limavibe.com/travel/hallstatt/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/travel/hallstatt/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/hallstatt/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/hallstatt/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/hallstatt/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/hallstatt/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#151412">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:title" content="Hallstatt, Austria Travel Guide | LimaVibe">
+  <meta property="og:description" content="A practical editorial guide to Hallstatt: the UNESCO Salzkammergut landscape, best seasons, where to stay, the salt mine and Skywalk, lake boats, Dachstein, a 2–3-day itinerary and how to get there.">
+  <meta property="og:url" content="https://limavibe.com/travel/hallstatt/">
+  <meta property="og:image" content="https://limavibe.com/img/og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hallstatt, Austria Travel Guide | LimaVibe">
+  <meta name="twitter:description" content="A practical editorial guide to Hallstatt: the UNESCO Salzkammergut landscape, best seasons, where to stay, the salt mine and Skywalk, lake boats, Dachstein, a 2–3-day itinerary and how to get there.">
+  <meta name="twitter:image" content="https://limavibe.com/img/og.svg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #FAF8F4;
+      --ink: #151412;
+      --muted: #59544C;
+      --card: #FFFFFF;
+      --line: rgba(182, 145, 84, 0.24);
+      --line-strong: rgba(182, 145, 84, 0.48);
+      --gold: #B69154;
+      --gold-text: #8C6A32;
+      --accent: #8C6A32;
+      --accent-hover: #705222;
+      --forest: #151412;
+      --forest-hover: #2C2924;
+      --disclose: #F3EFE6;
+      --focus: #B69154;
+      --font-display: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --shadow-card: 0 12px 36px rgba(20, 18, 15, 0.05);
+      --shadow-hover: 0 18px 44px rgba(20, 18, 15, 0.09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--line-strong); transition: color .2s ease, border-color .2s ease; }
+    a:hover { color: var(--gold-text); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: var(--card);
+      color: var(--ink);
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 50; }
+    .wrap {
+      width: min(72rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: var(--font-sans);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-text);
+      margin: 0 0 .55rem;
+    }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.012em;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: .95rem 0;
+    }
+    .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      text-decoration: none;
+      color: inherit;
+    }
+    .topnav .wordmark {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .logo-mark { height: 34px; width: 34px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .45rem; vertical-align: middle; font-family: var(--font-display); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 28px; width: 28px; } .topnav .wordmark { font-size: 1.15rem; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .15rem .3rem;
+      font-family: var(--font-sans);
+      font-size: .74rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .42rem .72rem;
+      border-radius: 999px;
+      transition: color .2s ease, background .2s ease, opacity .2s ease;
+    }
+    .nav-links a:hover { color: inherit; opacity: .82; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1.5px 0 var(--gold);
+    }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .82rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--ink); }
+    .site-header .nav-links a:hover { color: var(--gold-text); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: .9rem 1.15rem;
+      margin: 0 0 1.6rem;
+    }
+    .disclose p { margin: 0; font-size: .92rem; }
+    .disclose .main { font-weight: 600; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .88rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--line-strong);
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #EAE4D9;
+    }
+    .card-body {
+      padding: 1.15rem 1.25rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.32rem;
+      line-height: 1.22;
+      margin: 0 0 .5rem;
+      color: var(--ink);
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1.05rem;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.7rem;
+      padding: .68rem 1.35rem;
+      background: var(--forest);
+      color: #FAF8F4;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover { background: var(--forest-hover); color: #FFFFFF; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(20,18,15,.14); }
+    .btn-accent { background: var(--accent); color: #FFFFFF; }
+    .btn-accent:hover { background: var(--accent-hover); color: #FFFFFF; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: var(--font-sans);
+      font-size: .78rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2.25rem 0 3rem;
+      color: var(--muted);
+      font-size: .9rem;
+      margin-top: clamp(3rem, 6vw, 4.5rem);
+    }
+    footer p { margin: 0 0 .65rem; }
+    footer .fine { font-size: .84rem; max-width: 48rem; line-height: 1.6; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .38rem .72rem; border-radius: 999px;
+      border: 1px solid var(--line-strong); line-height: 1.2; display: inline-flex; align-items: center; gap: .38rem;
+      transition: border-color .2s ease;
+    }
+    .lang-switch summary:hover { border-color: var(--gold); }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .38rem; height: .38rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 50; top: calc(100% + .45rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 14px 36px rgba(20,18,15,.16);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .9rem; font-weight: 400; padding: .52rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--gold-text); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 600; color: var(--gold-text); box-shadow: none; }
+    .lang-bar { background: #151412; color: #FAF8F4; font-family: var(--font-sans); font-size: .88rem; padding: .5rem 1rem; text-align: center; border-bottom: 1px solid rgba(201,169,110,.3); }
+    .lang-bar a { color: #C9A96E; font-weight: 600; }
+    .lang-bar button { background: none; border: 0; color: #FAF8F4; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .tr-head { padding: clamp(2rem, 4vw, 3rem) 0 0; }
+    .tr-head h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin: 0 0 .65rem; }
+    .tr-head .lede { margin: 0 0 1.15rem; color: var(--muted); font-size: 1.08rem; max-width: 44rem; }
+    .byline { font-family: var(--font-sans); font-size: .82rem; letter-spacing: .04em; color: var(--muted); margin: 0 0 1.2rem; }
+    .tr-disclose { max-width: 46rem; margin: 0 0 1.6rem; }
+    .tr-disclose h2 { margin: 0 0 .25rem; font-size: .74rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .tr-hero { margin: 0 0 1.9rem; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 2.2 / 1; background: #EAE4D9; box-shadow: var(--shadow-card); }
+    .tr-hero .tr-art, .tr-card-art .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-hero .tr-photo, .tr-card-art .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-photo-credit { margin: -1.4rem 0 1.6rem; font-size: .76rem; color: var(--muted); text-align: right; }
+    .tr-photo-credit a { color: inherit; }
+    .tr-break { margin: 1.75rem 0 1.9rem; }
+    .tr-break img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); background: #EAE4D9; box-shadow: var(--shadow-card); }
+    .tr-break figcaption { margin: .55rem 0 0; font-size: .82rem; color: var(--muted); font-family: var(--font-sans); }
+    .tr-break figcaption a { color: inherit; }
+    .tr-grid { display: grid; gap: 1.4rem; grid-template-columns: 1fr; margin: 1.4rem 0 1.75rem; }
+    @media (min-width: 760px) { .tr-grid { grid-template-columns: 1fr 1fr; } }
+    .tr-card {
+      display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; overflow: hidden; color: var(--ink); box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tr-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); }
+    .tr-card-art { aspect-ratio: 16 / 9; background: #EAE4D9; }
+    .tr-card .body { padding: 1.15rem 1.25rem 1.35rem; display: flex; flex-direction: column; flex: 1; }
+    .tr-card h3 { font-size: 1.55rem; margin: .1rem 0 .45rem; color: var(--ink); }
+    .tr-card p { margin: 0 0 1rem; color: var(--muted); font-size: .94rem; }
+    .tr-card .btn { margin-top: auto; align-self: flex-start; }
+    .tr-badge { display: inline-block; margin-left: .5rem; padding: .14rem .58rem; border-radius: 999px; background: rgba(182,145,84,.14); border: 1px solid rgba(182,145,84,.3); color: var(--gold-text); font-family: var(--font-sans); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; vertical-align: middle; }
+    .tr-empty { background: var(--card); border: 1px dashed var(--line-strong); border-radius: 14px; padding: 1.5rem; margin: 1.25rem 0 1.5rem; }
+    .tr-empty h3 { margin: 0 0 .3rem; color: var(--ink); }
+    .tr-empty p { margin: 0; color: var(--muted); }
+    .tr-banner-hub { position: relative; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 3.4 / 1; margin: 0 0 1.75rem; box-shadow: var(--shadow-card); }
+    @media (max-width: 640px) { .tr-banner-hub { aspect-ratio: 2.3 / 1; } }
+    .tr-disclose .main { font-weight: 500; }
+    .tr-banner-hub .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-banner-hub .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-hub-credit { margin: -1.1rem 0 1.15rem; }
+    .tr-draft { background: var(--disclose); border: 1px dashed var(--gold); color: var(--gold-text); border-radius: 12px; padding: .8rem 1rem; margin: 0 0 1.5rem; font-family: var(--font-sans); font-weight: 600; font-size: .92rem; max-width: 46rem; }
+    .tr-body { max-width: 46rem; margin: 0 auto; }
+    .tr-body p { margin: 0 0 1.15rem; }
+    .tr-body section { margin: clamp(2.4rem, 4.5vw, 3.4rem) 0 0; scroll-margin-top: 5rem; }
+    .tr-body h2 { font-size: clamp(1.75rem, 3.6vw, 2.2rem); margin: 0 0 .85rem; color: var(--ink); }
+    .tr-body h3 { font-size: 1.32rem; margin: 0 0 .35rem; color: var(--ink); }
+    .toc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.15rem 1.35rem; margin: 1.9rem 0 0; box-shadow: var(--shadow-card); }
+    .tr-body .toc h2 { font-size: .78rem; margin: 0 0 .65rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .toc ol { margin: 0; padding-left: 1.25rem; columns: 1; }
+    @media (min-width: 640px) { .toc ol { columns: 2; column-gap: 2rem; } }
+    .toc li { margin: .3rem 0; break-inside: avoid; font-size: .94rem; }
+    .tr-item {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 1.1rem 1.2rem 1.15rem; margin: 0 0 1rem; box-shadow: var(--shadow-card);
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .tr-item:hover { border-color: var(--line-strong); box-shadow: var(--shadow-hover); }
+    .tr-item p { margin: 0 0 .65rem; color: var(--muted); font-size: .94rem; }
+    .tr-item p:last-child { margin-bottom: 0; }
+    .tr-item .btn, .tr-cta .btn, .tr-plan .btn { min-height: 2.45rem; padding: .52rem 1.15rem; font-size: .86rem; }
+    .tr-ext { display: block; margin: .42rem 0 0; font-size: .78rem; color: var(--muted); font-family: var(--font-sans); }
+    .tr-cta { margin: 1.2rem 0 0; padding: 1.1rem 1.25rem; background: var(--disclose); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 12px; }
+    .tr-cta p { margin: 0 0 .65rem; font-weight: 600; }
+    .tr-plan { margin: 2.8rem 0 0; background: #141416; color: #FAF8F4; border: 1px solid rgba(201,169,110,.3); border-radius: 16px; padding: 1.5rem 1.65rem 1.65rem; box-shadow: 0 18px 46px rgba(14,15,18,.16); }
+    .tr-plan h2 { color: #FAF8F4; margin: 0 0 .45rem; }
+    .tr-plan p { margin: 0 0 1.1rem; color: #C2BCB2; font-size: .95rem; }
+    .tr-plan .tr-ext { color: #9A9389; }
+    .tr-plan-row { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
+    .tr-plan .btn { background: #C9A96E; color: #11100E; font-weight: 600; }
+    .tr-plan .btn:hover { background: #D9BC86; color: #11100E; }
+    .tr-verify { background: var(--disclose); border: 1px dashed var(--gold); border-radius: 14px; padding: 1rem 1.25rem; margin: 2.6rem 0 0; }
+    .tr-verify h2 { color: var(--gold-text); font-size: 1.25rem; margin: 0 0 .5rem; }
+    .tr-verify ul { margin: 0; padding-left: 1.2rem; }
+    .tr-quick { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 14px; padding: 1.15rem 1.3rem; margin: 0 0 1.5rem; box-shadow: var(--shadow-card); }
+    .tr-quick h2 { font-size: .78rem; margin: 0 0 .85rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .tr-quick-list { display: grid; gap: .85rem; }
+    .tr-quick-row { display: grid; gap: .4rem .9rem; align-items: center; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .tr-quick-row:first-child { padding-top: 0; border-top: 0; }
+    @media (min-width: 680px) { .tr-quick-row { grid-template-columns: 1fr auto; } }
+    .tr-quick-row strong { display: block; font-family: var(--font-sans); font-size: .92rem; font-weight: 600; color: var(--ink); margin-bottom: .15rem; }
+    .tr-quick-row p { margin: 0; font-size: .9rem; color: var(--muted); }
+    .tr-quick-act { display: flex; flex-direction: column; align-items: flex-start; }
+    .tr-quick-act .btn { min-height: 2.35rem; padding: .48rem 1rem; font-size: .84rem; white-space: nowrap; }
+    .tr-widget-box { margin: 1.5rem 0 0; }
+    .tr-widget-head { font-size: 1.02rem; margin: 0 0 .65rem; color: var(--ink); font-family: var(--font-sans); font-weight: 600; }
+    .tr-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.1rem 0 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); box-shadow: var(--shadow-card); }
+    .tr-table { width: 100%; border-collapse: collapse; min-width: 540px; font-size: .9rem; }
+    .tr-table th, .tr-table td { text-align: left; padding: .82rem .95rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .tr-table tr:last-child td { border-bottom: 0; }
+    .tr-table th { font-family: var(--font-sans); font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); background: var(--disclose); border-bottom: 1px solid var(--line-strong); }
+    .tr-table td:first-child { font-family: var(--font-sans); font-weight: 600; white-space: nowrap; color: var(--ink); }
+    .tr-table .btn { min-height: 2.15rem; padding: .42rem .85rem; font-size: .82rem; }
+    .tr-note { font-size: .92rem; color: var(--muted); margin: 2rem 0 0; }
+    .tr-back { display: inline-block; margin: 2rem 0 0; font-family: var(--font-sans); font-size: .86rem; letter-spacing: .04em; font-weight: 600; }
+
+    .tp-sec { margin: clamp(2.2rem, 4.5vw, 3.2rem) 0 0; }
+    .tp-sec h2 { margin: 0 0 .4rem; font-size: clamp(1.6rem, 3.2vw, 2.05rem); }
+    .tp-sub { margin: 0 0 1.2rem; color: var(--muted); font-size: .95rem; }
+    .tp-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); }
+    .tp-card {
+      display: flex; flex-direction: column; align-items: flex-start;
+      background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold);
+      border-radius: 14px; padding: 1.05rem 1.15rem 1.15rem; color: var(--ink); text-decoration: none;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tp-card:hover, .tp-card:focus-visible { border-color: var(--gold); color: var(--ink); text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+    .tp-tag { font-family: var(--font-sans); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--gold-text); }
+    .tp-name { font-family: var(--font-display); font-size: 1.32rem; font-weight: 600; margin: .25rem 0 .35rem; color: var(--ink); }
+    .tp-card p { margin: 0 0 .9rem; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+    .tp-cta { margin-top: auto; font-family: var(--font-sans); font-weight: 600; font-size: .84rem; letter-spacing: .04em; color: var(--ink); }
+    .tp-card:hover .tp-cta { color: var(--gold-text); }
+    .tp-ad { font-weight: 400; color: var(--muted); font-size: .74rem; }
+    .tp-disc { margin: .9rem 0 0; font-size: .82rem; color: var(--muted); }
+
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hallstatt, Austria Travel Guide | LimaVibe","description":"A practical editorial guide to Hallstatt: the UNESCO Salzkammergut landscape, best seasons, where to stay, the salt mine and Skywalk, lake boats, Dachstein, a 2–3-day itinerary and how to get there.","inLanguage":"en","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"LimaVibe","url":"https://limavibe.com/"},"publisher":{"@type":"Organization","name":"LimaVibe","url":"https://limavibe.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://limavibe.com/travel/hallstatt/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LimaVibe","item":"https://limavibe.com/"},{"@type":"ListItem","position":2,"name":"Travel","item":"https://limavibe.com/travel/"},{"@type":"ListItem","position":3,"name":"Hallstatt, Austria","item":"https://limavibe.com/travel/hallstatt/"}]}</script>
+  <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="H5QPZH2"></script>
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldtp.cc/NjIzMTUy.js?t=623152';
+      document.head.appendChild(script);
+  })();
+</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the guide</a>
+  <header class="site-header">
+    <div class="wrap">
+    <nav class="topnav" aria-label="Primary">
+      <a class="mark" href="../../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span class="wordmark">LimaVibe</span></a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Shop</a>
+        <a href="../../picks/">Pet Picks</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../../astrology/">Astrology</a>
+        <a href="../../travel/" aria-current="page">Travel</a>
+        <a href="../../trading-tools/">Trading</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free Guide</a>
+        <details class="lang-switch">
+          <summary aria-label="Language: English"><span aria-hidden="true">EN</span></summary>
+      <ul aria-label="Language">
+        <li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li>
+        <li><a href="../../el/travel/hallstatt/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="../../ru/travel/hallstatt/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="../../pl/travel/hallstatt/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <article>
+    <div class="tr-head">
+      <p class="kicker">Austria · Travel guide</p>
+      <h1>Hallstatt, Austria</h1>
+      <p class="lede">Hallstatt is a tiny lakeside village squeezed between Lake Hallstatt and the steep Dachstein mountains, with pastel houses, salt-mining history stretching back thousands of years and one of the most photographed views in the Alps.</p>
+      <p class="byline">By LimaVibe · Updated 24 December 2026</p>
+      <aside class="disclose tr-disclose" role="note"><p class="main">Some links are affiliate links; I may earn a commission at no extra cost to you. Car rental links go to DiscoverCars and tour and activity links (including the embedded tour widget) go to GetYourGuide; both are affiliate links. Until our Booking.com affiliate ID is set up, links to Booking.com are ordinary links. I leave prices off because they change; check the booking site for current ones.</p></aside>
+    </div>
+    <div class="tr-hero"><img class="tr-photo" src="../img/hallstatt.svg" alt="Hallstatt village with its church spire and pastel houses along Lake Hallstatt, a passenger boat at the jetty and the Dachstein mountains behind" width="1100" height="619" fetchpriority="high" decoding="async"></div>
+    <p class="tr-photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG" target="_blank" rel="noopener">C.Stadler/Bwag</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (cropped)</p>
+    <div class="tr-body">
+    <aside class="tr-quick" aria-labelledby="quick-h"><h2 id="quick-h">Quick booking — Hallstatt in a nutshell</h2><div class="tr-quick-list">
+      <div class="tr-quick-row"><div><strong>Car rental</strong><p>You don't need a car in the village, but one makes it easy to explore the wider Salzkammergut lakes, Gosausee and St. Wolfgang.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/austria/salzburg?a_aid=ellint&amp;data1=en-hallstatt" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="hallstatt" data-placement="quick-discovercars-1">Compare Salzburg &amp; Salzkammergut car rentals</a><span class="tr-ext">Opens DiscoverCars in a new tab · Affiliate link</span></div></div>
+      <div class="tr-quick-row"><div><strong>Top bookable tour</strong><p>The Salzwelten Hallstatt salt mine and the Skywalk World Heritage View, reached by the Salzbergbahn funicular above the village.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Hallstatt+Salt+Mine+Skywalk&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-quick-getyourguide-2" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="quick-getyourguide-2">Check salt mine &amp; Skywalk tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></div></div>
+      <div class="tr-quick-row"><div><strong>Best base to stay</strong><p>The Hallstatt village waterfront, so you can enjoy the lanes and lake in the quiet early morning and evening.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Hallstatt%2C%20Austria&amp;lang=en-gb" target="_blank" rel="noopener" data-partner="booking" data-guide="hallstatt" data-placement="quick-booking-3">Check Hallstatt village stays</a><span class="tr-ext">Opens Booking.com in a new tab</span></div></div>
+    </div></aside>
+    <nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">In this guide</h2><ol><li><a href="#overview">Hallstatt at a glance</a></li><li><a href="#where-to-stay">Where to stay</a></li><li><a href="#things-to-do">Things to do</a></li><li><a href="#getting-around">Getting around</a></li><li><a href="#tips">Practical tips</a></li><li><a href="#itinerary">Suggested 2–3-day itinerary</a></li></ol></nav>
+    <section id="overview">
+      <h2>Hallstatt at a glance</h2>
+      <p>Hallstatt sits on the western shore of Lake Hallstatt (Hallstätter See) in Upper Austria's Salzkammergut, a region of lakes and mountains between Salzburg and the Dachstein massif. Salt has been mined in the mountain above the village since prehistoric times, and the Hallstatt culture of the early Iron Age is named after the site. Today the village and its surroundings form part of the UNESCO World Heritage site Hallstatt-Dachstein / Salzkammergut Cultural Landscape.</p>
+      <p>Spring (April to June) and autumn (September to October) are good times for calmer streets, clear lake reflections and colourful mountain slopes. In winter, snow turns the rooftops and lanes into a quiet Alpine scene, though some mountain lifts and caves run on seasonal schedules. Whatever the season, day-trip coaches and tour groups arrive in the middle of the day, so come early in the morning or, better still, stay overnight and enjoy the village once the day visitors have left.</p>
+      <p>By public transport, ÖBB trains from Salzburg or Vienna run to Hallstatt Bahnhof, on the opposite shore of the lake; from the station a ferry crosses to the village landing, timed to meet the trains. By car, the scenic route leads through the Salzkammergut lakes; park in the P1–P3 car parks outside the village centre, which is largely car-free.</p>
+    </section>
+    <section id="where-to-stay">
+      <h2>Where to stay</h2>
+      <p>Hallstatt is small, so where you stay shapes how much of the quiet you get to enjoy. These are general areas rather than specific hotel recommendations; compare current availability on the booking site.</p>
+    <div class="tr-item"><h3>Hallstatt village waterfront</h3><p>Guesthouses and small hotels along the lake and in the old lanes, steps from Marktplatz, the ferry landing and the Classic Viewpoint — ideal for early-morning and evening walks.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Hallstatt%2C%20Austria&amp;lang=en-gb" target="_blank" rel="noopener" data-partner="booking" data-guide="hallstatt" data-placement="stay-village" aria-label="Check Hallstatt village stays: Hallstatt village waterfront">Check Hallstatt village stays</a><span class="tr-ext">Opens Booking.com in a new tab</span></p></div>
+    <div class="tr-item"><h3>Lahn district</h3><p>The northern part of Hallstatt, near the Salzbergbahn valley station and the tunnel entrance, with lakeside guesthouses and a slightly quieter feel.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Hallstatt%2C%20Austria&amp;lang=en-gb" target="_blank" rel="noopener" data-partner="booking" data-guide="hallstatt" data-placement="stay-lahn" aria-label="Check Lahn area stays: Lahn district">Check Lahn area stays</a><span class="tr-ext">Opens Booking.com in a new tab</span></p></div>
+    <div class="tr-item"><h3>Obertraun (across the lake)</h3><p>A village on the eastern shore near Hallstatt station, with views back to Hallstatt and the valley station of the Dachstein Krippenstein cable car.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Obertraun%2C%20Austria&amp;lang=en-gb" target="_blank" rel="noopener" data-partner="booking" data-guide="hallstatt" data-placement="stay-obertraun" aria-label="Check Obertraun stays: Obertraun (across the lake)">Check Obertraun stays</a><span class="tr-ext">Opens Booking.com in a new tab</span></p></div>
+    <div class="tr-item"><h3>Bad Goisern &amp; St. Wolfgang</h3><p>Nearby Salzkammergut towns with more space and a wider choice of places to stay, linked to Hallstatt by road and, for St. Wolfgang, by lake and mountain railways.</p><p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Bad%20Goisern%2C%20Austria&amp;lang=en-gb" target="_blank" rel="noopener" data-partner="booking" data-guide="hallstatt" data-placement="stay-nearby" aria-label="Check Bad Goisern stays: Bad Goisern &amp; St. Wolfgang">Check Bad Goisern stays</a><span class="tr-ext">Opens Booking.com in a new tab</span></p></div>
+    <div class="tr-cta"><p>Places to stay in Hallstatt, Austria</p><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Hallstatt%2C%20Austria&amp;lang=en-gb" target="_blank" rel="noopener" data-partner="booking" data-guide="hallstatt" data-placement="stay-general">Compare all Hallstatt stays</a><span class="tr-ext">Opens Booking.com in a new tab</span></div>
+    </section>
+    <figure class="tr-break">
+      <img src="../img/hallstatt-market.svg" alt="Hallstatt Market Square (Marktplatz) with pastel Alpine houses, flower-filled balconies and a stone fountain" width="1100" height="619" loading="lazy" decoding="async">
+      <figcaption>Marktplatz, the small market square at the heart of Hallstatt, lined with pastel houses and flower-filled balconies · Photo: <a href="https://commons.wikimedia.org/wiki/File:Marktplatz,_Hallstatt,_17.05.2019.jpg" target="_blank" rel="noopener">Liberaler Humanist</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> (cropped)</figcaption>
+    </figure>
+    <section id="things-to-do">
+      <h2>Things to do</h2>
+      <p>Hallstatt rewards slow wandering more than ticking off sights, but a few experiences are worth planning ahead, especially the salt mine and mountain viewpoints. Opening times and seasonal schedules change, so check before you go.</p>
+    <div class="tr-item"><h3>Hallstatt Salt Mine (Salzwelten) &amp; Skywalk World Heritage View</h3><p>Ride the Salzbergbahn funicular up the mountainside to the historic salt mine, one of the oldest in the world, then walk out to the Skywalk viewing platform for a panorama over the village, the lake and the Dachstein peaks.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Hallstatt+Salt+Mine+Skywalk&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-tours-saltmine" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="tours-saltmine" aria-label="Check salt mine &amp; Skywalk tours: Hallstatt Salt Mine (Salzwelten) &amp; Skywalk World Heritage View">Check salt mine &amp; Skywalk tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>Hallstatt Day Trips from Salzburg or Vienna</h3><p>Guided day trips from Salzburg or Vienna combine Hallstatt with other Salzkammergut stops, a convenient option if you are not staying overnight.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Hallstatt+day+trip+from+Salzburg+Vienna&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-tours-daytrips" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="tours-daytrips" aria-label="Browse Hallstatt day trips: Hallstatt Day Trips from Salzburg or Vienna">Browse Hallstatt day trips</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>Lake Hallstatt Boat Cruise, Ferry &amp; Village Walking Tour</h3><p>Cross the lake on the ferry or join a boat cruise for views of the village from the water, then explore Marktplatz, the lakeside lanes and the Classic Viewpoint on a guided walk.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Lake+Hallstatt+boat+cruise+Hallstatt+walking+tour&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-tours-boat" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="tours-boat" aria-label="Browse boat trips &amp; walking tours: Lake Hallstatt Boat Cruise, Ferry &amp; Village Walking Tour">Browse boat trips &amp; walking tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>Dachstein Krippenstein: Five Fingers &amp; Giant Ice Cave</h3><p>From Obertraun, cable cars climb to the Krippenstein plateau, home to the Five Fingers viewing platform over the lake and the Giant Ice Cave (Rieseneishöhle).</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Dachstein+Krippenstein+Five+Fingers+Ice+Cave&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-tours-dachstein" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="tours-dachstein" aria-label="Check Dachstein Krippenstein tours: Dachstein Krippenstein: Five Fingers &amp; Giant Ice Cave">Check Dachstein Krippenstein tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>Salzkammergut Lakes (St. Wolfgang, Gosausee) &amp; the Bone House</h3><p>Explore neighbouring lakes such as Lake Wolfgang with the village of St. Wolfgang, and Gosausee beneath the Dachstein glaciers. Back in Hallstatt, the Bone House (Beinhaus) beside the Catholic parish church holds painted skulls, a local tradition.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Salzkammergut+lakes+St+Wolfgang+Gosausee+Hallstatt&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-tours-lakes" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="tours-lakes" aria-label="Browse Salzkammergut lake tours: Salzkammergut Lakes (St. Wolfgang, Gosausee) &amp; the Bone House">Browse Salzkammergut lake tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    </section>
+    <figure class="tr-break">
+      <img src="../img/hallstatt-skywalk.svg" alt="View from the Hallstatt Skywalk viewing platform high above Lake Hallstatt, with misty mountains and the lake below" width="1100" height="619" loading="lazy" decoding="async">
+      <figcaption>The Hallstatt Skywalk (World Heritage View) high above the village, looking down the length of Lake Hallstatt · Photo: <a href="https://commons.wikimedia.org/wiki/File:Hallstatt_Aussichtsplattform.jpg" target="_blank" rel="noopener">Marco Almbauer</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (cropped)</figcaption>
+    </figure>
+    <section id="getting-around">
+      <h2>Getting around</h2>
+      <p>Hallstatt itself is best explored on foot: the village is compact, with steep lanes and steps between the lake and the houses on the slope. The ferry links Hallstatt Bahnhof with the village, and local buses connect Hallstatt with Obertraun, Bad Goisern and other Salzkammergut towns.</p>
+      <p>The village centre is largely car-free, and drivers park in the P1–P3 car parks on the edge of the village. A rental car is most useful for exploring the wider Salzkammergut, such as Gosausee, St. Wolfgang, Bad Ischl and the Dachstein cable cars at Obertraun, at your own pace.</p>
+    <div class="tr-cta"><p>Car rentals for the Salzkammergut lakes</p><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/austria/salzburg?a_aid=ellint&amp;data1=en-hallstatt" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="hallstatt" data-placement="car-general">Compare Salzburg &amp; Salzkammergut car rentals</a><span class="tr-ext">Opens DiscoverCars in a new tab · Affiliate link</span></div>
+    </section>
+    <section id="tips">
+      <h2>Practical tips</h2>
+    <div class="tr-item"><h3>Arrive early or stay overnight</h3><p>Day-trip groups fill the lanes around midday. Early mornings and evenings are the calmest times to walk the waterfront and visit the Classic Viewpoint.</p></div>
+    <div class="tr-item"><h3>Wear good shoes</h3><p>Lanes are cobbled and steep in places, and the paths around the Skywalk, the Classic Viewpoint and the Dachstein viewpoints can be uneven.</p></div>
+    <div class="tr-item"><h3>Check mountain schedules</h3><p>The Salzbergbahn, the Dachstein cable cars and the ice caves operate seasonally and can close for maintenance or weather; confirm times before you go.</p></div>
+    <div class="tr-item"><h3>Be respectful at the Bone House</h3><p>The Beinhaus is a small, quiet memorial space beside the church. Keep voices low and follow any photography rules posted on site.</p></div>
+    </section>
+    <figure class="tr-break">
+      <img src="../img/hallstatt-lake.svg" alt="Wooden boathouses on Lake Hallstatt below the church spire of Hallstatt, with steep forested mountains across the water" width="1100" height="619" loading="lazy" decoding="async">
+      <figcaption>Wooden boathouses on Lake Hallstatt beneath the church spire — the lake is the heart of daily life and the best way to arrive is by boat · Photo: <a href="https://commons.wikimedia.org/wiki/File:Bootsh%C3%A4user_am_Hallstattsee_02.jpg" target="_blank" rel="noopener">Burkhard Mücke</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (cropped)</figcaption>
+    </figure>
+    <section id="itinerary">
+      <h2>Suggested 2–3-day itinerary</h2>
+      <div class="tr-itin-wrap"><table class="tr-itin">
+        <thead><tr><th>Day</th><th>Main stops</th><th>Top bookable option</th></tr></thead>
+        <tbody>
+          <tr><td>Day 1</td><td>Arrive by ferry from Hallstatt Bahnhof, wander Marktplatz and the lakeside lanes, walk to the Classic Viewpoint for the postcard view, visit the Bone House (Beinhaus), and enjoy the waterfront in the evening</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Hallstatt+walking+tour&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-itin-day1" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="itin-day1" aria-label="Browse Hallstatt walking tours: Day 1">Browse Hallstatt walking tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></td></tr>
+          <tr><td>Day 2</td><td>Morning at the Salzwelten salt mine and the Skywalk World Heritage View via the Salzbergbahn, then an afternoon Lake Hallstatt boat ride</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Hallstatt+Salt+Mine+Skywalk&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-itin-day2" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="itin-day2" aria-label="Check salt mine &amp; Skywalk tours: Day 2">Check salt mine &amp; Skywalk tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></td></tr>
+          <tr><td>Day 3</td><td>Dachstein Krippenstein with the Five Fingers viewpoint and the Giant Ice Cave, or a loop to Gosausee and St. Wolfgang in the Salzkammergut</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Dachstein+Krippenstein+Five+Fingers+Ice+Cave&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-itin-day3" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="itin-day3" aria-label="Check Dachstein &amp; lake tours: Day 3">Check Dachstein &amp; lake tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <div class="tr-gyg-widget" style="margin:1.6rem 0 0"><div data-gyg-widget="auto" data-gyg-partner-id="H5QPZH2"></div></div>
+    <aside class="tr-plan"><h2>Plan your trip</h2><p>Stays, tours and car rentals are booked directly on the partner sites, so I never see your booking details.</p><div class="tr-plan-row"><div><a class="btn btn-accent tr-btn" href="https://www.booking.com/searchresults.html?ss=Hallstatt%2C%20Austria&amp;lang=en-gb" target="_blank" rel="noopener" data-partner="booking" data-guide="hallstatt" data-placement="plan-stay">Book a stay</a><span class="tr-ext">Opens Booking.com in a new tab</span></div><div><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Hallstatt&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-hallstatt-plan-tours" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="hallstatt" data-placement="plan-tours">Book tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></div><div><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/austria/salzburg?a_aid=ellint&amp;data1=en-hallstatt" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="hallstatt" data-placement="plan-car">Compare car rentals</a><span class="tr-ext">Opens DiscoverCars in a new tab · Affiliate link</span></div></div></aside>
+    <section class="tp-sec" aria-labelledby="tp-h-guide-hallstatt">
+      <h2 id="tp-h-guide-hallstatt">Travel essentials</h2>
+      <p class="tp-sub">Handy services for the parts of a trip around the flight.</p>
+      <div class="tp-grid">
+<a class="tp-card" href="https://airhelp.tpm.lv/677t06tl" target="_blank" rel="sponsored noopener" data-tp-brand="AirHelp" data-placement="guide-hallstatt"><span class="tp-tag">Flight compensation</span><span class="tp-name">AirHelp</span><p>Flight delayed, cancelled or overbooked? Check if you can claim compensation.</p><span class="tp-cta">Check my flight &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://kiwi.tpm.lv/Rkz6hDLq" target="_blank" rel="sponsored noopener" data-tp-brand="Kiwi.com" data-placement="guide-hallstatt"><span class="tp-tag">Flights</span><span class="tp-name">Kiwi.com</span><p>Search and compare flight routes, including combinations across airlines.</p><span class="tp-cta">Search flights &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://tpm.lv/S9NS7wM0" target="_blank" rel="sponsored noopener" data-tp-brand="Welcome Pickups" data-placement="guide-hallstatt"><span class="tp-tag">Airport transfer</span><span class="tp-name">Welcome Pickups</span><p>Pre-book a driver who meets you at arrivals and takes you to your stay.</p><span class="tp-cta">Book a transfer &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://yesim.tpm.lv/41dQ5Ave" target="_blank" rel="sponsored noopener" data-tp-brand="Yesim eSIM" data-placement="guide-hallstatt"><span class="tp-tag">Travel eSIM</span><span class="tp-name">Yesim eSIM</span><p>Mobile data on arrival without hunting for a local SIM card.</p><span class="tp-cta">See Yesim plans &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://airalo.tpm.lv/rDrQleay" target="_blank" rel="sponsored noopener" data-tp-brand="Airalo eSIM" data-placement="guide-hallstatt"><span class="tp-tag">Travel eSIM</span><span class="tp-name">Airalo eSIM</span><p>Install a data eSIM for your destination before you fly.</p><span class="tp-cta">See Airalo eSIMs &rarr; <span class="tp-ad">Ad</span></span></a>
+      </div>
+      <p class="tp-disc" role="note">Affiliate links: if you book through them we may earn a commission, at no extra cost to you. Opens the partner site in a new tab.</p>
+      <script>document.currentScript.parentNode.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-tp-brand]');if(a&&typeof gtag==='function')gtag('event','travelpayouts_click',{brand:a.getAttribute('data-tp-brand'),placement:a.getAttribute('data-placement')||'',page_language:'en'});});</script>
+    </section>
+    <p class="tr-note">Opening hours, entry rules and transport timetables change. Check official sources before you travel.</p>
+    <a class="tr-back" href="../">← All travel guides</a>
+    </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a class="foot-mark" href="../../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span>LimaVibe</span></a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Ko-fi shop</a>
+        ·
+        <a href="../../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../../guides/">Pet Guides</a>
+        ·
+        <a href="../../astrology/">Pet Astrology</a>
+        ·
+        <a href="../../trading-tools/">Trading tools</a>
+        ·
+        <a href="../../travel/">Travel</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p>As an Amazon Associate I earn from qualifying purchases. #ad</p>
+      <p class="fine">Product links on this page are affiliate links (#ad). I may earn a commission if you buy through them, at no extra cost to you. Names, features, and descriptions are taken from the product listing and our published pin copy. I do not invent reviews, ratings, or prices.</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-24" hidden>2026-12-24</time>
+</body>
+</html>
