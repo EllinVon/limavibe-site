@@ -2024,4 +2024,48 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://limavibe.com/free-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/free-guide/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/el/free-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/free-guide/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/pl/free-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/free-guide/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://limavibe.com/ru/free-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://limavibe.com/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://limavibe.com/el/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/free-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limavibe.com/free-guide/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
