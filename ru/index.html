@@ -478,6 +478,15 @@
       margin: -.5rem 0 1.4rem;
       font-size: .96rem;
     }
+    .home-travel-grid { display: grid; gap: 1.15rem; grid-template-columns: 1fr; }
+    @media (min-width: 640px) { .home-travel-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 960px) { .home-travel-grid { grid-template-columns: repeat(3, 1fr); } }
+    .home-city-card { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-card); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .home-city-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); color: var(--ink); }
+    .home-city-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #EAE4D9; }
+    .home-city-body { padding: .95rem 1.1rem 1.1rem; display: flex; flex-direction: column; gap: .2rem; }
+    .home-city-body strong { font-family: var(--font-display); font-size: 1.38rem; font-weight: 600; line-height: 1.15; color: var(--ink); }
+    .home-city-body span { font-size: .88rem; color: var(--muted); }
     .travel-note {
       margin: 1.35rem 0 0;
       color: var(--muted);
@@ -520,22 +529,15 @@
     .tools-banner p { margin: 0; color: #B4AEA3; font-size: .96rem; }
     .tools-banner .btn { background: #C9A96E; color: #11100E; font-weight: 600; flex: 0 0 auto; }
     .tools-banner .btn:hover { background: #D9BC86; color: #11100E; }
+    .foot-legal { margin: .55rem 0 .9rem; font-size: .86rem; opacity: .92; }
+    .foot-cookie-btn { background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+    .foot-cookie-btn:hover, .foot-cookie-btn:focus-visible { color: var(--gold); outline: none; }
     @media (max-width: 640px) {
       .tools-banner-inner { padding: 1.25rem; gap: 1.1rem; }
       .tools-banner-art { width: 110px; }
       .tools-banner-photo { width: 100%; height: auto; aspect-ratio: 16 / 9; }
     }
 
-
-    .home-travel-grid { display: grid; gap: 1.15rem; grid-template-columns: 1fr; }
-    @media (min-width: 640px) { .home-travel-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (min-width: 960px) { .home-travel-grid { grid-template-columns: repeat(3, 1fr); } }
-    .home-city-card { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-card); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-    .home-city-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); color: var(--ink); }
-    .home-city-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #EAE4D9; }
-    .home-city-body { padding: .95rem 1.1rem 1.1rem; display: flex; flex-direction: column; gap: .2rem; }
-    .home-city-body strong { font-family: var(--font-display); font-size: 1.38rem; font-weight: 600; line-height: 1.15; color: var(--ink); }
-    .home-city-body span { font-size: .88rem; color: var(--muted); }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "LimaVibe", "url": "https://limavibe.com/ru/", "inLanguage": "ru", "description": "Независимые подборки для собак и кошек, путеводители по Кипру и Европе и инструменты MetaTrader 5 от LimaVibe."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "LimaVibe", "url": "https://limavibe.com/", "logo": "https://limavibe.com/favicon.svg"}</script>
@@ -740,11 +742,11 @@
             <img src="../travel/img/athens-greece.svg" alt="Афины, Греция" width="640" height="400" loading="lazy" decoding="async">
             <span class="home-city-body"><strong>Афины, Греция</strong><span>Акрополь и острова</span></span>
           </a>
-          <a class="home-city-card" href="travel/london-uk/" data-il="home-city">
+          <a class="home-city-card" href="travel/london-uk/">
             <img src="../travel/img/london-uk.svg" alt="Лондон, Великобритания" width="640" height="400" loading="lazy" decoding="async">
             <span class="home-city-body"><strong>Лондон, Великобритания</strong><span>Темза и музеи</span></span>
           </a>
-          <a class="home-city-card" href="travel/new-york-city-usa/" data-il="home-city">
+          <a class="home-city-card" href="travel/new-york-city-usa/">
             <img src="../travel/img/new-york-city-usa.svg" alt="Нью-Йорк, США" width="640" height="400" loading="lazy" decoding="async">
             <span class="home-city-body"><strong>Нью-Йорк, США</strong><span>Небоскрёбы и районы</span></span>
           </a>
@@ -792,6 +794,6 @@
     </div>
   </footer>
 
-  <time datetime="2026-12-24" hidden>2026-12-24</time>
+  <time datetime="2026-12-25" hidden>2026-12-25</time>
 </body>
 </html>
