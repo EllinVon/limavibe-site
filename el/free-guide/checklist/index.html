@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('lv_cookie_consent') === 'analytics') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'el' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'el' });
+    }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'el' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'el' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'el' });
+    }, true);
+  </script>
+  <script src="../../../assets/consent.js" defer></script>
+  <title>Λίστα ελέγχου για ταξίδια σε Κύπρο και Ευρώπη | LimaVibe</title>
+  <meta name="description" content="Εκτυπώσιμη λίστα ελέγχου για συνδρομητές: έλεγχοι πριν την κράτηση, έγγραφα, eSIM, αεροδρόμιο και ενοικίαση αυτοκινήτου, δικαιώματα πτήσης και αποσκευές.">
+  <link rel="canonical" href="https://limavibe.com/el/free-guide/checklist/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/free-guide/checklist/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/free-guide/checklist/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/free-guide/checklist/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/free-guide/checklist/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/free-guide/checklist/">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#151412">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:title" content="Λίστα ελέγχου για ταξίδια σε Κύπρο και Ευρώπη | LimaVibe">
+  <meta property="og:description" content="Εκτυπώσιμη λίστα ελέγχου για συνδρομητές: έλεγχοι πριν την κράτηση, έγγραφα, eSIM, αεροδρόμιο και ενοικίαση αυτοκινήτου, δικαιώματα πτήσης και αποσκευές.">
+  <meta property="og:url" content="https://limavibe.com/el/free-guide/checklist/">
+  <meta property="og:image" content="https://limavibe.com/assets/og/travel.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Λίστα ελέγχου για ταξίδια σε Κύπρο και Ευρώπη | LimaVibe">
+  <meta name="twitter:description" content="Εκτυπώσιμη λίστα ελέγχου για συνδρομητές: έλεγχοι πριν την κράτηση, έγγραφα, eSIM, αεροδρόμιο και ενοικίαση αυτοκινήτου, δικαιώματα πτήσης και αποσκευές.">
+  <meta name="twitter:image" content="https://limavibe.com/assets/og/travel.jpg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #FAF8F4;
+      --ink: #151412;
+      --muted: #59544C;
+      --card: #FFFFFF;
+      --line: rgba(182, 145, 84, 0.24);
+      --line-strong: rgba(182, 145, 84, 0.48);
+      --gold: #B69154;
+      --gold-text: #8C6A32;
+      --accent: #8C6A32;
+      --accent-hover: #705222;
+      --forest: #151412;
+      --forest-hover: #2C2924;
+      --disclose: #F3EFE6;
+      --focus: #B69154;
+      --font-display: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --shadow-card: 0 12px 36px rgba(20, 18, 15, 0.05);
+      --shadow-hover: 0 18px 44px rgba(20, 18, 15, 0.09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--line-strong); transition: color .2s ease, border-color .2s ease; }
+    a:hover { color: var(--gold-text); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: var(--card);
+      color: var(--ink);
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 50; }
+    .wrap {
+      width: min(72rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: var(--font-sans);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-text);
+      margin: 0 0 .55rem;
+    }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.012em;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: .95rem 0;
+    }
+    .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      text-decoration: none;
+      color: inherit;
+    }
+    .topnav .wordmark {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .logo-mark { height: 34px; width: 34px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .45rem; vertical-align: middle; font-family: var(--font-display); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 28px; width: 28px; } .topnav .wordmark { font-size: 1.15rem; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .15rem .3rem;
+      font-family: var(--font-sans);
+      font-size: .74rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .42rem .72rem;
+      border-radius: 999px;
+      transition: color .2s ease, background .2s ease, opacity .2s ease;
+    }
+    .nav-links a:hover { color: inherit; opacity: .82; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1.5px 0 var(--gold);
+    }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .82rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--ink); }
+    .site-header .nav-links a:hover { color: var(--gold-text); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: .9rem 1.15rem;
+      margin: 0 0 1.6rem;
+    }
+    .disclose p { margin: 0; font-size: .92rem; }
+    .disclose .main { font-weight: 600; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .88rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--line-strong);
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #EAE4D9;
+    }
+    .card-body {
+      padding: 1.15rem 1.25rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.32rem;
+      line-height: 1.22;
+      margin: 0 0 .5rem;
+      color: var(--ink);
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1.05rem;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.7rem;
+      padding: .68rem 1.35rem;
+      background: var(--forest);
+      color: #FAF8F4;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover { background: var(--forest-hover); color: #FFFFFF; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(20,18,15,.14); }
+    .btn-accent { background: var(--accent); color: #FFFFFF; }
+    .btn-accent:hover { background: var(--accent-hover); color: #FFFFFF; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: var(--font-sans);
+      font-size: .78rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2.25rem 0 3rem;
+      color: var(--muted);
+      font-size: .9rem;
+      margin-top: clamp(3rem, 6vw, 4.5rem);
+    }
+    footer p { margin: 0 0 .65rem; }
+    footer .fine { font-size: .84rem; max-width: 48rem; line-height: 1.6; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .38rem .72rem; border-radius: 999px;
+      border: 1px solid var(--line-strong); line-height: 1.2; display: inline-flex; align-items: center; gap: .38rem;
+      transition: border-color .2s ease;
+    }
+    .lang-switch summary:hover { border-color: var(--gold); }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .38rem; height: .38rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 50; top: calc(100% + .45rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 14px 36px rgba(20,18,15,.16);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .9rem; font-weight: 400; padding: .52rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--gold-text); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 600; color: var(--gold-text); box-shadow: none; }
+    .lang-bar { background: #151412; color: #FAF8F4; font-family: var(--font-sans); font-size: .88rem; padding: .5rem 1rem; text-align: center; border-bottom: 1px solid rgba(201,169,110,.3); }
+    .lang-bar a { color: #C9A96E; font-weight: 600; }
+    .lang-bar button { background: none; border: 0; color: #FAF8F4; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .tr-head { padding: clamp(2rem, 4vw, 3rem) 0 0; }
+    .tr-head h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin: 0 0 .65rem; }
+    .tr-head .lede { margin: 0 0 1.15rem; color: var(--muted); font-size: 1.08rem; max-width: 44rem; }
+    .byline { font-family: var(--font-sans); font-size: .82rem; letter-spacing: .04em; color: var(--muted); margin: 0 0 1.2rem; }
+    .tr-disclose { max-width: 46rem; margin: 0 0 1.6rem; }
+    .tr-disclose h2 { margin: 0 0 .25rem; font-size: .74rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .tr-hero { margin: 0 0 1.9rem; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 2.2 / 1; background: #EAE4D9; box-shadow: var(--shadow-card); }
+    .tr-hero .tr-art, .tr-card-art .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-hero .tr-photo, .tr-card-art .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-photo-credit { margin: -1.4rem 0 1.6rem; font-size: .76rem; color: var(--muted); text-align: right; }
+    .tr-photo-credit a { color: inherit; }
+    .tr-break { margin: 1.75rem 0 1.9rem; }
+    .tr-break img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); background: #EAE4D9; box-shadow: var(--shadow-card); }
+    .tr-break figcaption { margin: .55rem 0 0; font-size: .82rem; color: var(--muted); font-family: var(--font-sans); }
+    .tr-break figcaption a { color: inherit; }
+    .tr-grid { display: grid; gap: 1.4rem; grid-template-columns: 1fr; margin: 1.4rem 0 1.75rem; }
+    @media (min-width: 760px) { .tr-grid { grid-template-columns: 1fr 1fr; } }
+    .tr-card {
+      display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; overflow: hidden; color: var(--ink); box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tr-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); }
+    .tr-card-art { aspect-ratio: 16 / 9; background: #EAE4D9; }
+    .tr-card .body { padding: 1.15rem 1.25rem 1.35rem; display: flex; flex-direction: column; flex: 1; }
+    .tr-card h3 { font-size: 1.55rem; margin: .1rem 0 .45rem; color: var(--ink); }
+    .tr-card p { margin: 0 0 1rem; color: var(--muted); font-size: .94rem; }
+    .tr-card .btn { margin-top: auto; align-self: flex-start; }
+    .tr-badge { display: inline-block; margin-left: .5rem; padding: .14rem .58rem; border-radius: 999px; background: rgba(182,145,84,.14); border: 1px solid rgba(182,145,84,.3); color: var(--gold-text); font-family: var(--font-sans); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; vertical-align: middle; }
+    .tr-empty { background: var(--card); border: 1px dashed var(--line-strong); border-radius: 14px; padding: 1.5rem; margin: 1.25rem 0 1.5rem; }
+    .tr-empty h3 { margin: 0 0 .3rem; color: var(--ink); }
+    .tr-empty p { margin: 0; color: var(--muted); }
+    .tr-banner-hub { position: relative; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 3.4 / 1; margin: 0 0 1.75rem; box-shadow: var(--shadow-card); }
+    @media (max-width: 640px) { .tr-banner-hub { aspect-ratio: 2.3 / 1; } }
+    .tr-disclose .main { font-weight: 500; }
+    .tr-banner-hub .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-banner-hub .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-hub-credit { margin: -1.1rem 0 1.15rem; }
+    .tr-draft { background: var(--disclose); border: 1px dashed var(--gold); color: var(--gold-text); border-radius: 12px; padding: .8rem 1rem; margin: 0 0 1.5rem; font-family: var(--font-sans); font-weight: 600; font-size: .92rem; max-width: 46rem; }
+    .tr-body { max-width: 46rem; margin: 0 auto; }
+    .tr-body p { margin: 0 0 1.15rem; }
+    .tr-body section { margin: clamp(2.4rem, 4.5vw, 3.4rem) 0 0; scroll-margin-top: 5rem; }
+    .tr-body h2 { font-size: clamp(1.75rem, 3.6vw, 2.2rem); margin: 0 0 .85rem; color: var(--ink); }
+    .tr-body h3 { font-size: 1.32rem; margin: 0 0 .35rem; color: var(--ink); }
+    .toc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.15rem 1.35rem; margin: 1.9rem 0 0; box-shadow: var(--shadow-card); }
+    .tr-body .toc h2 { font-size: .78rem; margin: 0 0 .65rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .toc ol { margin: 0; padding-left: 1.25rem; columns: 1; }
+    @media (min-width: 640px) { .toc ol { columns: 2; column-gap: 2rem; } }
+    .toc li { margin: .3rem 0; break-inside: avoid; font-size: .94rem; }
+    .tr-item {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 1.1rem 1.2rem 1.15rem; margin: 0 0 1rem; box-shadow: var(--shadow-card);
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .tr-item:hover { border-color: var(--line-strong); box-shadow: var(--shadow-hover); }
+    .tr-item p { margin: 0 0 .65rem; color: var(--muted); font-size: .94rem; }
+    .tr-item p:last-child { margin-bottom: 0; }
+    .tr-item .btn, .tr-cta .btn, .tr-plan .btn { min-height: 2.45rem; padding: .52rem 1.15rem; font-size: .86rem; }
+    .tr-ext { display: block; margin: .42rem 0 0; font-size: .78rem; color: var(--muted); font-family: var(--font-sans); }
+    .tr-cta { margin: 1.2rem 0 0; padding: 1.1rem 1.25rem; background: var(--disclose); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 12px; }
+    .tr-cta p { margin: 0 0 .65rem; font-weight: 600; }
+    .tr-plan { margin: 2.8rem 0 0; background: #141416; color: #FAF8F4; border: 1px solid rgba(201,169,110,.3); border-radius: 16px; padding: 1.5rem 1.65rem 1.65rem; box-shadow: 0 18px 46px rgba(14,15,18,.16); }
+    .tr-plan h2 { color: #FAF8F4; margin: 0 0 .45rem; }
+    .tr-plan p { margin: 0 0 1.1rem; color: #C2BCB2; font-size: .95rem; }
+    .tr-plan .tr-ext { color: #9A9389; }
+    .tr-plan-row { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
+    .tr-plan .btn { background: #C9A96E; color: #11100E; font-weight: 600; }
+    .tr-plan .btn:hover { background: #D9BC86; color: #11100E; }
+    .tr-verify { background: var(--disclose); border: 1px dashed var(--gold); border-radius: 14px; padding: 1rem 1.25rem; margin: 2.6rem 0 0; }
+    .tr-verify h2 { color: var(--gold-text); font-size: 1.25rem; margin: 0 0 .5rem; }
+    .tr-verify ul { margin: 0; padding-left: 1.2rem; }
+    .tr-quick { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 14px; padding: 1.15rem 1.3rem; margin: 0 0 1.5rem; box-shadow: var(--shadow-card); }
+    .tr-quick h2 { font-size: .78rem; margin: 0 0 .85rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .tr-quick-list { display: grid; gap: .85rem; }
+    .tr-quick-row { display: grid; gap: .4rem .9rem; align-items: center; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .tr-quick-row:first-child { padding-top: 0; border-top: 0; }
+    @media (min-width: 680px) { .tr-quick-row { grid-template-columns: 1fr auto; } }
+    .tr-quick-row strong { display: block; font-family: var(--font-sans); font-size: .92rem; font-weight: 600; color: var(--ink); margin-bottom: .15rem; }
+    .tr-quick-row p { margin: 0; font-size: .9rem; color: var(--muted); }
+    .tr-quick-act { display: flex; flex-direction: column; align-items: flex-start; }
+    .tr-quick-act .btn { min-height: 2.35rem; padding: .48rem 1rem; font-size: .84rem; white-space: nowrap; }
+    .tr-widget-box { margin: 1.5rem 0 0; }
+    .tr-widget-head { font-size: 1.02rem; margin: 0 0 .65rem; color: var(--ink); font-family: var(--font-sans); font-weight: 600; }
+    .tr-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.1rem 0 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); box-shadow: var(--shadow-card); }
+    .tr-table { width: 100%; border-collapse: collapse; min-width: 540px; font-size: .9rem; }
+    .tr-table th, .tr-table td { text-align: left; padding: .82rem .95rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .tr-table tr:last-child td { border-bottom: 0; }
+    .tr-table th { font-family: var(--font-sans); font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); background: var(--disclose); border-bottom: 1px solid var(--line-strong); }
+    .tr-table td:first-child { font-family: var(--font-sans); font-weight: 600; white-space: nowrap; color: var(--ink); }
+    .tr-table .btn { min-height: 2.15rem; padding: .42rem .85rem; font-size: .82rem; }
+    .tr-note { font-size: .92rem; color: var(--muted); margin: 2rem 0 0; }
+    .tr-back { display: inline-block; margin: 2rem 0 0; font-family: var(--font-sans); font-size: .86rem; letter-spacing: .04em; font-weight: 600; }
+
+
+    .tr-hub-sec { margin: clamp(2.4rem, 4.5vw, 3.4rem) 0 0; }
+    .tr-hub-sec h2 { font-size: clamp(1.75rem, 3.6vw, 2.2rem); margin: 0 0 .5rem; color: var(--ink); }
+    .tr-sec-note { margin: 0 0 1.15rem; color: var(--muted); font-size: .95rem; }
+    .tr-book-grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+    @media (min-width: 760px) { .tr-book-grid { grid-template-columns: 1fr 1fr 1fr; } }
+    .tr-book-card {
+      display: flex; flex-direction: column; align-items: flex-start;
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 1.25rem 1.3rem 1.35rem; box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tr-book-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); }
+    .tr-book-card h3 { font-size: 1.42rem; margin: 0 0 .45rem; color: var(--ink); }
+    .tr-book-card p { margin: 0 0 1.1rem; color: var(--muted); font-size: .94rem; }
+    .tr-book-card .btn { margin-top: auto; }
+    .tr-card-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+    .tp-sec { margin: clamp(2.2rem, 4.5vw, 3.2rem) 0 0; }
+    .tp-sec h2 { margin: 0 0 .4rem; font-size: clamp(1.6rem, 3.2vw, 2.05rem); }
+    .tp-sub { margin: 0 0 1.2rem; color: var(--muted); font-size: .95rem; }
+    .tp-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); }
+    .tp-card {
+      display: flex; flex-direction: column; align-items: flex-start;
+      background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold);
+      border-radius: 14px; padding: 1.05rem 1.15rem 1.15rem; color: var(--ink); text-decoration: none;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tp-card:hover, .tp-card:focus-visible { border-color: var(--gold); color: var(--ink); text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+    .tp-tag { font-family: var(--font-sans); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--gold-text); }
+    .tp-name { font-family: var(--font-display); font-size: 1.32rem; font-weight: 600; margin: .25rem 0 .35rem; color: var(--ink); }
+    .tp-card p { margin: 0 0 .9rem; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+    .tp-cta { margin-top: auto; font-family: var(--font-sans); font-weight: 600; font-size: .84rem; letter-spacing: .04em; color: var(--ink); }
+    .tp-card:hover .tp-cta { color: var(--gold-text); }
+    .tp-ad { font-weight: 400; color: var(--muted); font-size: .74rem; }
+    .tp-disc { margin: .9rem 0 0; font-size: .82rem; color: var(--muted); }
+
+    .tpk-sec { margin: 2rem 0 2.5rem; }
+    .tpk-sec h2 { font-size: clamp(1.6rem, 3.2vw, 2.05rem); margin: 0 0 .4rem; color: var(--ink); }
+    .tpk-sub { margin: 0 0 1.2rem; color: var(--muted); font-size: .95rem; }
+    .tpk-grid { display: grid; gap: 1.15rem; grid-template-columns: 1fr; margin: 0 0 1.75rem; }
+    @media (min-width: 720px) { .tpk-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tpk-card {
+      display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--line); border-top: 2px solid var(--gold);
+      border-radius: 14px; padding: 1.15rem 1.2rem 1.25rem;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tpk-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); }
+    .tpk-card.tpk-featured { border-top: 2.5px solid var(--ink); }
+    .tpk-badge {
+      display: inline-block; align-self: flex-start;
+      font-family: var(--font-sans);
+      font-size: .68rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+      padding: .28rem .68rem; border-radius: 999px;
+      background: rgba(182, 145, 84, 0.14); color: var(--gold-text);
+      border: 1px solid rgba(182, 145, 84, 0.30);
+      margin: 0 0 .75rem;
+    }
+    .tpk-card.tpk-featured .tpk-badge { background: var(--ink); color: #FAF8F4; border-color: var(--ink); }
+    .tpk-media { display: flex; align-items: center; gap: .8rem; margin: 0 0 .6rem; }
+    .tpk-media img {
+      display: block; width: 54px; height: 81px; object-fit: cover;
+      border-radius: 8px; background: #EAE4D9; flex: 0 0 auto;
+    }
+    .tpk-card h3 { font-size: 1.24rem; line-height: 1.22; margin: 0 0 .45rem; color: var(--ink); }
+    .tpk-media h3 { margin: 0; }
+    .tpk-why { font-size: .9rem; line-height: 1.55; color: var(--muted); margin: 0 0 1rem; }
+    .tpk-actions { margin-top: auto; display: flex; flex-direction: column; gap: .42rem; }
+    .tpk-card .btn {
+      width: 100%; text-align: center; justify-content: center;
+      min-height: 2.45rem; padding: .52rem .9rem; font-size: .86rem; box-sizing: border-box;
+    }
+    .tpk-jump {
+      font-family: var(--font-sans);
+      font-size: .78rem; color: var(--muted); text-decoration: underline; text-align: center;
+    }
+    .tpk-ad {
+      margin: .1rem 0 0; font-size: .74rem; color: var(--muted); text-align: center;
+      font-family: var(--font-sans);
+    }
+    .cmp-h { font-size: clamp(1.4rem, 2.8vw, 1.7rem); margin: 0 0 .7rem; color: var(--ink); }
+    .cmp-wrap {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      box-shadow: var(--shadow-card);
+      margin: 0 0 .85rem;
+    }
+    .cmp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .9rem; }
+    .cmp-table th, .cmp-table td {
+      text-align: left; padding: .82rem .95rem; border-bottom: 1px solid var(--line); vertical-align: middle;
+    }
+    .cmp-table thead th {
+      background: var(--disclose); color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+      white-space: nowrap;
+      border-bottom: 1px solid var(--line-strong);
+    }
+    .cmp-table tbody tr:last-child td { border-bottom: none; }
+    .cmp-table tbody tr:hover { background: rgba(182, 145, 84, 0.06); }
+    .cmp-name { font-family: var(--font-display); font-size: 1.12rem; font-weight: 600; color: var(--ink); display: block; line-height: 1.25; }
+    .cmp-sub {
+      display: block; margin-top: .15rem; font-size: .78rem; color: var(--muted);
+      font-family: var(--font-sans);
+    }
+    .cmp-act { white-space: nowrap; }
+    .cmp-btn {
+      display: inline-block; background: var(--forest); color: #FAF8F4; text-decoration: none;
+      font-family: var(--font-sans);
+      font-size: .8rem; font-weight: 500; letter-spacing: .04em; padding: .46rem .9rem; border-radius: 999px;
+      white-space: nowrap; transition: background .2s ease, transform .2s ease;
+    }
+    .cmp-btn:hover { background: var(--forest-hover); color: #FFFFFF; transform: translateY(-1px); }
+    .cmp-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+    .cmp-jump {
+      display: block; margin-top: .3rem; font-size: .74rem; color: var(--muted);
+      font-family: var(--font-sans);
+      text-decoration: underline;
+    }
+    .tpk-disc {
+      margin: 0; font-size: .82rem; color: var(--muted);
+      font-family: var(--font-sans);
+    }
+    .pick-pw {
+      display: grid; gap: .32rem; margin: .5rem 0 .8rem; padding: .65rem .85rem;
+      background: var(--disclose); border: 1px solid var(--line); border-radius: 10px;
+      font-size: .86rem; line-height: 1.45;
+      font-family: var(--font-sans);
+    }
+    .pick-pw .pw-pro strong { color: var(--ink); }
+    .pick-pw .pw-con strong { color: var(--gold-text); }
+
+  </style>
+  <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="H5QPZH2"></script>
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldtp.cc/NjIzMTUy.js?t=623152';
+      document.head.appendChild(script);
+  })();
+</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Λίστα ελέγχου για ταξίδια σε Κύπρο και Ευρώπη | LimaVibe", "description": "Εκτυπώσιμη λίστα ελέγχου για συνδρομητές: έλεγχοι πριν την κράτηση, έγγραφα, eSIM, αεροδρόμιο και ενοικίαση αυτοκινήτου, δικαιώματα πτήσης και αποσκευές.", "url": "https://limavibe.com/el/free-guide/checklist/", "inLanguage": "el", "isPartOf": {"@type": "WebSite", "name": "LimaVibe", "url": "https://limavibe.com/"}}</script>
+<style data-lv-cl="css">
+.cl-toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin:0 0 1.4rem}
+.cl-toolbar button{cursor:pointer;border:0;font:inherit}
+.cl-sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem 1rem;margin:0 0 1rem;box-shadow:var(--shadow-card)}
+.cl-sec h2{font-size:1.4rem;margin:0 0 .55rem}
+.cl-sec ul{list-style:none;margin:0;padding:0}
+.cl-sec li{margin:0;padding:.38rem 0;border-top:1px solid var(--line)}
+.cl-sec li:first-child{border-top:0}
+.cl-sec label{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer}
+.cl-sec input{margin-top:.35rem;width:1.05rem;height:1.05rem;accent-color:#8C6A32;flex:0 0 auto}
+.cl-links{margin:.7rem 0 0;padding-left:1.15rem}
+.cl-note{color:var(--muted);font-size:.95rem}
+@media print {
+  header, footer, .skip, .cl-toolbar, .lang-bar, .lv-cookie, [class*="cookie"] { display:none !important; }
+  body { background:#fff; color:#111; }
+  .cl-sec { box-shadow:none; break-inside:avoid; border-color:#ccc; }
+  a { color:#111; text-decoration:none; }
+  .cl-sec input { print-color-adjust:exact; }
+}
+</style>
+</head>
+<body>
+  <a class="skip" href="#content">Μετάβαση στη λίστα</a>
+  <header class="site-header">
+    <div class="wrap">
+    <nav class="topnav" aria-label="Κύρια πλοήγηση">
+      <a class="mark" href="../../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span class="wordmark">LimaVibe</span></a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Κατάστημα</a>
+        <a href="../../picks/">Επιλογές</a>
+        <a href="../../guides/">Οδηγοί</a>
+        <a href="../../astrology/">Αστρολογία</a>
+        <a href="../../travel/" aria-current="page">Ταξίδια</a>
+        <a href="../../trading-tools/">Trading</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
+        <details class="lang-switch">
+          <summary aria-label="Γλώσσα: Ελληνικά"><span aria-hidden="true">EL</span></summary>
+      <ul aria-label="Γλώσσα">
+        <li><a href="../../../free-guide/checklist/" hreflang="en" lang="en" data-lang="en">English</a></li>
+        <li><a href="./" hreflang="el" lang="el" data-lang="el" aria-current="true">Ελληνικά</a></li>
+        <li><a href="../../../ru/free-guide/checklist/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="../../../pl/free-guide/checklist/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <div class="fg-hero">
+      <p class="kicker">Δωρεάν ταξιδιωτική λίστα</p>
+      <h1>Λίστα ελέγχου για ταξίδια σε Κύπρο και Ευρώπη</h1>
+      <p class="lede">Τσεκάρετε κάθε σημείο καθώς προχωράτε. Οι επιλογές μένουν σε αυτό το πρόγραμμα περιήγησης. Χρησιμοποιήστε Εκτύπωση / Αποθήκευση ως PDF για να κρατήσετε αντίγραφο.</p>
+    </div>
+    <div class="cl-toolbar">
+      <button type="button" class="btn" id="cl-print">Εκτύπωση / Αποθήκευση ως PDF</button>
+      <button type="button" class="btn" id="cl-reset">Καθαρισμός επιλογών</button>
+    </div>
+    <section class="cl-sec">
+      <h2>Πριν κλείσετε</h2>
+      <ul>
+        <li><label><input type="checkbox" data-check="c1"> <span>Επιλέξτε ημερομηνίες και ελέγξτε αν το διαβατήριο ή η ταυτότητά σας θα ισχύει για το ταξίδι.</span></label></li>
+        <li><label><input type="checkbox" data-check="c2"> <span>Δείτε τους επίσημους κανόνες εισόδου για την υπηκοότητα και τον προορισμό σας.</span></label></li>
+        <li><label><input type="checkbox" data-check="c3"> <span>Συγκρίνετε ώρες πτήσεων, μαζί με τη διάρκεια της ανταπόκρισης αν αλλάζετε αεροπλάνο.</span></label></li>
+        <li><label><input type="checkbox" data-check="c4"> <span>Διαλέξτε βάση διαμονής που εξυπηρετεί τα μέρη που θέλετε να επισκεφθείτε.</span></label></li>
+        <li><label><input type="checkbox" data-check="c5"> <span>Διαβάστε τους όρους ακύρωσης πριν επιβεβαιώσετε διαμονή ή αυτοκίνητο.</span></label></li>
+      </ul>
+    </section>
+    <section class="cl-sec">
+      <h2>2 εβδομάδες πριν</h2>
+      <ul>
+        <li><label><input type="checkbox" data-check="c6"> <span>Αποθηκεύστε τις επιβεβαιώσεις κρατήσεων εκτός σύνδεσης: πτήση, διαμονή και ενοικίαση αυτοκινήτου.</span></label></li>
+        <li><label><input type="checkbox" data-check="c7"> <span>Ελέγξτε τη λήξη διαβατηρίου ή ταυτότητας και τυχόν βίζα ή ταξιδιωτική άδεια.</span></label></li>
+        <li><label><input type="checkbox" data-check="c8"> <span>Κατεβάστε χάρτες εκτός σύνδεσης για τις πόλεις της διαδρομής.</span></label></li>
+        <li><label><input type="checkbox" data-check="c9"> <span>Δείτε τον καιρό της εποχής και σημειώστε τι θα πάρετε μαζί.</span></label></li>
+        <li><label><input type="checkbox" data-check="c10"> <span>Μοιραστείτε το πρόγραμμα με κάποιον που μένει πίσω.</span></label></li>
+      </ul>
+    </section>
+    <section class="cl-sec">
+      <h2>eSIM και σύνδεση</h2>
+      <ul>
+        <li><label><input type="checkbox" data-check="c11"> <span>Ελέγξτε ότι το κινητό είναι ξεκλείδωτο και υποστηρίζει eSIM, αν σκοπεύετε να χρησιμοποιήσετε.</span></label></li>
+        <li><label><input type="checkbox" data-check="c12"> <span>Εγκαταστήστε το eSIM πριν την αναχώρηση αν το επιτρέπει ο πάροχος και ενεργοποιήστε το όταν φτάσετε.</span></label></li>
+        <li><label><input type="checkbox" data-check="c13"> <span>Αποθηκεύστε τις οδηγίες εγκατάστασης εκτός σύνδεσης.</span></label></li>
+        <li><label><input type="checkbox" data-check="c14"> <span>Σκεφτείτε πώς θα φτάσετε στο κατάλυμα αν τα δεδομένα δεν είναι έτοιμα ακόμα.</span></label></li>
+      </ul>
+      
+    </section>
+    <section class="cl-sec">
+      <h2>Αεροδρόμιο και ενοικίαση αυτοκινήτου</h2>
+      <ul>
+        <li><label><input type="checkbox" data-check="c15"> <span>Αφήστε χρόνο για check-in, έλεγχο ασφαλείας και τη διαδρομή ως την πύλη.</span></label></li>
+        <li><label><input type="checkbox" data-check="c16"> <span>Αποφασίστε πώς θα φύγετε από το αεροδρόμιο: μέσα μεταφοράς, προσυμφωνημένη μεταφορά ή ταξί.</span></label></li>
+        <li><label><input type="checkbox" data-check="c17"> <span>Αν νοικιάσετε αυτοκίνητο, ελέγξτε άδεια οδήγησης, εγγύηση, ασφάλιση και πολιτική καυσίμων.</span></label></li>
+        <li><label><input type="checkbox" data-check="c18"> <span>Φωτογραφίστε το αυτοκίνητο στην παραλαβή και στην επιστροφή, μαζί με υπάρχοντα σημάδια.</span></label></li>
+        <li><label><input type="checkbox" data-check="c19"> <span>Στην Κύπρο και στο Ηνωμένο Βασίλειο η κυκλοφορία είναι στα αριστερά. Επιβεβαιώστε τον κανόνα για κάθε χώρα της διαδρομής.</span></label></li>
+      </ul>
+      
+    </section>
+    <section class="cl-sec">
+      <h2>Δικαιώματα πτήσης</h2>
+      <ul>
+        <li><label><input type="checkbox" data-check="c20"> <span>Κρατήστε την επιβεβαίωση κράτησης, την κάρτα επιβίβασης και τα μηνύματα της αεροπορικής.</span></label></li>
+        <li><label><input type="checkbox" data-check="c21"> <span>Αν η πτήση καθυστερήσει ή ακυρωθεί, ζητήστε από την αεροπορική τον λόγο γραπτώς.</span></label></li>
+        <li><label><input type="checkbox" data-check="c22"> <span>Ρωτήστε τι φροντίδα θα προσφέρει η αεροπορική όσο περιμένετε.</span></label></li>
+        <li><label><input type="checkbox" data-check="c23"> <span>Κρατήστε αποδείξεις αν πληρώσετε φαγητό, μεταφορά ή ξενοδοχείο λόγω της αναστάτωσης.</span></label></li>
+        <li><label><input type="checkbox" data-check="c24"> <span>Ελέγξτε τους κανόνες δικαιωμάτων επιβατών που ισχύουν για τη διαδρομή σας πριν υποβάλετε αίτημα.</span></label></li>
+      </ul>
+    </section>
+    <section class="cl-sec">
+      <h2>Βασικά για τις αποσκευές</h2>
+      <ul>
+        <li><label><input type="checkbox" data-check="c25"> <span>Διαβατήριο ή ταυτότητα, επιβεβαιώσεις κρατήσεων και κάρτες πληρωμής.</span></label></li>
+        <li><label><input type="checkbox" data-check="c26"> <span>Κινητό, φορτιστής και αντάπτορας πρίζας για κάθε χώρα.</span></label></li>
+        <li><label><input type="checkbox" data-check="c27"> <span>Τα φάρμακα που παίρνετε τακτικά, και αντίγραφο συνταγής αν χρειάζεται.</span></label></li>
+        <li><label><input type="checkbox" data-check="c28"> <span>Άνετα παπούτσια για περπάτημα και ρούχα σε στρώσεις.</span></label></li>
+        <li><label><input type="checkbox" data-check="c29"> <span>Επαναχρησιμοποιούμενο μπουκάλι νερού και μια μικρή τσάντα ημέρας.</span></label></li>
+      </ul>
+    </section>
+    <section class="cl-sec">
+      <h2>Γρήγορες συμβουλές για Κύπρο και ευρωπαϊκές πόλεις</h2>
+      <ul>
+        <li><label><input type="checkbox" data-check="c30"> <span>Λεμεσός: ο παραλιακός πεζόδρομος και η παλιά πόλη είναι βολικές βάσεις για τα βράδια.</span></label></li>
+        <li><label><input type="checkbox" data-check="c31"> <span>Αθήνα: τα δημοφιλή σημεία έχουν περισσότερη κίνηση το μεσημέρι· ελέγξτε ώρες λειτουργίας πριν πάτε.</span></label></li>
+        <li><label><input type="checkbox" data-check="c32"> <span>Παρίσι: το μετρό είναι χρήσιμο και καλό είναι να κρατάτε τις τσάντες κλειστές σε πολυσύχναστους σταθμούς.</span></label></li>
+        <li><label><input type="checkbox" data-check="c33"> <span>Κρακοβία: η Παλιά Πόλη είναι συμπαγής και εύκολη για περπάτημα.</span></label></li>
+        <li><label><input type="checkbox" data-check="c34"> <span>Βιέννη: τα μέσα μεταφοράς καλύπτουν το κέντρο και τις κύριες περιοχές των ανακτόρων.</span></label></li>
+        <li><label><input type="checkbox" data-check="c35"> <span>Χάλστατ: ελέγξτε τον καιρό και αφήστε χρόνο αν πάτε για ημερήσια εκδρομή.</span></label></li>
+        <li><label><input type="checkbox" data-check="c36"> <span>Λονδίνο: η ανέπαφη πληρωμή χρησιμοποιείται ευρέως στα μέσα μεταφοράς.</span></label></li>
+        <li><label><input type="checkbox" data-check="c37"> <span>Νέα Υόρκη: αφήστε επιπλέον χρόνο ανάμεσα στις γειτονιές, ειδικά στις ώρες αιχμής.</span></label></li>
+      </ul>
+      <ul class="cl-links">
+        <li><a href="../../travel/limassol-cyprus/">Λεμεσός, Κύπρος</a></li>
+        <li><a href="../../travel/athens-greece/">Αθήνα, Ελλάδα</a></li>
+        <li><a href="../../travel/paris/">Παρίσι, Γαλλία</a></li>
+        <li><a href="../../travel/krakow/">Κρακοβία, Πολωνία</a></li>
+        <li><a href="../../travel/vienna/">Βιέννη, Αυστρία</a></li>
+        <li><a href="../../travel/hallstatt/">Χάλστατ, Αυστρία</a></li>
+        <li><a href="../../travel/london-uk/">Λονδίνο, Ηνωμένο Βασίλειο</a></li>
+        <li><a href="../../travel/new-york-city-usa/">Νέα Υόρκη, ΗΠΑ</a></li>
+        <li><a href="../../guides/yesim-vs-airalo-cyprus/">Yesim vs Airalo για την Κύπρο</a></li>
+        <li><a href="../../guides/renting-a-car-in-cyprus/">Ενοικίαση αυτοκινήτου στην Κύπρο</a></li>
+        <li><a href="../../guides/car-rental-larnaca-paphos-airport/">Ενοικίαση αυτοκινήτου στα αεροδρόμια Λάρνακας και Πάφου</a></li>
+      </ul>
+    </section>
+    <p class="cl-note"><a href="../">Πίσω στη σελίδα της δωρεάν λίστας</a></p>
+  </main>
+  <script>
+  (function () {
+    var key = "lv_travel_checklist_el";
+    var boxes = Array.prototype.slice.call(document.querySelectorAll("input[data-check]"));
+    function load() {
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { saved = {}; }
+      boxes.forEach(function (b) { b.checked = !!saved[b.getAttribute("data-check")]; });
+    }
+    function save() {
+      var saved = {};
+      boxes.forEach(function (b) { if (b.checked) saved[b.getAttribute("data-check")] = 1; });
+      try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {}
+    }
+    boxes.forEach(function (b) { b.addEventListener("change", save); });
+    load();
+    var p = document.getElementById("cl-print");
+    if (p) p.addEventListener("click", function () { window.print(); });
+    var r = document.getElementById("cl-reset");
+    if (r) r.addEventListener("click", function () {
+      boxes.forEach(function (b) { b.checked = false; });
+      save();
+    });
+  })();
+  </script>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a class="foot-mark" href="../../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span>LimaVibe</span></a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Κατάστημα Ko-fi</a>
+        ·
+        <a href="../../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../../guides/">Οδηγοί για κατοικίδια</a>
+        ·
+        <a href="../../astrology/">Αστρολογία κατοικιδίων</a>
+        ·
+        <a href="../../trading-tools/">Εργαλεία συναλλαγών</a>
+        ·
+        <a href="../../travel/">Ταξίδια</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Δωρεάν οδηγός</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p class="foot-legal">
+        <a href="../../about/">Σχετικά</a>
+        ·
+        <a href="../../contact/">Επικοινωνία</a>
+        ·
+        <a href="../../privacy/">Απόρρητο</a>
+        ·
+        <a href="../../disclosure/">Δήλωση Συνεργασιών</a>
+        ·
+        <button type="button" class="foot-cookie-btn" onclick="window.lvOpenCookieSettings&&window.lvOpenCookieSettings()">Ρυθμίσεις cookies</button>
+      </p>
+      <p>Ως συνεργάτης της Amazon (Amazon Associate) κερδίζω από πωλήσεις που πληρούν τις προϋποθέσεις. #ad</p>
+      <p class="fine">Οι σύνδεσμοι προϊόντων σε αυτή τη σελίδα είναι σύνδεσμοι συνεργάτη (affiliate, #ad). Ενδέχεται να κερδίσω προμήθεια αν αγοράσετε μέσω αυτών, χωρίς επιπλέον κόστος για εσάς. Τα ονόματα, τα χαρακτηριστικά και οι περιγραφές προέρχονται από την καταχώριση του προϊόντος και από τα δημοσιευμένα κείμενα των pins μας. Δεν επινοώ κριτικές, βαθμολογίες ή τιμές. Πρωτότυπη διατύπωση της δήλωσης: «As an Amazon Associate I earn from qualifying purchases.» Οι σελίδες της Amazon είναι στα αγγλικά και οδηγούν στο αμερικανικό κατάστημα (amazon.com).</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-23" hidden>2026-12-23</time>
+  <script src="https://www.anrdoezrs.net/am/101962380/include/allCj/impressions/page/am.js"></script>
+</body>
+</html>
