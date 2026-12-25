@@ -411,6 +411,20 @@
       margin: 0 0 1rem;
     }
     .catalog { margin-bottom: 1.25rem; }
+    /* Step A: with JS, cards past the first batch start hidden (before first paint) so their lazy images are not fetched. */
+    .catalog .card.is-hidden { display: none; }
+    html.picks-js .catalog .card:nth-child(n + 13) { display: none; }
+    .picks-more {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .6rem;
+      margin: .25rem 0 2rem;
+      text-align: center;
+    }
+    .picks-more[hidden] { display: none; }
+    .picks-more .btn { cursor: pointer; border: 1px solid var(--forest); font-size: .9rem; }
+    .picks-more-status { color: var(--muted); font-size: .88rem; margin: 0; }
     .updated {
       color: var(--muted);
       font-size: .88rem;
@@ -420,6 +434,7 @@
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Sky & Mocha Picks", "url": "https://limavibe.com/el/picks/", "inLanguage": "el", "description": "Επιλεγμένα προϊόντα για σκύλους και γάτες στο Amazon και δωρεάν οδηγός δώρων. Ως Amazon Associate κερδίζω από αγορές που πληρούν όρους."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LimaVibe", "item": "https://limavibe.com/el/"}, {"@type": "ListItem", "position": 2, "name": "Επιλογές", "item": "https://limavibe.com/el/picks/"}]}</script>
+  <script>document.documentElement.className += " picks-js";</script>
 </head>
 <body>
   <a class="skip" href="#picks">Μετάβαση στις επιλογές</a>
@@ -474,7 +489,7 @@
     <div id="picks" class="catalog">
     <article class="card" id="p-B00CVTRO48" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B00CVTRO48.svg" alt="Ένα χαρούμενο κουτάβι γκόλντεν ριτρίβερ κάθεται σε λευκή μπανιέρα με αφράτες σαπουνάδες στο κεφάλι και τις πατούσες του, με διπλωμένη κρεμ βαμβακερή πετσέτα στην άκρη της μπανιέρας σε φωτεινό μπάνιο." width="800" height="1200" loading="eager">
+        <img src="../../picks/img/B00CVTRO48.svg" alt="Ένα χαρούμενο κουτάβι γκόλντεν ριτρίβερ κάθεται σε λευκή μπανιέρα με αφράτες σαπουνάδες στο κεφάλι και τις πατούσες του, με διπλωμένη κρεμ βαμβακερή πετσέτα στην άκρη της μπανιέρας σε φωτεινό μπάνιο." width="800" height="1200" loading="eager" decoding="async" fetchpriority="high">
       </div>
       <div class="card-body">
         <h2>Burt&#x27;s Bees Tearless Puppy Shampoo &amp; Conditioner, 2-in-1 (16 oz)</h2>
@@ -485,7 +500,7 @@
     </article>
     <article class="card" id="p-B09ZJTQGFW" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B09ZJTQGFW.svg" alt="Ένα γκόλντεν ριτρίβερ κοιμάται ήρεμα δίπλα σε μια φουντωτή καφέ τιγρέ γάτα πάνω σε ένα πεντακάθαρο κρεμ υφαντό χαλί σε ηλιόλουστο σαλόνι, με λινό καναπέ και ένα μικρό μπολ με λεμόνια σε ξύλινο τραπεζάκι." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B09ZJTQGFW.svg" alt="Ένα γκόλντεν ριτρίβερ κοιμάται ήρεμα δίπλα σε μια φουντωτή καφέ τιγρέ γάτα πάνω σε ένα πεντακάθαρο κρεμ υφαντό χαλί σε ηλιόλουστο σαλόνι, με λινό καναπέ και ένα μικρό μπολ με λεμόνια σε ξύλινο τραπεζάκι." width="800" height="1200" loading="eager" decoding="async" fetchpriority="high">
       </div>
       <div class="card-body">
         <h2>Rocco &amp; Roxie Extreme Enzyme Stain &amp; Odor Eliminator Spray</h2>
@@ -496,7 +511,7 @@
     </article>
     <article class="card" id="p-B0006N9I68" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B0006N9I68.svg" alt="Μια φουντωτή καφέ τιγρέ γάτα που πηδά παιχνιδιάρικα σε ηλιόλουστο σαλόνι για να πιάσει ένα ελαφρύ διαδραστικό παιχνίδι με σύρμα και κυλίνδρους από χαρτόνι." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0006N9I68.svg" alt="Μια φουντωτή καφέ τιγρέ γάτα που πηδά παιχνιδιάρικα σε ηλιόλουστο σαλόνι για να πιάσει ένα ελαφρύ διαδραστικό παιχνίδι με σύρμα και κυλίνδρους από χαρτόνι." width="800" height="1200" loading="eager" decoding="async" fetchpriority="high">
       </div>
       <div class="card-body">
         <h2>Cat Dancer 101 Interactive Cat Toy (36&quot;)</h2>
@@ -507,7 +522,7 @@
     </article>
     <article class="card" id="p-B01M8JT6FT" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B01M8JT6FT.svg" alt="Ένα golden retriever που φοράει μαύρο επενδεδυμένο σαμαράκι-γιλέκο σκύλου κατά του τραβήγματος με ανακλαστικές λεπτομέρειες και επάνω λαβή, σε ηλιόλουστη πρωινή χειμερινή βόλτα σε πάρκο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B01M8JT6FT.svg" alt="Ένα golden retriever που φοράει μαύρο επενδεδυμένο σαμαράκι-γιλέκο σκύλου κατά του τραβήγματος με ανακλαστικές λεπτομέρειες και επάνω λαβή, σε ηλιόλουστη πρωινή χειμερινή βόλτα σε πάρκο." width="800" height="1200" loading="eager" decoding="async" fetchpriority="high">
       </div>
       <div class="card-body">
         <h2>rabbitgoo No-Pull Dog Harness (Large, Black)</h2>
@@ -518,7 +533,7 @@
     </article>
     <article class="card" id="p-B07W85ZPL1" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B07W85ZPL1.svg" alt="Ένα golden retriever ξαπλωμένο ήρεμα σε κρεμ χαλί σε ηλιόλουστο σαλόνι ενώ ο κηδεμόνας του λειαίνει απαλά τα νύχια του με έναν σκούρο μπλε ασύρματο τροχό νυχιών." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07W85ZPL1.svg" alt="Ένα golden retriever ξαπλωμένο ήρεμα σε κρεμ χαλί σε ηλιόλουστο σαλόνι ενώ ο κηδεμόνας του λειαίνει απαλά τα νύχια του με έναν σκούρο μπλε ασύρματο τροχό νυχιών." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Casfuy Upgraded Dog Nail Grinder (2-Speed, Dark Blue)</h2>
@@ -529,7 +544,7 @@
     </article>
     <article class="card" id="p-B004X6UEH6" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B004X6UEH6.svg" alt="Μια φουντωτή καφέ τιγρέ γάτα κουλουριασμένη να ξεκουράζεται πάνω σε ένα καμπύλο καφέ ονυχοδρόμιο από κυματοειδές χαρτόνι σε κρεμ χαλί σε ηλιόλουστο σαλόνι." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B004X6UEH6.svg" alt="Μια φουντωτή καφέ τιγρέ γάτα κουλουριασμένη να ξεκουράζεται πάνω σε ένα καμπύλο καφέ ονυχοδρόμιο από κυματοειδές χαρτόνι σε κρεμ χαλί σε ηλιόλουστο σαλόνι." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>PetFusion Ultimate Cat Scratch Lounge (Walnut Brown, 34&quot;)</h2>
@@ -540,7 +555,7 @@
     </article>
     <article class="card" id="p-B07H91ZXPS" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B07H91ZXPS.svg" alt="Ένα golden retriever κάθεται ήρεμα πάνω σε ένα παχύ γκρι χαλάκι από μικροΐνες στην είσοδο ενός φωτεινού σπιτιού με βροχερή χειμωνιάτικη γυάλινη πόρτα πίσω του." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07H91ZXPS.svg" alt="Ένα golden retriever κάθεται ήρεμα πάνω σε ένα παχύ γκρι χαλάκι από μικροΐνες στην είσοδο ενός φωτεινού σπιτιού με βροχερή χειμωνιάτικη γυάλινη πόρτα πίσω του." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Dog Gone Smart Dirty Dog Doormat (Cool Grey, 31&quot; × 20&quot;)</h2>
@@ -551,7 +566,7 @@
     </article>
     <article class="card" id="p-B019W0OH48" data-pet="cats" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B019W0OH48.svg" alt="Μια φουντωτή τιγρέ γάτα κάθεται σε ηλιόλουστο πλακάκι δίπλα σε έναν συμπαγή λευκό κάδο άμμου και μια τακτοποιημένη κλειστή αμμολεκάνη σε φωτεινή γωνιά πλυντηρίου." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B019W0OH48.svg" alt="Μια φουντωτή τιγρέ γάτα κάθεται σε ηλιόλουστο πλακάκι δίπλα σε έναν συμπαγή λευκό κάδο άμμου και μια τακτοποιημένη κλειστή αμμολεκάνη σε φωτεινή γωνιά πλυντηρίου." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Litter Genie Standard Cat Litter Disposal Pail</h2>
@@ -562,7 +577,7 @@
     </article>
     <article class="card" id="p-B00L3O3UPE" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B00L3O3UPE.svg" alt="Ένα golden retriever τρώει ξηρά τροφή από ένα μωβ μπολ αργού ταΐσματος σε σχήμα λουλουδιού πάνω σε πλεκτό σουπλά σε ηλιόλουστο δρύινο πάτωμα κουζίνας." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B00L3O3UPE.svg" alt="Ένα golden retriever τρώει ξηρά τροφή από ένα μωβ μπολ αργού ταΐσματος σε σχήμα λουλουδιού πάνω σε πλεκτό σουπλά σε ηλιόλουστο δρύινο πάτωμα κουζίνας." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Outward Hound Fun Feeder Slo Bowl (Flower Purple, 8.5&quot;)</h2>
@@ -573,7 +588,7 @@
     </article>
     <article class="card" id="p-B000AUJFHE" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B000AUJFHE.svg" alt="Παιχνιδιάρα τιγρέ γάτα ξαπλωμένη σε κρεμ μάλλινο χαλί να αγκαλιάζει και να κλωτσά ένα φωτεινό κίτρινο βαμβακερό παιχνίδι-μπανάνα με catnip." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B000AUJFHE.svg" alt="Παιχνιδιάρα τιγρέ γάτα ξαπλωμένη σε κρεμ μάλλινο χαλί να αγκαλιάζει και να κλωτσά ένα φωτεινό κίτρινο βαμβακερό παιχνίδι-μπανάνα με catnip." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Yeowww! Catnip Banana Cat Toy</h2>
@@ -584,7 +599,7 @@
     </article>
     <article class="card" id="p-B00BAGTNAQ" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B00BAGTNAQ.svg" alt="Χέρι που περνά έναν λευκό και κόκκινο επαναχρησιμοποιούμενο κύλινδρο αποτρίχωσης πάνω από μπεζ καναπέ, με ένα γκόλντεν ριτρίβερ και μια τιγρέ γάτα κοντά." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B00BAGTNAQ.svg" alt="Χέρι που περνά έναν λευκό και κόκκινο επαναχρησιμοποιούμενο κύλινδρο αποτρίχωσης πάνω από μπεζ καναπέ, με ένα γκόλντεν ριτρίβερ και μια τιγρέ γάτα κοντά." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>ChomChom Roller Pet Hair Remover</h2>
@@ -595,7 +610,7 @@
     </article>
     <article class="card" id="p-B0146QXOB0" data-pet="cats" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B0146QXOB0.svg" alt="Μια φουντωτή τιγρέ γάτα πίνει φρέσκο τρεχούμενο νερό από λευκό και πράσινο συντριβάνι σε σχήμα λουλουδιού." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0146QXOB0.svg" alt="Μια φουντωτή τιγρέ γάτα πίνει φρέσκο τρεχούμενο νερό από λευκό και πράσινο συντριβάνι σε σχήμα λουλουδιού." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Catit Flower Cat Water Fountain, 3L</h2>
@@ -606,7 +621,7 @@
     </article>
     <article class="card" id="p-B000NV8940" data-pet="dogs" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B000NV8940.svg" alt="Ένα γκόλντεν ριτρίβερ σε κρεμ χαλί τραβάει έναν λούτρινο σκίουρο από έναν καφέ λούτρινο κορμό δέντρου." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B000NV8940.svg" alt="Ένα γκόλντεν ριτρίβερ σε κρεμ χαλί τραβάει έναν λούτρινο σκίουρο από έναν καφέ λούτρινο κορμό δέντρου." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Outward Hound Hide-A-Squirrel Plush Puzzle Toy, Large</h2>
@@ -617,7 +632,7 @@
     </article>
     <article class="card" id="p-B0F9FD3115" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B0F9FD3115.svg" alt="Μια πορτοκαλί τιγρέ γάτα κοιμάται σε κρεμ κρεβατάκι παραθύρου με θέα σε χιονισμένο κήπο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0F9FD3115.svg" alt="Μια πορτοκαλί τιγρέ γάτα κοιμάται σε κρεμ κρεβατάκι παραθύρου με θέα σε χιονισμένο κήπο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Zakkart SnugCloud Foldable Cat Window Perch</h2>
@@ -628,7 +643,7 @@
     </article>
     <article class="card" id="p-B09N8W2SC4" data-pet="dogs" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B09N8W2SC4.svg" alt="Ένα ηλικιωμένο γκόλντεν ριτρίβερ ξαπλωμένο σε γκρι ορθοπεδικό κρεβάτι σκύλου σε σχήμα U, δίπλα σε φωτισμένο χριστουγεννιάτικο δέντρο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B09N8W2SC4.svg" alt="Ένα ηλικιωμένο γκόλντεν ριτρίβερ ξαπλωμένο σε γκρι ορθοπεδικό κρεβάτι σκύλου σε σχήμα U, δίπλα σε φωτισμένο χριστουγεννιάτικο δέντρο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>BFPETHOME Orthopedic Bolster Dog Bed, Large</h2>
@@ -639,7 +654,7 @@
     </article>
     <article class="card" id="p-B09FPTDBRZ" data-pet="dogs" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B09FPTDBRZ.svg" alt="Ένα γκόλντεν ριτρίβερ σε μπανιέρα γλείφει ένα χαλάκι γλειψίματος κολλημένο στα πλακάκια, ενώ μια γάτα κοιτάζει από την πόρτα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B09FPTDBRZ.svg" alt="Ένα γκόλντεν ριτρίβερ σε μπανιέρα γλείφει ένα χαλάκι γλειψίματος κολλημένο στα πλακάκια, ενώ μια γάτα κοιτάζει από την πόρτα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>LUKITO Lick Mat for Dogs &amp; Cats, 2 Pack</h2>
@@ -650,7 +665,7 @@
     </article>
     <article class="card" id="p-B07NNVPT3R" data-pet="dogs" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B07NNVPT3R.svg" alt="Ένα γκόλντεν ριτρίβερ κοιμάται σε αφράτη μπεζ κουβέρτα από συνθετική γούνα σε καναπέ δίπλα σε χιονισμένο παράθυρο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07NNVPT3R.svg" alt="Ένα γκόλντεν ριτρίβερ κοιμάται σε αφράτη μπεζ κουβέρτα από συνθετική γούνα σε καναπέ δίπλα σε χιονισμένο παράθυρο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Best Friends by Sheri Calming Shag Dog Blanket, 40x50 in</h2>
@@ -661,7 +676,7 @@
     </article>
     <article class="card" id="p-B00BSYR7K8" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B00BSYR7K8.svg" alt="Ένα γκόλντεν ριτρίβερ με λουρί σε χιονισμένο μονοπάτι πάρκου, με πράσινο ρολό σακούλες περιττωμάτων στη λαβή του λουριού." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B00BSYR7K8.svg" alt="Ένα γκόλντεν ριτρίβερ με λουρί σε χιονισμένο μονοπάτι πάρκου, με πράσινο ρολό σακούλες περιττωμάτων στη λαβή του λουριού." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Earth Rated Dog Poop Bags, 270 Lavender-Scented</h2>
@@ -672,7 +687,7 @@
     </article>
     <article class="card" id="p-B09BN75DYS" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B09BN75DYS.svg" alt="Μια γκρι τιγρέ γάτα κοιμάται κουλουριασμένη σε αφράτο στρογγυλό γκρι κρεβατάκι-ντόνατ δίπλα σε χιονισμένο παράθυρο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B09BN75DYS.svg" alt="Μια γκρι τιγρέ γάτα κοιμάται κουλουριασμένη σε αφράτο στρογγυλό γκρι κρεβατάκι-ντόνατ δίπλα σε χιονισμένο παράθυρο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Bedsure Calming Donut Cat Bed, 20 in</h2>
@@ -683,7 +698,7 @@
     </article>
     <article class="card" id="p-B0002IJQDC" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B0002IJQDC.svg" alt="Ένα γκόλντεν ριτρίβερ στο χιόνι σηκώνει την πατούσα ενώ του απλώνουν κερί από μικρό κουτάκι στο πέλμα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0002IJQDC.svg" alt="Ένα γκόλντεν ριτρίβερ στο χιόνι σηκώνει την πατούσα ενώ του απλώνουν κερί από μικρό κουτάκι στο πέλμα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Musher&#x27;s Secret Paw Wax, 60 g</h2>
@@ -694,7 +709,7 @@
     </article>
     <article class="card" id="p-B07YKRPYJH" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B07YKRPYJH.svg" alt="Δύο τιγρέ γατάκια παίζουν σε γκρι υφασμάτινο τούνελ γάτας τριών κατευθύνσεων πάνω σε κρεμ χαλί." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07YKRPYJH.svg" alt="Δύο τιγρέ γατάκια παίζουν σε γκρι υφασμάτινο τούνελ γάτας τριών κατευθύνσεων πάνω σε κρεμ χαλί." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Tempcore 3-Way Collapsible Cat Tunnel</h2>
@@ -705,7 +720,7 @@
     </article>
     <article class="card" id="p-B01MDNDDYS" data-pet="cats" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B01MDNDDYS.svg" alt="Μια γκρι γάτα βγαίνει από κλειστή τουαλέτα πάνω σε μεγάλο γκρι ορθογώνιο πατάκι άμμου από πλέγμα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B01MDNDDYS.svg" alt="Μια γκρι γάτα βγαίνει από κλειστή τουαλέτα πάνω σε μεγάλο γκρι ορθογώνιο πατάκι άμμου από πλέγμα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Gorilla Grip Cat Litter Mat, Large 35x23</h2>
@@ -716,7 +731,7 @@
     </article>
     <article class="card" id="p-B0711Y9XTF" data-pet="dogs" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B0711Y9XTF.svg" alt="Ένα γκόλντεν ριτρίβερ σε ξύλινο πάτωμα λύνει ένα μπλε-κόκκινο παζλ λιχουδιών με συρόμενα κομμάτια και καπάκια." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0711Y9XTF.svg" alt="Ένα γκόλντεν ριτρίβερ σε ξύλινο πάτωμα λύνει ένα μπλε-κόκκινο παζλ λιχουδιών με συρόμενα κομμάτια και καπάκια." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Outward Hound Nina Ottosson Dog Brick Puzzle</h2>
@@ -727,7 +742,7 @@
     </article>
     <article class="card" id="p-B07V4SGDDZ" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B07V4SGDDZ.svg" alt="Ένα ψηλό μπεζ δέντρο γάτας με στύλους από σιζάλ, βελουτέ σπιτάκι και αιώρα δίπλα σε χιονισμένο παράθυρο, με δύο γάτες να ξεκουράζονται." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07V4SGDDZ.svg" alt="Ένα ψηλό μπεζ δέντρο γάτας με στύλους από σιζάλ, βελουτέ σπιτάκι και αιώρα δίπλα σε χιονισμένο παράθυρο, με δύο γάτες να ξεκουράζονται." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Yaheetech 63in Cat Tree for Large Cats</h2>
@@ -738,7 +753,7 @@
     </article>
     <article class="card" id="p-B01JAY02HM" data-pet="dogs" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B01JAY02HM.svg" alt="Ένα κουτάβι γκόλντεν ριτρίβερ κοιμάται σε γκρι βελουτέ κρεβάτι-καναπέ σκύλου δίπλα σε αναμμένο τζάκι και χριστουγεννιάτικο δέντρο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B01JAY02HM.svg" alt="Ένα κουτάβι γκόλντεν ριτρίβερ κοιμάται σε γκρι βελουτέ κρεβάτι-καναπέ σκύλου δίπλα σε αναμμένο τζάκι και χριστουγεννιάτικο δέντρο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Furhaven Sofa-Style Orthopedic Dog Bed, Medium</h2>
@@ -749,7 +764,7 @@
     </article>
     <article class="card" id="p-B09WCY6Q9N" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B09WCY6Q9N.svg" alt="Μια τιγρέ γάτα χαλαρώνει σε γκρι βελουτέ αιώρα παραθύρου με βεντούζες, σε ηλιόλουστο παράθυρο με χιονισμένα δέντρα έξω και ένα πράσινο φυτό στο περβάζι." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B09WCY6Q9N.svg" alt="Μια τιγρέ γάτα χαλαρώνει σε γκρι βελουτέ αιώρα παραθύρου με βεντούζες, σε ηλιόλουστο παράθυρο με χιονισμένα δέντρα έξω και ένα πράσινο φυτό στο περβάζι." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>AMOSIJOY Cordless Cat Window Perch, M</h2>
@@ -760,7 +775,7 @@
     </article>
     <article class="card" id="p-B09H78Q64M" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B09H78Q64M.svg" alt="Ένα γκόλντεν ριτρίβερ περπατά σε χιονισμένο μονοπάτι πάρκου το σούρουπο, φορώντας μπλε χειμερινό μπουφάν με fleece επένδυση, γούνινο γιακά και ανακλαστική λωρίδα, κάτω από αναμμένα φανάρια." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B09H78Q64M.svg" alt="Ένα γκόλντεν ριτρίβερ περπατά σε χιονισμένο μονοπάτι πάρκου το σούρουπο, φορώντας μπλε χειμερινό μπουφάν με fleece επένδυση, γούνινο γιακά και ανακλαστική λωρίδα, κάτω από αναμμένα φανάρια." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Dogcheer Warm Dog Winter Coat with Leash Opening</h2>
@@ -771,7 +786,7 @@
     </article>
     <article class="card" id="p-B0CZRHM4KK" data-pet="both" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B0CZRHM4KK.svg" alt="Ένα γκόλντεν ριτρίβερ ξεκουράζεται σε γκρι καναπέ πάνω σε χοντρή μπεζ κουβέρτα sherpa, με πλεκτό μαξιλάρι, ζεστό φωτιστικό, κούπα και χιονισμένο παράθυρο πίσω." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0CZRHM4KK.svg" alt="Ένα γκόλντεν ριτρίβερ ξεκουράζεται σε γκρι καναπέ πάνω σε χοντρή μπεζ κουβέρτα sherpa, με πλεκτό μαξιλάρι, ζεστό φωτιστικό, κούπα και χιονισμένο παράθυρο πίσω." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Luciphia Waterproof Dog Blanket, Reversible Sherpa Fleece</h2>
@@ -782,7 +797,7 @@
     </article>
     <article class="card" id="p-B00DOZJZD6" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B00DOZJZD6.svg" alt="Μια τιγρέ γάτα πηδά στα πίσω πόδια για να πιάσει ένα πολύχρωμο πουλάκι με φτερά που κρέμεται από ράβδο, σε φωτεινό δωμάτιο με χιονισμένο παράθυρο, φυτά και κρεμ χαλί." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B00DOZJZD6.svg" alt="Μια τιγρέ γάτα πηδά στα πίσω πόδια για να πιάσει ένα πολύχρωμο πουλάκι με φτερά που κρέμεται από ράβδο, σε φωτεινό δωμάτιο με χιονισμένο παράθυρο, φυτά και κρεμ χαλί." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>GoCat Da Bird Feather Wand, 36 in Pull-Apart Rod</h2>
@@ -793,7 +808,7 @@
     </article>
     <article class="card" id="p-B07HMVNXXS" data-pet="both" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B07HMVNXXS.svg" alt="Ένας κόκκινος γάτος κοιμάται κουλουριασμένος σε στρογγυλό, χνουδωτό καφέ κρεβάτι με ψηλά μαλακά τοιχώματα, δίπλα σε παγωμένο παράθυρο με γλάστρα και γκρι πλεκτή κουβέρτα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07HMVNXXS.svg" alt="Ένας κόκκινος γάτος κοιμάται κουλουριασμένος σε στρογγυλό, χνουδωτό καφέ κρεβάτι με ψηλά μαλακά τοιχώματα, δίπλα σε παγωμένο παράθυρο με γλάστρα και γκρι πλεκτή κουβέρτα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>K&amp;H Thermo-Kitty Heated Cat Bed, Large 20in</h2>
@@ -804,7 +819,7 @@
     </article>
     <article class="card" id="p-B077B9PHKD" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B077B9PHKD.svg" alt="Νεαρή ριγέ γάτα που κρυφοκοιτάζει από ένα τούνελ παιχνιδιού με σχέδιο φύλλων πάνω σε κρεμ χαλί, με ραβδί με πούπουλα, ένα γκρι παιχνίδι ποντικάκι και γυαλιστερές μπάλες γύρω της στο φωτεινό χειμωνιάτικο φως." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B077B9PHKD.svg" alt="Νεαρή ριγέ γάτα που κρυφοκοιτάζει από ένα τούνελ παιχνιδιού με σχέδιο φύλλων πάνω σε κρεμ χαλί, με ραβδί με πούπουλα, ένα γκρι παιχνίδι ποντικάκι και γυαλιστερές μπάλες γύρω της στο φωτεινό χειμωνιάτικο φως." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Youngever 24-Piece Cat Toy Set with Tunnel</h2>
@@ -815,7 +830,7 @@
     </article>
     <article class="card" id="p-B0BXM42F9S" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B0BXM42F9S.svg" alt="Γκόλντεν ριτρίβερ σε πατάκι εισόδου μια βροχερή μέρα, σηκώνει μια λασπωμένη μπροστινή πατούσα, με μπλε κύπελλο καθαρισμού πατούσας, διπλωμένη μπλε πετσέτα και βούρτσα μπάνιου στο πάτωμα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0BXM42F9S.svg" alt="Γκόλντεν ριτρίβερ σε πατάκι εισόδου μια βροχερή μέρα, σηκώνει μια λασπωμένη μπροστινή πατούσα, με μπλε κύπελλο καθαρισμού πατούσας, διπλωμένη μπλε πετσέτα και βούρτσα μπάνιου στο πάτωμα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Comotech 7-in-1 Paw Cleaner Kit, Large</h2>
@@ -826,7 +841,7 @@
     </article>
     <article class="card" id="p-B07MZDTG76" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B07MZDTG76.svg" alt="Ηλιόλουστο σαλόνι με ένα χνουδωτό γκόλντεν ριτρίβερ καθισμένο στο ξύλινο πάτωμα δίπλα σε μια πολυθρόνα, με ένα μικρό σωρό χαλαρές χρυσές τρίχες και μια βούρτσα περιποίησης στο πάτωμα δίπλα του." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07MZDTG76.svg" alt="Ηλιόλουστο σαλόνι με ένα χνουδωτό γκόλντεν ριτρίβερ καθισμένο στο ξύλινο πάτωμα δίπλα σε μια πολυθρόνα, με ένα μικρό σωρό χαλαρές χρυσές τρίχες και μια βούρτσα περιποίησης στο πάτωμα δίπλα του." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>FURminator Undercoat deShedding Tool, Large Dog Long Hair</h2>
@@ -837,7 +852,7 @@
     </article>
     <article class="card" id="p-B07FDDNXG3" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B07FDDNXG3.svg" alt="Μια γκρι τιγρέ γάτα κοιμάται κουλουριασμένη σε ένα χαμηλό γκρι κοτλέ κρεβάτι με κρεμ επένδυση sherpa, σε ξύλινο πάτωμα δίπλα σε παγωμένο παράθυρο, με πλεκτή κουβέρτα και κούπα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07FDDNXG3.svg" alt="Μια γκρι τιγρέ γάτα κοιμάται κουλουριασμένη σε ένα χαμηλό γκρι κοτλέ κρεβάτι με κρεμ επένδυση sherpa, σε ξύλινο πάτωμα δίπλα σε παγωμένο παράθυρο, με πλεκτή κουβέρτα και κούπα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Amazon Basics Self-Warming Pet Bed, 24x20 in</h2>
@@ -848,7 +863,7 @@
     </article>
     <article class="card" id="p-B0002AR0I8" data-pet="dogs" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B0002AR0I8.svg" alt="Εικονογραφημένο γραφικό με ένα χαμογελαστό γκόλντεν ριτρίβερ ξαπλωμένο σε χαλί με ένα κόκκινο λαστιχένιο παιχνίδι μασήματος γεμάτο φυστικοβούτυρο ανάμεσα στα πόδια του, χειμωνιάτικο σαλόνι στο φόντο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0002AR0I8.svg" alt="Εικονογραφημένο γραφικό με ένα χαμογελαστό γκόλντεν ριτρίβερ ξαπλωμένο σε χαλί με ένα κόκκινο λαστιχένιο παιχνίδι μασήματος γεμάτο φυστικοβούτυρο ανάμεσα στα πόδια του, χειμωνιάτικο σαλόνι στο φόντο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>KONG Classic Stuffable Dog Toy, Large</h2>
@@ -859,7 +874,7 @@
     </article>
     <article class="card" id="p-B07W865K8N" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B07W865K8N.svg" alt="Μια τιγρέ γάτα τεντώνεται για να ξύσει έναν ψηλό γκρι στύλο από σιζάλ σε ένα φωτεινό σαλόνι με καναπέ και ένα μικρό γιορτινό δέντρο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07W865K8N.svg" alt="Μια τιγρέ γάτα τεντώνεται για να ξύσει έναν ψηλό γκρι στύλο από σιζάλ σε ένα φωτεινό σαλόνι με καναπέ και ένα μικρό γιορτινό δέντρο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>SmartCat Ultimate Scratching Post (32 inch, Gray)</h2>
@@ -870,7 +885,7 @@
     </article>
     <article class="card" id="p-B083C3FKH1" data-pet="dogs" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B083C3FKH1.svg" alt="Εικονογράφηση ενός χαμογελαστού golden retriever καθισμένου σε μαύρη-πορτοκαλί αδιάβροχη θήκη-κούνια στο πίσω κάθισμα ενός SUV, με χιονισμένο δρόμο έξω." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B083C3FKH1.svg" alt="Εικονογράφηση ενός χαμογελαστού golden retriever καθισμένου σε μαύρη-πορτοκαλί αδιάβροχη θήκη-κούνια στο πίσω κάθισμα ενός SUV, με χιονισμένο δρόμο έξω." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Active Pets XL Waterproof Dog Car Seat Hammock</h2>
@@ -881,7 +896,7 @@
     </article>
     <article class="card" id="p-B07NHL31CC" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B07NHL31CC.svg" alt="Ένας άνθρωπος σκουπίζει τη λασπωμένη πατούσα ενός χαρούμενου golden retriever με ένα λευκό μαντηλάκι για κατοικίδια, πάνω σε ένα χαλάκι εισόδου μια βροχερή μέρα, με γαλότσες και λουρί δίπλα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07NHL31CC.svg" alt="Ένας άνθρωπος σκουπίζει τη λασπωμένη πατούσα ενός χαρούμενου golden retriever με ένα λευκό μαντηλάκι για κατοικίδια, πάνω σε ένα χαλάκι εισόδου μια βροχερή μέρα, με γαλότσες και λουρί δίπλα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Earth Rated Dog Wipes for Paws &amp; Butt (Unscented, 100 Count)</h2>
@@ -892,7 +907,7 @@
     </article>
     <article class="card" id="p-B07P6DQMQ4" data-pet="both" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B07P6DQMQ4.svg" alt="Εικονογράφηση ενός golden retriever που κοιμάται σε ένα στρογγυλό κρεβάτι ντόνατ shag στο χρώμα taupe, με μια ταμπί γάτα να κοιμάται δίπλα του σε ένα άνετο χειμωνιάτικο σαλόνι." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B07P6DQMQ4.svg" alt="Εικονογράφηση ενός golden retriever που κοιμάται σε ένα στρογγυλό κρεβάτι ντόνατ shag στο χρώμα taupe, με μια ταμπί γάτα να κοιμάται δίπλα του σε ένα άνετο χειμωνιάτικο σαλόνι." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Best Friends by Sheri Original Calming Donut Bed (Taupe, Medium, 30&quot;)</h2>
@@ -903,7 +918,7 @@
     </article>
     <article class="card" id="p-B00008AJH9" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B00008AJH9.svg" alt="Εικονογράφηση μιας ταμπί γάτας που κοιμάται πάνω σε έναν στρογγυλό θερμαινόμενο δίσκο μέσα σε ένα αφράτο κρεμ κρεβάτι, δίπλα σε ένα χιονισμένο παράθυρο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B00008AJH9.svg" alt="Εικονογράφηση μιας ταμπί γάτας που κοιμάται πάνω σε έναν στρογγυλό θερμαινόμενο δίσκο μέσα σε ένα αφράτο κρεμ κρεβάτι, δίπλα σε ένα χιονισμένο παράθυρο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>SnuggleSafe Microwave Heating Pad (8.7-Inch)</h2>
@@ -914,7 +929,7 @@
     </article>
     <article class="card" id="p-B09D7DWTVB" data-pet="dogs" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B09D7DWTVB.svg" alt="Ένα golden retriever ξεκουράζεται σε ένα παχύ γκρι βελούδινο στρώμα μέσα σε ένα ανοιχτό μαύρο συρμάτινο κλουβί σκύλου, σε ένα άνετο σαλόνι με πλεκτή κουβέρτα και ζεστό φως λάμπας." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B09D7DWTVB.svg" alt="Ένα golden retriever ξεκουράζεται σε ένα παχύ γκρι βελούδινο στρώμα μέσα σε ένα ανοιχτό μαύρο συρμάτινο κλουβί σκύλου, σε ένα άνετο σαλόνι με πλεκτή κουβέρτα και ζεστό φως λάμπας." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>KSIIA Washable Dog Crate Mat (35&quot;×23&quot; Gray)</h2>
@@ -925,7 +940,7 @@
     </article>
     <article class="card" id="p-B0BYDT4H99" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B0BYDT4H99.svg" alt="Εικονογράφηση μιας γκρι σπηλιάς γάτας από τσόχα σε σχήμα ντόνατ, με μια ταμπί γάτα να κοιμάται στο πάνω κρεβάτι και μια άλλη να κρυφοκοιτάζει από το τούνελ." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0BYDT4H99.svg" alt="Εικονογράφηση μιας γκρι σπηλιάς γάτας από τσόχα σε σχήμα ντόνατ, με μια ταμπί γάτα να κοιμάται στο πάνω κρεβάτι και μια άλλη να κρυφοκοιτάζει από το τούνελ." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Cattasaurus 4-in-1 Peekaboo Cat Cave (Extra Large)</h2>
@@ -936,7 +951,7 @@
     </article>
     <article class="card" id="p-B0BWJHWHR4" data-pet="both" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B0BWJHWHR4.svg" alt="Ένα κουτάβι golden retriever κοιμάται κουλουριασμένο μέσα σε ένα στρογγυλό αφράτο κρεβάτι ντόνατ στο χρώμα της καμήλας, σε ένα ζεστό σαλόνι με γιορτινά φωτάκια και πλεκτή κουβέρτα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0BWJHWHR4.svg" alt="Ένα κουτάβι golden retriever κοιμάται κουλουριασμένο μέσα σε ένα στρογγυλό αφράτο κρεβάτι ντόνατ στο χρώμα της καμήλας, σε ένα ζεστό σαλόνι με γιορτινά φωτάκια και πλεκτή κουβέρτα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Bedsure Calming Donut Pet Bed (Medium, 30&quot;)</h2>
@@ -947,7 +962,7 @@
     </article>
     <article class="card" id="p-B00DT2WL26" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B00DT2WL26.svg" alt="Εικονογράφηση μιας ταμπί γάτας που χτυπά πολύχρωμες μπάλες σε ένα παιχνίδι με κυκλική πίστα τριών επιπέδων." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B00DT2WL26.svg" alt="Εικονογράφηση μιας ταμπί γάτας που χτυπά πολύχρωμες μπάλες σε ένα παιχνίδι με κυκλική πίστα τριών επιπέδων." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Catstages Tower of Tracks (3 Tiers, 6 Spinning Balls)</h2>
@@ -958,7 +973,7 @@
     </article>
     <article class="card" id="p-B00CPDWT2M" data-pet="dogs" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B00CPDWT2M.svg" alt="Ένα golden retriever ξαπλωμένο σε ένα ζεστό χαλάκι δίπλα σε γιορτινά φωτάκια μασά ένα καμπυλωτό παιχνίδι σε σχήμα wishbone, κρατώντας το ανάμεσα στα πόδια του." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B00CPDWT2M.svg" alt="Ένα golden retriever ξαπλωμένο σε ένα ζεστό χαλάκι δίπλα σε γιορτινά φωτάκια μασά ένα καμπυλωτό παιχνίδι σε σχήμα wishbone, κρατώντας το ανάμεσα στα πόδια του." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Benebone Wishbone Dog Chew Toy (Real Bacon, Medium)</h2>
@@ -969,7 +984,7 @@
     </article>
     <article class="card" id="p-B09WHBG4DV" data-pet="cats" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B09WHBG4DV.svg" alt="Μια ταμπί γάτα αγκαλιάζει και κλωτσά πολύχρωμα πράσινα, κίτρινα και βιολετί βελούδινα μαξιλαράκια με catnip πάνω σε ξύλινο πάτωμα." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B09WHBG4DV.svg" alt="Μια ταμπί γάτα αγκαλιάζει και κλωτσά πολύχρωμα πράσινα, κίτρινα και βιολετί βελούδινα μαξιλαράκια με catnip πάνω σε ξύλινο πάτωμα." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Potaroma Catnip Pillow Toys (3-Pack)</h2>
@@ -980,7 +995,7 @@
     </article>
     <article class="card" id="p-B000F4AVPA" data-pet="dogs" data-kind="toys">
       <div class="card-media">
-        <img src="../../picks/img/B01IOB9XAY.svg" alt="Ένα golden retriever κάθεται σε παγωμένο χειμωνιάτικο γρασίδι δίπλα σε μια πορτοκαλί και μια μπλε ανάγλυφη καουτσούκ μπάλα για παιχνίδι με φέρσιμο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B01IOB9XAY.svg" alt="Ένα golden retriever κάθεται σε παγωμένο χειμωνιάτικο γρασίδι δίπλα σε μια πορτοκαλί και μια μπλε ανάγλυφη καουτσούκ μπάλα για παιχνίδι με φέρσιμο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Chuckit! Ultra Rubber Dog Ball (Medium 2.5-in, 2-Pack)</h2>
@@ -991,7 +1006,7 @@
     </article>
     <article class="card" id="p-B06XF4YD9Y" data-pet="cats" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B06XF4YD9Y.svg" alt="Μια καφέ γάτα κοιμάται κουλουριασμένη σε ένα μαύρο αυτοθερμαινόμενο στρωματάκι από βελούδινη συνθετική γούνα, δίπλα σε ένα παγωμένο χειμωνιάτικο παράθυρο." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B06XF4YD9Y.svg" alt="Μια καφέ γάτα κοιμάται κουλουριασμένη σε ένα μαύρο αυτοθερμαινόμενο στρωματάκι από βελούδινη συνθετική γούνα, δίπλα σε ένα παγωμένο χειμωνιάτικο παράθυρο." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>FurHaven ThermaNAP Self-Warming Cat Mat (22&quot;×17&quot; Black)</h2>
@@ -1002,7 +1017,7 @@
     </article>
     <article class="card" id="p-B0CLLRBHQL" data-pet="both" data-kind="care">
       <div class="card-media">
-        <img src="../../picks/img/B0CLLRBHQL.svg" alt="Ένα golden retriever και μια ταμπί γάτα ξεκουράζονται δίπλα-δίπλα, ενώ ένας άνθρωπος βουρτσίζει απαλά το τρίχωμα του σκύλου με μαύρη βούρτσα slicker." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0CLLRBHQL.svg" alt="Ένα golden retriever και μια ταμπί γάτα ξεκουράζονται δίπλα-δίπλα, ενώ ένας άνθρωπος βουρτσίζει απαλά το τρίχωμα του σκύλου με μαύρη βούρτσα slicker." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>Swihauk Self-Cleaning Slicker Brush</h2>
@@ -1013,7 +1028,7 @@
     </article>
     <article class="card" id="p-B0BZYG5R7W" data-pet="dogs" data-kind="beds">
       <div class="card-media">
-        <img src="../../picks/img/B0BZYG5R7W.svg" alt="Ένα golden retriever ξεκουράζεται σε γκρι ορθοπεδικό κρεβάτι σκύλου με στήριγμα σχήματος L, σε ένα ζεστό σαλόνι με απαλά γιορτινά φωτάκια." width="800" height="1200" loading="lazy">
+        <img src="../../picks/img/B0BZYG5R7W.svg" alt="Ένα golden retriever ξεκουράζεται σε γκρι ορθοπεδικό κρεβάτι σκύλου με στήριγμα σχήματος L, σε ένα ζεστό σαλόνι με απαλά γιορτινά φωτάκια." width="800" height="1200" loading="lazy" decoding="async">
       </div>
       <div class="card-body">
         <h2>EHEYCIGA Memory Foam Orthopedic Dog Bed (44&quot;×32&quot; Grey)</h2>
@@ -1022,6 +1037,10 @@
         <p class="ad-note">#ad · Σύνδεσμος συνεργάτη</p>
       </div>
     </article>
+    </div>
+    <div class="picks-more" id="picks-more" hidden>
+      <button type="button" class="btn" id="picks-more-btn" aria-controls="picks">Εμφάνιση περισσότερων επιλογών</button>
+      <p class="picks-more-status" id="picks-more-status" aria-live="polite" data-template="Εμφανίζονται {shown} από {total}"></p>
     </div>
   </main>
   <footer>
@@ -1066,27 +1085,76 @@
   <script>
 
     (function () {
+      var BATCH = 12;
+      var root = document.documentElement;
       var buttons = document.querySelectorAll(".filters button");
-      var cards = document.querySelectorAll(".catalog .card");
+      var cards = Array.prototype.slice.call(document.querySelectorAll(".catalog .card"));
       var empty = document.querySelector(".filter-empty");
-      if (!buttons.length) return;
+      var more = document.getElementById("picks-more");
+      var moreBtn = document.getElementById("picks-more-btn");
+      var status = document.getElementById("picks-more-status");
+      var template = status ? status.getAttribute("data-template") || "" : "";
+      var filter = "all";
+      var limit = BATCH;
+
+      function matches(card) {
+        return filter === "all"
+          || card.getAttribute("data-pet") === filter
+          || card.getAttribute("data-kind") === filter;
+      }
+
+      function apply() {
+        var total = 0;
+        var shown = 0;
+        cards.forEach(function (card) {
+          var match = matches(card);
+          card.hidden = !match;
+          var beyond = false;
+          if (match) {
+            total += 1;
+            beyond = total > limit;
+            if (!beyond) shown += 1;
+          }
+          card.classList.toggle("is-hidden", beyond);
+        });
+        root.classList.remove("picks-js");
+        if (empty) empty.hidden = total > 0;
+        if (more) more.hidden = total <= shown;
+        if (status) {
+          status.textContent = template
+            .replace("{shown}", String(shown))
+            .replace("{total}", String(total));
+        }
+      }
+
+      if (!cards.length) { root.classList.remove("picks-js"); return; }
+
       buttons.forEach(function (btn) {
         btn.addEventListener("click", function () {
           buttons.forEach(function (other) {
             other.setAttribute("aria-pressed", other === btn ? "true" : "false");
           });
-          var filter = btn.getAttribute("data-filter");
-          var shown = 0;
-          cards.forEach(function (card) {
-            var match = filter === "all"
-              || card.getAttribute("data-pet") === filter
-              || card.getAttribute("data-kind") === filter;
-            card.hidden = !match;
-            if (match) shown += 1;
-          });
-          if (empty) empty.hidden = shown > 0;
+          filter = btn.getAttribute("data-filter") || "all";
+          limit = BATCH;
+          apply();
         });
       });
+
+      if (moreBtn) {
+        moreBtn.addEventListener("click", function () {
+          limit += BATCH;
+          apply();
+          // Keep keyboard focus useful: move it to the first newly revealed card's link.
+          var visible = cards.filter(function (c) { return !c.hidden && !c.classList.contains("is-hidden"); });
+          var firstNew = visible[Math.max(0, limit - BATCH)];
+          if (more && more.hidden && firstNew) {
+            var link = firstNew.querySelector("a");
+            if (link) link.focus({ preventScroll: true });
+          }
+        });
+      }
+
+      apply();
     })();
 
   </script>
