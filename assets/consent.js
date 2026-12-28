@@ -72,6 +72,28 @@
     }
   }
 
+  /* Pinterest Tag (2613488643371): loads only after the visitor accepts cookies,
+     matching the Google Analytics consent choice stored in lv_cookie_consent. */
+  function loadPinterestTag() {
+    if (readConsent() !== 'analytics') return;
+    if (window.__lvPinterestTagLoaded) return;
+    window.__lvPinterestTagLoaded = true;
+    if (!window.pintrk) {
+      window.pintrk = function () {
+        window.pintrk.queue.push(Array.prototype.slice.call(arguments));
+      };
+      window.pintrk.queue = [];
+      window.pintrk.version = '3.0';
+      var t = document.createElement('script');
+      t.async = true;
+      t.src = 'https://s.pinimg.com/ct/core.js';
+      var r = document.getElementsByTagName('script')[0];
+      r.parentNode.insertBefore(t, r);
+    }
+    window.pintrk('load', '2613488643371');
+    window.pintrk('page');
+  }
+
   function injectStyles() {
     if (document.getElementById('lv-consent-style')) return;
     var css = [
@@ -137,6 +159,7 @@
       var choice = btn.getAttribute('data-lv-choice');
       saveConsent(choice);
       applyConsent(choice);
+      if (choice === 'analytics') loadPinterestTag();
       el.hidden = true;
     });
     document.addEventListener('keydown', function (ev) {
@@ -156,6 +179,7 @@
     var saved = readConsent();
     if (saved === 'analytics' || saved === 'essential') {
       applyConsent(saved);
+      if (saved === 'analytics') loadPinterestTag();
     } else {
       showBanner();
     }
