@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) — keep this snippet on every page -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0KEN3M4F1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('lv_cookie_consent') === 'analytics') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-F0KEN3M4F1', { page_language: 'en' });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (!/https?:\/\/(?:www\.)?amazon\.com\//i.test(href)) return;
+      var m = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+      gtag('event', 'affiliate_click', { item: m ? m[1] : '', page_language: 'en' });
+    }, true);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var m = (a.href || '').match(/^https:\/\/www\.mql5\.com\/[a-z]{2}\/market\/product\/(\d+)/i);
+      if (m) gtag('event', 'mql5_click', { product_id: m[1], page_language: 'en' });
+      else if (a.getAttribute('data-partner')) gtag('event', 'booking_click', { partner: a.getAttribute('data-partner'), guide_id: a.getAttribute('data-guide') || '', placement: a.getAttribute('data-placement') || '', page_language: 'en' });
+      else if (a.getAttribute('data-ga-event')) gtag('event', a.getAttribute('data-ga-event'), { page_language: 'en' });
+    }, true);
+  </script>
+  <script src="../../assets/consent.js" defer></script>
+  <title>Madeira, Portugal Travel Guide | LimaVibe</title>
+  <meta name="description" content="A practical editorial guide to Madeira: best months to visit, levada hikes, waterfalls, coastal viewpoints, where to stay in Funchal and a 3-day itinerary.">
+  <link rel="canonical" href="https://limavibe.com/travel/madeira-portugal/">
+  <link rel="alternate" hreflang="en" href="https://limavibe.com/travel/madeira-portugal/">
+  <link rel="alternate" hreflang="el" href="https://limavibe.com/el/travel/madeira-portugal/">
+  <link rel="alternate" hreflang="ru" href="https://limavibe.com/ru/travel/madeira-portugal/">
+  <link rel="alternate" hreflang="pl" href="https://limavibe.com/pl/travel/madeira-portugal/">
+  <link rel="alternate" hreflang="x-default" href="https://limavibe.com/travel/madeira-portugal/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#151412">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="icon" type="image/svg+xml" href="https://limavibe.com/favicon.svg">
+  <link rel="apple-touch-icon" href="https://limavibe.com/apple-touch-icon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LimaVibe">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="el_GR">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:title" content="Madeira, Portugal Travel Guide | LimaVibe">
+  <meta property="og:description" content="A practical editorial guide to Madeira: best months to visit, levada hikes, waterfalls, coastal viewpoints, where to stay in Funchal and a 3-day itinerary.">
+  <meta property="og:url" content="https://limavibe.com/travel/madeira-portugal/">
+  <meta property="og:image" content="https://limavibe.com/assets/og/travel.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Madeira, Portugal Travel Guide | LimaVibe">
+  <meta name="twitter:description" content="A practical editorial guide to Madeira: best months to visit, levada hikes, waterfalls, coastal viewpoints, where to stay in Funchal and a 3-day itinerary.">
+  <meta name="twitter:image" content="https://limavibe.com/assets/og/travel.jpg">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var sw = document.querySelector('.lang-switch');
+      var pageLang = document.documentElement.lang || 'en';
+      if (sw) {
+        document.addEventListener('click', function (e) { if (sw.open && !sw.contains(e.target)) sw.open = false; });
+        sw.addEventListener('toggle', function () {
+          var ul = sw.querySelector('ul'); ul.style.left = ''; ul.style.right = '';
+          if (sw.open && ul.getBoundingClientRect().left < 8) { ul.style.left = '0'; ul.style.right = 'auto'; }
+        });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sw.open) { sw.open = false; sw.querySelector('summary').focus(); } });
+        sw.querySelectorAll('a[data-lang]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try { localStorage.setItem('limavibe_lang', a.getAttribute('data-lang')); } catch (err) {}
+            if (typeof gtag === 'function') gtag('event', 'language_switch', { from_language: pageLang, to_language: a.getAttribute('data-lang') });
+          });
+        });
+      }
+      // Remembered choice: offer (never force) a link to the preferred language.
+      try {
+        var saved = localStorage.getItem('limavibe_lang');
+        var dismissed = sessionStorage.getItem('limavibe_lang_bar_closed');
+        if (saved && saved !== pageLang && !dismissed && sw) {
+          var link = sw.querySelector('a[data-lang="' + saved + '"]');
+          if (link) {
+            var bar = document.createElement('div'); bar.className = 'lang-bar'; bar.setAttribute('role', 'note');
+            var a = document.createElement('a'); a.href = link.getAttribute('href'); a.lang = saved; a.hreflang = saved; a.textContent = link.textContent;
+            var close = document.createElement('button'); close.type = 'button'; close.setAttribute('aria-label', 'Close'); close.textContent = '\u00d7';
+            close.addEventListener('click', function () { bar.remove(); try { sessionStorage.setItem('limavibe_lang_bar_closed', '1'); } catch (err) {} });
+            bar.appendChild(a); bar.appendChild(close); document.body.insertBefore(bar, document.body.firstChild);
+          }
+        }
+      } catch (err) {}
+    });
+  </script>
+  <style>
+
+    :root {
+      --paper: #FAF8F4;
+      --ink: #151412;
+      --muted: #59544C;
+      --card: #FFFFFF;
+      --line: rgba(182, 145, 84, 0.24);
+      --line-strong: rgba(182, 145, 84, 0.48);
+      --gold: #B69154;
+      --gold-text: #8C6A32;
+      --accent: #8C6A32;
+      --accent-hover: #705222;
+      --forest: #151412;
+      --forest-hover: #2C2924;
+      --disclose: #F3EFE6;
+      --focus: #B69154;
+      --font-display: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --shadow-card: 0 12px 36px rgba(20, 18, 15, 0.05);
+      --shadow-hover: 0 18px 44px rgba(20, 18, 15, 0.09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--line-strong); transition: color .2s ease, border-color .2s ease; }
+    a:hover { color: var(--gold-text); }
+    a:focus-visible, .btn:focus-visible, .filters button:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: var(--card);
+      color: var(--ink);
+      padding: .5rem .75rem;
+    }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 50; }
+    .wrap {
+      width: min(72rem, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+    .kicker {
+      font-family: var(--font-sans);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-text);
+      margin: 0 0 .55rem;
+    }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.012em;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: .95rem 0;
+    }
+    .topnav .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      text-decoration: none;
+      color: inherit;
+    }
+    .topnav .wordmark {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .logo-mark { height: 34px; width: 34px; flex: none; display: block; }
+    .logo-mark-sm { height: 22px; width: 22px; }
+    footer .foot-mark { display: inline-flex; align-items: center; gap: .45rem; vertical-align: middle; font-family: var(--font-display); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+    @media (max-width: 640px) { .topnav .mark .logo-mark { height: 28px; width: 28px; } .topnav .wordmark { font-size: 1.15rem; } }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .15rem .3rem;
+      font-family: var(--font-sans);
+      font-size: .74rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      padding: .42rem .72rem;
+      border-radius: 999px;
+      transition: color .2s ease, background .2s ease, opacity .2s ease;
+    }
+    .nav-links a:hover { color: inherit; opacity: .82; }
+    .nav-links a[aria-current="page"] {
+      opacity: 1;
+      box-shadow: inset 0 -1.5px 0 var(--gold);
+    }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .topnav { padding: .82rem 0; }
+    .site-header .mark, .site-header .nav-links a { color: var(--ink); }
+    .site-header .nav-links a:hover { color: var(--gold-text); opacity: 1; }
+    .disclose {
+      background: var(--disclose);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: .9rem 1.15rem;
+      margin: 0 0 1.6rem;
+    }
+    .disclose p { margin: 0; font-size: .92rem; }
+    .disclose .main { font-weight: 600; color: var(--ink); }
+    .disclose .sub { margin-top: .35rem; font-size: .88rem; color: var(--muted); }
+    .triple, .latest-grid, .catalog {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 960px) {
+      .triple, .latest-grid, .catalog { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--line-strong);
+    }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #EAE4D9;
+    }
+    .card-body {
+      padding: 1.15rem 1.25rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h2, .card-body h3 {
+      font-size: 1.32rem;
+      line-height: 1.22;
+      margin: 0 0 .5rem;
+      color: var(--ink);
+    }
+    .benefit, .card-body p.tease {
+      margin: 0 0 1.05rem;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+    .card-body .btn { margin-top: auto; align-self: flex-start; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.7rem;
+      padding: .68rem 1.35rem;
+      background: var(--forest);
+      color: #FAF8F4;
+      text-decoration: none;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover { background: var(--forest-hover); color: #FFFFFF; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(20,18,15,.14); }
+    .btn-accent { background: var(--accent); color: #FFFFFF; }
+    .btn-accent:hover { background: var(--accent-hover); color: #FFFFFF; }
+    .ad-note {
+      margin: .55rem 0 0;
+      font-family: var(--font-sans);
+      font-size: .78rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2.25rem 0 3rem;
+      color: var(--muted);
+      font-size: .9rem;
+      margin-top: clamp(3rem, 6vw, 4.5rem);
+    }
+    footer p { margin: 0 0 .65rem; }
+    footer .fine { font-size: .84rem; max-width: 48rem; line-height: 1.6; }
+    [hidden] { display: none !important; }
+    .lang-switch { position: relative; display: inline-block; }
+    .lang-switch summary {
+      list-style: none; cursor: pointer; padding: .38rem .72rem; border-radius: 999px;
+      border: 1px solid var(--line-strong); line-height: 1.2; display: inline-flex; align-items: center; gap: .38rem;
+      transition: border-color .2s ease;
+    }
+    .lang-switch summary:hover { border-color: var(--gold); }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::after {
+      content: ""; width: .38rem; height: .38rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg) translateY(-1px);
+    }
+    .lang-switch[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .lang-switch summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+    .lang-switch ul {
+      position: absolute; z-index: 50; top: calc(100% + .45rem); right: 0; left: auto; margin: 0; padding: .35rem;
+      list-style: none; min-width: 9.5rem; background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; box-shadow: 0 14px 36px rgba(20,18,15,.16);
+    }
+    .nav-links .lang-switch ul a, .hero .nav-links .lang-switch ul a {
+      display: block; color: var(--ink); text-shadow: none; text-transform: none; letter-spacing: 0;
+      font-size: .9rem; font-weight: 400; padding: .52rem .8rem; border-radius: 8px; opacity: 1;
+    }
+    .nav-links .lang-switch ul a:hover, .hero .nav-links .lang-switch ul a:hover { background: var(--disclose); color: var(--gold-text); }
+    .nav-links .lang-switch ul a[aria-current="true"], .hero .nav-links .lang-switch ul a[aria-current="true"] { font-weight: 600; color: var(--gold-text); box-shadow: none; }
+    .lang-bar { background: #151412; color: #FAF8F4; font-family: var(--font-sans); font-size: .88rem; padding: .5rem 1rem; text-align: center; border-bottom: 1px solid rgba(201,169,110,.3); }
+    .lang-bar a { color: #C9A96E; font-weight: 600; }
+    .lang-bar button { background: none; border: 0; color: #FAF8F4; font-size: 1.1rem; cursor: pointer; margin-left: .75rem; }
+
+
+    .tr-head { padding: clamp(2rem, 4vw, 3rem) 0 0; }
+    .tr-head h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin: 0 0 .65rem; }
+    .tr-head .lede { margin: 0 0 1.15rem; color: var(--muted); font-size: 1.08rem; max-width: 44rem; }
+    .byline { font-family: var(--font-sans); font-size: .82rem; letter-spacing: .04em; color: var(--muted); margin: 0 0 1.2rem; }
+    .tr-disclose { max-width: 46rem; margin: 0 0 1.6rem; }
+    .tr-disclose h2 { margin: 0 0 .25rem; font-size: .74rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .tr-hero { margin: 0 0 1.9rem; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 2.2 / 1; background: #EAE4D9; box-shadow: var(--shadow-card); }
+    .tr-hero .tr-art, .tr-card-art .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-hero .tr-photo, .tr-card-art .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-photo-credit { margin: -1.4rem 0 1.6rem; font-size: .76rem; color: var(--muted); text-align: right; }
+    .tr-photo-credit a { color: inherit; }
+    .tr-break { margin: 1.75rem 0 1.9rem; }
+    .tr-break img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); background: #EAE4D9; box-shadow: var(--shadow-card); }
+    .tr-break figcaption { margin: .55rem 0 0; font-size: .82rem; color: var(--muted); font-family: var(--font-sans); }
+    .tr-break figcaption a { color: inherit; }
+    .tr-grid { display: grid; gap: 1.4rem; grid-template-columns: 1fr; margin: 1.4rem 0 1.75rem; }
+    @media (min-width: 760px) { .tr-grid { grid-template-columns: 1fr 1fr; } }
+    .tr-card {
+      display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; overflow: hidden; color: var(--ink); box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tr-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--line-strong); }
+    .tr-card-art { aspect-ratio: 16 / 9; background: #EAE4D9; }
+    .tr-card .body { padding: 1.15rem 1.25rem 1.35rem; display: flex; flex-direction: column; flex: 1; }
+    .tr-card h3 { font-size: 1.55rem; margin: .1rem 0 .45rem; color: var(--ink); }
+    .tr-card p { margin: 0 0 1rem; color: var(--muted); font-size: .94rem; }
+    .tr-card .btn { margin-top: auto; align-self: flex-start; }
+    .tr-badge { display: inline-block; margin-left: .5rem; padding: .14rem .58rem; border-radius: 999px; background: rgba(182,145,84,.14); border: 1px solid rgba(182,145,84,.3); color: var(--gold-text); font-family: var(--font-sans); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; vertical-align: middle; }
+    .tr-empty { background: var(--card); border: 1px dashed var(--line-strong); border-radius: 14px; padding: 1.5rem; margin: 1.25rem 0 1.5rem; }
+    .tr-empty h3 { margin: 0 0 .3rem; color: var(--ink); }
+    .tr-empty p { margin: 0; color: var(--muted); }
+    .tr-banner-hub { position: relative; border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 3.4 / 1; margin: 0 0 1.75rem; box-shadow: var(--shadow-card); }
+    @media (max-width: 640px) { .tr-banner-hub { aspect-ratio: 2.3 / 1; } }
+    .tr-disclose .main { font-weight: 500; }
+    .tr-banner-hub .tr-art { display: block; width: 100%; height: 100%; }
+    .tr-banner-hub .tr-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .tr-hub-credit { margin: -1.1rem 0 1.15rem; }
+    .tr-draft { background: var(--disclose); border: 1px dashed var(--gold); color: var(--gold-text); border-radius: 12px; padding: .8rem 1rem; margin: 0 0 1.5rem; font-family: var(--font-sans); font-weight: 600; font-size: .92rem; max-width: 46rem; }
+    .tr-body { max-width: 46rem; margin: 0 auto; }
+    .tr-body p { margin: 0 0 1.15rem; }
+    .tr-body section { margin: clamp(2.4rem, 4.5vw, 3.4rem) 0 0; scroll-margin-top: 5rem; }
+    .tr-body h2 { font-size: clamp(1.75rem, 3.6vw, 2.2rem); margin: 0 0 .85rem; color: var(--ink); }
+    .tr-body h3 { font-size: 1.32rem; margin: 0 0 .35rem; color: var(--ink); }
+    .toc { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.15rem 1.35rem; margin: 1.9rem 0 0; box-shadow: var(--shadow-card); }
+    .tr-body .toc h2 { font-size: .78rem; margin: 0 0 .65rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .toc ol { margin: 0; padding-left: 1.25rem; columns: 1; }
+    @media (min-width: 640px) { .toc ol { columns: 2; column-gap: 2rem; } }
+    .toc li { margin: .3rem 0; break-inside: avoid; font-size: .94rem; }
+    .tr-item {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 1.1rem 1.2rem 1.15rem; margin: 0 0 1rem; box-shadow: var(--shadow-card);
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .tr-item:hover { border-color: var(--line-strong); box-shadow: var(--shadow-hover); }
+    .tr-item p { margin: 0 0 .65rem; color: var(--muted); font-size: .94rem; }
+    .tr-item p:last-child { margin-bottom: 0; }
+    .tr-item .btn, .tr-cta .btn, .tr-plan .btn { min-height: 2.45rem; padding: .52rem 1.15rem; font-size: .86rem; }
+    .tr-ext { display: block; margin: .42rem 0 0; font-size: .78rem; color: var(--muted); font-family: var(--font-sans); }
+    .tr-cta { margin: 1.2rem 0 0; padding: 1.1rem 1.25rem; background: var(--disclose); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 12px; }
+    .tr-cta p { margin: 0 0 .65rem; font-weight: 600; }
+    .tr-plan { margin: 2.8rem 0 0; background: #141416; color: #FAF8F4; border: 1px solid rgba(201,169,110,.3); border-radius: 16px; padding: 1.5rem 1.65rem 1.65rem; box-shadow: 0 18px 46px rgba(14,15,18,.16); }
+    .tr-plan h2 { color: #FAF8F4; margin: 0 0 .45rem; }
+    .tr-plan p { margin: 0 0 1.1rem; color: #C2BCB2; font-size: .95rem; }
+    .tr-plan .tr-ext { color: #9A9389; }
+    .tr-plan-row { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
+    .tr-plan .btn { background: #C9A96E; color: #11100E; font-weight: 600; }
+    .tr-plan .btn:hover { background: #D9BC86; color: #11100E; }
+    .tr-verify { background: var(--disclose); border: 1px dashed var(--gold); border-radius: 14px; padding: 1rem 1.25rem; margin: 2.6rem 0 0; }
+    .tr-verify h2 { color: var(--gold-text); font-size: 1.25rem; margin: 0 0 .5rem; }
+    .tr-verify ul { margin: 0; padding-left: 1.2rem; }
+    .tr-quick { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 14px; padding: 1.15rem 1.3rem; margin: 0 0 1.5rem; box-shadow: var(--shadow-card); }
+    .tr-quick h2 { font-size: .78rem; margin: 0 0 .85rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-text); }
+    .tr-quick-list { display: grid; gap: .85rem; }
+    .tr-quick-row { display: grid; gap: .4rem .9rem; align-items: center; padding-top: .75rem; border-top: 1px solid var(--line); }
+    .tr-quick-row:first-child { padding-top: 0; border-top: 0; }
+    @media (min-width: 680px) { .tr-quick-row { grid-template-columns: 1fr auto; } }
+    .tr-quick-row strong { display: block; font-family: var(--font-sans); font-size: .92rem; font-weight: 600; color: var(--ink); margin-bottom: .15rem; }
+    .tr-quick-row p { margin: 0; font-size: .9rem; color: var(--muted); }
+    .tr-quick-act { display: flex; flex-direction: column; align-items: flex-start; }
+    .tr-quick-act .btn { min-height: 2.35rem; padding: .48rem 1rem; font-size: .84rem; white-space: nowrap; }
+    .tr-widget-box { margin: 1.5rem 0 0; }
+    .tr-widget-head { font-size: 1.02rem; margin: 0 0 .65rem; color: var(--ink); font-family: var(--font-sans); font-weight: 600; }
+    .tr-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.1rem 0 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); box-shadow: var(--shadow-card); }
+    .tr-table { width: 100%; border-collapse: collapse; min-width: 540px; font-size: .9rem; }
+    .tr-table th, .tr-table td { text-align: left; padding: .82rem .95rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .tr-table tr:last-child td { border-bottom: 0; }
+    .tr-table th { font-family: var(--font-sans); font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); background: var(--disclose); border-bottom: 1px solid var(--line-strong); }
+    .tr-table td:first-child { font-family: var(--font-sans); font-weight: 600; white-space: nowrap; color: var(--ink); }
+    .tr-table .btn { min-height: 2.15rem; padding: .42rem .85rem; font-size: .82rem; }
+    .tr-note { font-size: .92rem; color: var(--muted); margin: 2rem 0 0; }
+    .tr-back { display: inline-block; margin: 2rem 0 0; font-family: var(--font-sans); font-size: .86rem; letter-spacing: .04em; font-weight: 600; }
+
+    .tp-sec { margin: clamp(2.2rem, 4.5vw, 3.2rem) 0 0; }
+    .tp-sec h2 { margin: 0 0 .4rem; font-size: clamp(1.6rem, 3.2vw, 2.05rem); }
+    .tp-sub { margin: 0 0 1.2rem; color: var(--muted); font-size: .95rem; }
+    .tp-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); }
+    .tp-card {
+      display: flex; flex-direction: column; align-items: flex-start;
+      background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold);
+      border-radius: 14px; padding: 1.05rem 1.15rem 1.15rem; color: var(--ink); text-decoration: none;
+      box-shadow: var(--shadow-card);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .tp-card:hover, .tp-card:focus-visible { border-color: var(--gold); color: var(--ink); text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+    .tp-tag { font-family: var(--font-sans); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--gold-text); }
+    .tp-name { font-family: var(--font-display); font-size: 1.32rem; font-weight: 600; margin: .25rem 0 .35rem; color: var(--ink); }
+    .tp-card p { margin: 0 0 .9rem; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+    .tp-cta { margin-top: auto; font-family: var(--font-sans); font-weight: 600; font-size: .84rem; letter-spacing: .04em; color: var(--ink); }
+    .tp-card:hover .tp-cta { color: var(--gold-text); }
+    .tp-ad { font-weight: 400; color: var(--muted); font-size: .74rem; }
+    .tp-disc { margin: .9rem 0 0; font-size: .82rem; color: var(--muted); }
+
+
+    .more-dest { margin: 2.5rem 0 1.75rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+    .more-dest h2 { font-size: clamp(1.5rem, 3vw, 1.95rem); margin: 0 0 1.15rem; color: var(--ink); }
+    .more-dest-grid { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+    @media (min-width: 640px) { .more-dest-grid { grid-template-columns: 1fr 1fr; } }
+    .more-dest-card { display: flex; align-items: center; gap: .95rem; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: .75rem; box-shadow: var(--shadow-card); transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+    .more-dest-card:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-hover); color: var(--ink); }
+    .more-dest-card img { width: 108px; height: 68px; object-fit: cover; border-radius: 8px; flex: 0 0 auto; background: #EAE4D9; }
+    .more-dest-meta { display: flex; flex-direction: column; gap: .18rem; min-width: 0; }
+    .more-dest-meta strong { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; line-height: 1.15; color: var(--ink); }
+    .more-dest-meta span { font-size: .86rem; color: var(--muted); }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Madeira, Portugal Travel Guide | LimaVibe","description":"A practical editorial guide to Madeira: best months to visit, levada hikes, waterfalls, coastal viewpoints, where to stay in Funchal and a 3-day itinerary.","inLanguage":"en","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@type":"Organization","name":"LimaVibe","url":"https://limavibe.com/"},"publisher":{"@type":"Organization","name":"LimaVibe","url":"https://limavibe.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://limavibe.com/travel/madeira-portugal/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LimaVibe","item":"https://limavibe.com/"},{"@type":"ListItem","position":2,"name":"Travel","item":"https://limavibe.com/travel/"},{"@type":"ListItem","position":3,"name":"Vienna, Austria","item":"https://limavibe.com/travel/madeira-portugal/"}]}</script>
+  <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="H5QPZH2"></script>
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldtp.cc/NjIzMTUy.js?t=623152';
+      document.head.appendChild(script);
+  })();
+</script>
+<style data-il="css">.il-links{margin:2.4rem 0 0}.il-links h2{font-size:1.45rem;margin:0 0 .9rem}.il-grid{display:grid;gap:1rem;grid-template-columns:1fr}@media (min-width:640px){.il-grid{grid-template-columns:repeat(2,1fr)}}@media (min-width:960px){.il-grid.il-3{grid-template-columns:repeat(3,1fr)}}.il-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;text-decoration:none;color:var(--ink);box-shadow:var(--shadow-card);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}.il-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:var(--line-strong);color:var(--ink)}.il-card .il-k{display:block;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-text, #8A6A2F);margin:0 0 .25rem}.il-card strong{display:block;font-family:var(--font-display);font-size:1.22rem;font-weight:600;line-height:1.2}.il-calc-jump{margin:.9rem 0 0}.il-calc-jump a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;font-weight:600}</style>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2887216');
+</script>
+<!-- End MailerLite Universal -->
+<style data-lv-ml="css">
+.lv-ml-card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:14px;padding:1.2rem 1.3rem 1.15rem;margin:2.4rem 0 0;box-shadow:var(--shadow-card)}
+.lv-ml-card h2{font-size:1.45rem;margin:0 0 .4rem}
+.lv-ml-card p{margin:0 0 .75rem;color:var(--muted)}
+.lv-ml-card .lv-ml-links{margin:.7rem 0 0;font-size:.9rem}
+.lv-ml-card .ml-embedded{margin:.2rem 0 0}
+</style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the guide</a>
+  <header class="site-header">
+    <div class="wrap">
+    <nav class="topnav" aria-label="Primary">
+      <a class="mark" href="../../"><svg class="logo-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span class="wordmark">LimaVibe</span></a>
+      <div class="nav-links">
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Shop</a>
+        <a href="../../picks/">Pet Picks</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../../astrology/">Astrology</a>
+        <a href="../../travel/" aria-current="page">Travel</a>
+        <a href="../../trading-tools/">Trading</a>
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free Guide</a>
+        <details class="lang-switch">
+          <summary aria-label="Language: English"><span aria-hidden="true">EN</span></summary>
+      <ul aria-label="Language">
+        <li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li>
+        <li><a href="../../el/travel/madeira-portugal/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+        <li><a href="../../ru/travel/madeira-portugal/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+        <li><a href="../../pl/travel/madeira-portugal/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li>
+      </ul>
+        </details>
+      </div>
+    </nav>
+
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <article>
+    <div class="tr-head">
+      <p class="kicker">Portugal · Travel guide</p>
+      <h1>Madeira, Portugal: hiking, waterfalls and coastal scenery</h1>
+      <p class="lede">Rising steeply from the Atlantic, Madeira packs volcanic mountain ridges, shaded levada waterfall trails and dramatic sea cliffs into a compact island. Here is when to go, where to base yourself and how to plan three days.</p>
+      <p class="byline">By LimaVibe · Updated 29 December 2026</p>
+      <aside class="disclose tr-disclose" role="note"><p class="main">Some links are affiliate links; I may earn a commission at no extra cost to you. Car rental links go to DiscoverCars and tour and activity links (including the embedded tour widget) go to GetYourGuide; both are affiliate links. Links to Booking.com are affiliate links. I leave prices off because they change; check the booking site for current ones.</p></aside>
+    </div>
+    <div class="tr-hero"><img class="tr-photo" src="../img/madeira-portugal.svg" alt="Jagged volcanic peaks and mountain trails above the clouds at Pico do Areeiro in Madeira, Portugal" width="1100" height="619" fetchpriority="high" decoding="async"></div>
+    <p class="tr-photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Pico_do_Areeiro,_2025.jpg" target="_blank" rel="noopener">Krib</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a> (cropped)</p>
+    <div class="tr-body">
+    <aside class="tr-quick" aria-labelledby="quick-h"><h2 id="quick-h">Quick booking — Madeira, Portugal in a nutshell</h2><div class="tr-quick-list">
+      <div class="tr-quick-row"><div><strong>Car rental</strong><p>A rental car from Madeira Airport (FNC) is the easiest way to reach trailheads, miradouros and north-coast villages; pick an automatic or strong engine for steep grades.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/portugal/funchal?a_aid=ellint&amp;data1=en-madeira-portugal" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="madeira-portugal" data-placement="quick-discovercars-1">Compare Madeira cars</a><span class="tr-ext">Opens DiscoverCars in a new tab · Affiliate link</span></div></div>
+      <div class="tr-quick-row"><div><strong>Top bookable tour</strong><p>Guided sunrise transfers for Pico do Areeiro and levada hikes handle point-to-point trail logistics.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Madeira+Pico+do+Areeiro+Levada+hike&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-quick-getyourguide-2" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="quick-getyourguide-2">Check Madeira hikes &amp; tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></div></div>
+      <div class="tr-quick-row"><div><strong>Best base to stay</strong><p>Funchal for dining and gardens, São Vicente for north-coast drama, or Ponta do Sol for sunny evenings.</p></div><div class="tr-quick-act"><a class="btn btn-accent tr-btn" href="https://www.dpbolvw.net/click-101962380-15735418?url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.html%3Fss%3DFunchal%252C%2BMadeira%252C%2BPortugal%26lang%3Den-gb" target="_blank" rel="sponsored noopener noreferrer" data-partner="booking" data-guide="madeira-portugal" data-placement="quick-booking-3">Search Madeira stays</a><span class="tr-ext">Opens Booking.com in a new tab · Affiliate link</span></div></div>
+    </div></aside>
+    <nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">In this guide</h2><ol><li><a href="#overview">Madeira, Portugal at a glance</a></li><li><a href="#where-to-stay">Where to stay</a></li><li><a href="#things-to-do">Things to do</a></li><li><a href="#getting-around">Getting around</a></li><li><a href="#tips">Practical tips</a></li><li><a href="#itinerary">Suggested 3-day itinerary</a></li></ol></nav>
+    <section id="overview">
+      <h2>Madeira, Portugal at a glance</h2>
+      <p>Madeira is built for outdoor travellers: historic irrigation channels (levadas) trace lush laurel forests to waterfalls, while high mountain ridges sit above seas of clouds just 30 minutes from the coast.</p>
+      <p>The best months to visit are April to October, when trail conditions are driest, flowers bloom across Funchal&#x27;s gardens and Atlantic swimming pools at Porto Moniz are at their best.</p>
+      <p>Because Madeira has microclimates, the north coast can be misty while the south coast around Funchal and Ponta do Sol stays sunny—check island webcams each morning.</p>
+    </section>
+    <section id="where-to-stay">
+      <h2>Where to stay</h2>
+      <p>Funchal is the most practical base for short stays thanks to tunnel roads reaching every corner of the island within an hour.</p>
+    <div class="tr-item"><h3>Funchal (Old Town &amp; Lido)</h3><p>Madeira&#x27;s capital offers seafront promenades, Mercado dos Lavradores, Monte cable car and quick highway access to both east and west routes.</p><p><a class="btn btn-accent tr-btn" href="https://www.dpbolvw.net/click-101962380-15735418?url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.html%3Fss%3DFunchal%252C%2BMadeira%252C%2BPortugal%26lang%3Den-gb" target="_blank" rel="sponsored noopener noreferrer" data-partner="booking" data-guide="madeira-portugal" data-placement="stay-funchal" aria-label="Stays in Funchal: Funchal (Old Town &amp; Lido)">Stays in Funchal</a><span class="tr-ext">Opens Booking.com in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>Ponta do Sol &amp; Calheta</h3><p>Sun-drenched south-west villages with pebble coves, banana terraces and easy drives to the Rabaçal waterfalls.</p><p><a class="btn btn-accent tr-btn" href="https://www.dpbolvw.net/click-101962380-15735418?url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.html%3Fss%3DPonta%2Bdo%2BSol%252C%2BMadeira%252C%2BPortugal%26lang%3Den-gb" target="_blank" rel="sponsored noopener noreferrer" data-partner="booking" data-guide="madeira-portugal" data-placement="stay-ponta-do-sol" aria-label="Stays in Ponta do Sol: Ponta do Sol &amp; Calheta">Stays in Ponta do Sol</a><span class="tr-ext">Opens Booking.com in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>São Vicente &amp; Porto Moniz (North Coast)</h3><p>Green mountain valleys, dramatic sea cliffs and natural volcanic lava swimming pools along the wild northern shore.</p><p><a class="btn btn-accent tr-btn" href="https://www.dpbolvw.net/click-101962380-15735418?url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.html%3Fss%3DSao%2BVicente%252C%2BMadeira%252C%2BPortugal%26lang%3Den-gb" target="_blank" rel="sponsored noopener noreferrer" data-partner="booking" data-guide="madeira-portugal" data-placement="stay-sao-vicente" aria-label="Stays on the North Coast: São Vicente &amp; Porto Moniz (North Coast)">Stays on the North Coast</a><span class="tr-ext">Opens Booking.com in a new tab · Affiliate link</span></p></div>
+    <div class="tr-cta"><p>Want to compare Funchal hotels and coastal guesthouses across Madeira?</p><a class="btn btn-accent tr-btn" href="https://www.dpbolvw.net/click-101962380-15735418?url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.html%3Fss%3DFunchal%252C%2BMadeira%252C%2BPortugal%26lang%3Den-gb" target="_blank" rel="sponsored noopener noreferrer" data-partner="booking" data-guide="madeira-portugal" data-placement="stay-general">Browse all Madeira stays</a><span class="tr-ext">Opens Booking.com in a new tab · Affiliate link</span></div>
+    </section>
+    <figure class="tr-break">
+      <img src="../img/madeira-portugal-view.svg" alt="Ocean lookout from Funchal&#x27;s botanical gardens overlooking the bay and coastline of Madeira" width="1100" height="619" loading="lazy" decoding="async">
+      <figcaption>Coastal views from Funchal&#x27;s hilltop gardens overlooking the Atlantic · Photo: <a href="https://commons.wikimedia.org/wiki/File:Funchal,_Jardins_da_Quinta_Vigia_(lookout).jpg" target="_blank" rel="noopener">Dr. Thomas Liptak</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a> (cropped)</figcaption>
+    </figure>
+    <section id="things-to-do">
+      <h2>Things to do</h2>
+      <p>Pair one mountain or levada hike each morning with coastal viewpoints, gardens or whale-watching in the afternoon.</p>
+    <div class="tr-item"><h3>Pico do Areeiro &amp; mountain ridge viewpoints</h3><p>Drive or join a sunrise transfer to Pico do Areeiro (1,818 m) to watch light break over Madeira&#x27;s volcanic spires and follow the marked ridge paths.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Madeira+Pico+do+Areeiro+Pico+Ruivo+sunrise+hike&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-tours-pico-areeiro" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="tours-pico-areeiro" aria-label="Pico do Areeiro hikes: Pico do Areeiro &amp; mountain ridge viewpoints">Pico do Areeiro hikes</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>Levada waterfall hikes (25 Fontes &amp; Caldeirão Verde)</h3><p>Follow flat historic water channels through UNESCO Laurisilva forest to mossy waterfalls like Levada das 25 Fontes and Caldeirão Verde.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Madeira+Levada+25+Fontes+Caldeirao+Verde+hike&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-tours-levadas" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="tours-levadas" aria-label="Levada waterfall hikes: Levada waterfall hikes (25 Fontes &amp; Caldeirão Verde)">Levada waterfall hikes</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>Fanal Forest, Porto Moniz &amp; Cabo Girão</h3><p>Walk among ancient twisted laurel trees at Fanal, swim in Porto Moniz&#x27;s natural lava pools and step onto the glass skywalk at Cabo Girão.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Madeira+West+tour+Porto+Moniz+Fanal+Forest&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-tours-west-coast" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="tours-west-coast" aria-label="West Madeira tours: Fanal Forest, Porto Moniz &amp; Cabo Girão">West Madeira tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    <div class="tr-item"><h3>Funchal gardens, Monte &amp; dolphin watching</h3><p>Ride the cable car to Monte Palace Tropical Garden, sample Madeira wine and join a responsible catamaran trip off the south coast.</p><p><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Madeira+dolphin+whale+watching+catamaran+Funchal&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-tours-funchal-sea" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="tours-funchal-sea" aria-label="Funchal &amp; sea tours: Funchal gardens, Monte &amp; dolphin watching">Funchal &amp; sea tours</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></p></div>
+    </section>
+    <section id="getting-around">
+      <h2>Getting around</h2>
+      <p>Cristiano Ronaldo Madeira International Airport (FNC) sits 20 minutes east of Funchal. Modern expressways and tunnels link Funchal with almost every trailhead, though village roads are steep and winding.</p>
+      <p>If you prefer not to drive mountain roads, guided small-group transfers cover point-to-point hikes like Pico do Areeiro and the major levadas.</p>
+    <div class="tr-cta"><p>Exploring Madeira&#x27;s miradouros, beaches and north coast independently?</p><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/portugal/funchal?a_aid=ellint&amp;data1=en-madeira-portugal" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="madeira-portugal" data-placement="car-general">Compare Madeira Airport cars</a><span class="tr-ext">Opens DiscoverCars in a new tab · Affiliate link</span></div>
+    </section>
+    <section id="tips">
+      <h2>Practical tips</h2>
+    <div class="tr-item"><h3>Check IFCN trail status before hiking</h3><p>Madeira&#x27;s forestry service updates official trail openings and booking requirements online—verify before driving to a trailhead.</p></div>
+    <div class="tr-item"><h3>Bring a head torch and layers</h3><p>Several levada routes pass through short unlit rock tunnels, and mountain ridges stay cool even on warm coastal days.</p></div>
+    <div class="tr-item"><h3>Follow the sun with live webcams</h3><p>If clouds sit over the central peaks, head to Ponta de São Lourenço in the east or Ponta do Sol in the south-west.</p></div>
+    </section>
+    <section id="itinerary">
+      <h2>Suggested 3-day itinerary</h2>
+      <div class="tr-itin-wrap"><table class="tr-itin">
+        <thead><tr><th>Day</th><th>Main stops</th><th>Top bookable option</th></tr></thead>
+        <tbody>
+          <tr><td>Day 1</td><td>Sunrise at Pico do Areeiro, Santana viewpoints, Ponta de São Lourenço coastal walk</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Madeira+Pico+do+Areeiro+East+tour&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-itin-day1" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="itin-day1" aria-label="Book East &amp; Peaks: Day 1">Book East &amp; Peaks</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></td></tr>
+          <tr><td>Day 2</td><td>Levada das 25 Fontes waterfall hike, Fanal laurel forest and Porto Moniz lava pools</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Madeira+West+Porto+Moniz+25+Fontes&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-itin-day2" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="itin-day2" aria-label="Book West &amp; Levada: Day 2">Book West &amp; Levada</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></td></tr>
+          <tr><td>Day 3</td><td>Funchal Old Town, Monte Palace Tropical Garden, Cabo Girão skywalk and afternoon catamaran</td><td><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Funchal+Monte+dolphin+catamaran+Madeira&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-itin-day3" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="itin-day3" aria-label="Book Funchal &amp; sea: Day 3">Book Funchal &amp; sea</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <div class="tr-gyg-widget" style="margin:1.6rem 0 0"><div data-gyg-widget="auto" data-gyg-partner-id="H5QPZH2"></div></div>
+    <aside class="tr-plan"><h2>Plan your trip</h2><p>Stays, tours and car rentals are booked directly on the partner sites, so I never see your booking details.</p><div class="tr-plan-row"><div><a class="btn btn-accent tr-btn" href="https://www.dpbolvw.net/click-101962380-15735418?url=https%3A%2F%2Fwww.booking.com%2Fsearchresults.html%3Fss%3DFunchal%252C%2BMadeira%252C%2BPortugal%26lang%3Den-gb" target="_blank" rel="sponsored noopener noreferrer" data-partner="booking" data-guide="madeira-portugal" data-placement="plan-stay">Browse stays on Booking.com</a><span class="tr-ext">Opens Booking.com in a new tab · Affiliate link</span></div><div><a class="btn btn-accent tr-btn" href="https://www.getyourguide.com/s/?q=Madeira&amp;partner_id=H5QPZH2&amp;utm_medium=online_publisher&amp;cmp=limavibe-madeira-portugal-plan-tours" target="_blank" rel="sponsored noopener" data-partner="getyourguide" data-guide="madeira-portugal" data-placement="plan-tours">Browse tours on GetYourGuide</a><span class="tr-ext">Opens GetYourGuide in a new tab · Affiliate link</span></div><div><a class="btn btn-accent tr-btn" href="https://www.discovercars.com/portugal/funchal?a_aid=ellint&amp;data1=en-madeira-portugal" target="_blank" rel="sponsored noopener" data-partner="discovercars" data-guide="madeira-portugal" data-placement="plan-car">Compare cars on DiscoverCars</a><span class="tr-ext">Opens DiscoverCars in a new tab · Affiliate link</span></div></div></aside>
+    <section class="tp-sec" aria-labelledby="tp-h-guide-madeira-portugal">
+      <h2 id="tp-h-guide-madeira-portugal">Travel essentials</h2>
+      <p class="tp-sub">Handy services for the parts of a trip around the flight.</p>
+      <div class="tp-grid">
+<a class="tp-card" href="https://airhelp.tpm.lv/677t06tl" target="_blank" rel="sponsored noopener" data-tp-brand="AirHelp" data-placement="guide-madeira-portugal"><span class="tp-tag">Flight compensation</span><span class="tp-name">AirHelp</span><p>Flight delayed, cancelled or overbooked? Check if you can claim compensation.</p><span class="tp-cta">Check my flight &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://kiwi.tpm.lv/Rkz6hDLq" target="_blank" rel="sponsored noopener" data-tp-brand="Kiwi.com" data-placement="guide-madeira-portugal"><span class="tp-tag">Flights</span><span class="tp-name">Kiwi.com</span><p>Search and compare flight routes, including combinations across airlines.</p><span class="tp-cta">Search flights &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://tpm.lv/S9NS7wM0" target="_blank" rel="sponsored noopener" data-tp-brand="Welcome Pickups" data-placement="guide-madeira-portugal"><span class="tp-tag">Airport transfer</span><span class="tp-name">Welcome Pickups</span><p>Pre-book a driver who meets you at arrivals and takes you to your stay.</p><span class="tp-cta">Book a transfer &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://yesim.tpm.lv/41dQ5Ave" target="_blank" rel="sponsored noopener" data-tp-brand="Yesim eSIM" data-placement="guide-madeira-portugal"><span class="tp-tag">Travel eSIM</span><span class="tp-name">Yesim eSIM</span><p>Mobile data on arrival without hunting for a local SIM card.</p><span class="tp-cta">See Yesim plans &rarr; <span class="tp-ad">Ad</span></span></a>
+<a class="tp-card" href="https://airalo.tpm.lv/rDrQleay" target="_blank" rel="sponsored noopener" data-tp-brand="Airalo eSIM" data-placement="guide-madeira-portugal"><span class="tp-tag">Travel eSIM</span><span class="tp-name">Airalo eSIM</span><p>Install a data eSIM for your destination before you fly.</p><span class="tp-cta">See Airalo eSIMs &rarr; <span class="tp-ad">Ad</span></span></a>
+      </div>
+      <p class="tp-disc" role="note">Affiliate links: if you book through them we may earn a commission, at no extra cost to you. Opens the partner site in a new tab.</p>
+      <script>document.currentScript.parentNode.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-tp-brand]');if(a&&typeof gtag==='function')gtag('event','travelpayouts_click',{brand:a.getAttribute('data-tp-brand'),placement:a.getAttribute('data-placement')||'',page_language:'en'});});</script>
+    </section>
+    <p class="tr-note">Opening hours, entry rules and transport timetables change. Check official sources before you travel.</p>
+            <section class="il-links" data-il="city-practical" aria-labelledby="il-city-practical-h"><h2 id="il-city-practical-h">Plan the practical side of your trip</h2><div class="il-grid"><a class="il-card" href="../../guides/yesim-vs-airalo-cyprus/"><span class="il-k">eSIM comparison</span><strong>Yesim vs Airalo for Cyprus</strong></a><a class="il-card" href="../../travel/"><span class="il-k">Travel guides</span><strong>All travel guides</strong></a></div></section>
+    <section class="more-dest" aria-labelledby="more-dest-heading">
+      <h2 id="more-dest-heading">More destinations</h2>
+      <div class="more-dest-grid">
+        <a class="more-dest-card" href="../hallstatt/"><img src="../img/hallstatt.svg" alt="Hallstatt, Austria" width="216" height="136" loading="lazy" decoding="async"><span class="more-dest-meta"><strong>Hallstatt, Austria</strong><span>Alpine lake &amp; mountains</span></span></a>
+        <a class="more-dest-card" href="../krakow/"><img src="../img/krakow.svg" alt="Kraków, Poland" width="216" height="136" loading="lazy" decoding="async"><span class="more-dest-meta"><strong>Kraków, Poland</strong><span>Old Town &amp; history</span></span></a>
+        <a class="more-dest-card" href="../paris/"><img src="../img/paris.svg" alt="Paris, France" width="216" height="136" loading="lazy" decoding="async"><span class="more-dest-meta"><strong>Paris, France</strong><span>City &amp; architecture</span></span></a>
+        <a class="more-dest-card" href="../limassol-cyprus/"><img src="../img/limassol-cyprus.svg" alt="Limassol, Cyprus" width="216" height="136" loading="lazy" decoding="async"><span class="more-dest-meta"><strong>Limassol, Cyprus</strong><span>Mediterranean coast</span></span></a>
+      </div>
+    </section>
+    <a class="tr-back" href="../">← All travel guides</a>
+    </div>
+    </article>
+      <aside class="lv-ml-card" aria-labelledby="lv-ml-h">
+      <h2 id="lv-ml-h">Free Cyprus & Europe Travel Checklist</h2>
+      <p>Pre-trip prep, documents and eSIM, transfers, packing and flight-delay rights, in one printable list.</p>
+      <div class="ml-embedded" data-form="UmGTZY"></div>
+      <p class="lv-ml-links"><a href="../../free-guide/">See what is inside</a> · <a href="../../privacy/">Privacy</a> · Double opt-in.</p>
+    </aside>
+  </main>
+  <footer>
+    <div class="wrap">
+      
+      <p>
+        <a class="foot-mark" href="../../"><svg class="logo-mark logo-mark-sm" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#151412"/><g fill="#FAF8F4"><ellipse cx="14.5" cy="31" rx="5.2" ry="6.8" transform="rotate(-24 14.5 31)"/><ellipse cx="25" cy="18.5" rx="5.2" ry="7.2" transform="rotate(-8 25 18.5)"/><ellipse cx="39" cy="18.5" rx="5.2" ry="7.2" transform="rotate(8 39 18.5)"/><ellipse cx="49.5" cy="31" rx="5.2" ry="6.8" transform="rotate(24 49.5 31)"/></g><circle cx="32" cy="43" r="14.5" fill="#FAF8F4"/><circle cx="32" cy="43" r="11.6" fill="#B69154"/><path d="M32 43V32.2M32 43v10.8M32 43l-7.6-7.6M32 43l7.6-7.6M32 43l-7.6 7.6M32 43l7.6 7.6M32 43H21.2M32 43h10.8" stroke="#FAF8F4" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="32" cy="43" r="1.9" fill="#FAF8F4"/></svg><span>LimaVibe</span></a>
+        ·
+        <a href="https://ko-fi.com/ellint" rel="noopener" target="_blank">Ko-fi shop</a>
+        ·
+        <a href="../../picks/">Sky &amp; Mocha Picks</a>
+        ·
+        <a href="../../guides/">Pet Guides</a>
+        ·
+        <a href="../../astrology/">Pet Astrology</a>
+        ·
+        <a href="../../trading-tools/">Trading tools</a>
+        ·
+        <a href="../../travel/">Travel</a>
+        ·
+        <a href="https://buymeacoffee.com/ellinthegrj/e/602845" rel="noopener" target="_blank">Free guide</a>
+        ·
+        <a href="https://uk.pinterest.com/EllinVonT/for-my-beloved-pets/" rel="noopener" target="_blank">Pinterest: For my beloved pets</a>
+      </p>
+      <p class="foot-legal">
+        <a href="../../about/">About</a>
+        ·
+        <a href="../../contact/">Contact</a>
+        ·
+        <a href="../../privacy/">Privacy</a>
+        ·
+        <a href="../../disclosure/">Disclosure</a>
+        ·
+        <button type="button" class="foot-cookie-btn" onclick="window.lvOpenCookieSettings&&window.lvOpenCookieSettings()">Cookie settings</button>
+      </p>
+      <p>As an Amazon Associate I earn from qualifying purchases. #ad</p>
+      <p class="fine">Product links on this page are affiliate links (#ad). I may earn a commission if you buy through them, at no extra cost to you. Names, features, and descriptions are taken from the product listing and our published pin copy. I do not invent reviews, ratings, or prices.</p>
+    </div>
+  </footer>
+
+  <time datetime="2026-12-29" hidden>2026-12-29</time>
+  <script src="https://www.anrdoezrs.net/am/101962380/include/allCj/impressions/page/am.js"></script>
+</body>
+</html>
